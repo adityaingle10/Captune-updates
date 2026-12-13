@@ -1,7 +1,7 @@
 {
   "brand": "Captune by Aditya",
   "latest_version": "2.9.2",
-  "download_url": "https://github.com/user-attachments/files/36291969/Captune_Patch_v2.9.2.zip",
+  "download_url": "https://github.com/user-attachments/files/36292063/Captune_Patch_v2.9.2.zip",
   "sha256": "c794b68a8278b9af307c4c72ce4aa69ad4e9ac84c2b8696ac708daf0f2956df8",
   "changelog": "ISP-Proof 3-Tier Auto-Updater Failover, IPv4 Priority & Launch-Ready Config",
   "features": [
