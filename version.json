@@ -1,21 +1,24 @@
+
+
+
+JSON icon
+version
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.3.0",
-  "download_url": "https://github.com/user-attachments/files/36285328/Captune_Patch_v2.3.0.zip",
-  "sha256": "74f3895db05326cd44f45fa1a759cc631bbfab50cbc0c3f6b18d15056df1e9a0",
-  "changelog": "v2.3.0: Presets & B-Rolls Vault, draggable text-only Liquid Glass switches, grouped Character Preset Library, glowing What's New & Update Preview popups, 1-click Downgrade, and Contact Support fix.",
+  "latest_version": "2.4.0",
+  "download_url": "https://github.com/user-attachments/files/36286299/Captune_Patch_v2.4.0.zip",
+  "sha256": "790921e868c3e6df3e198a5fb4be3a899cf852bab12369652b5ee832d5c158d3",
+  "changelog": "v2.4.0: New Liquid Glass Curves workspace (31 presets + AE Read/Apply), smart Save Selected Layer with B-Roll/SFX/Song popups, strict single-device license lock, instant host.jsx auto-reload fix, and cache-busted Update Preview popup.",
   "features": [
-    "New Presets & B-Rolls Vault workspace with 1-click AE Effects, Text, Layer, Comp, .ffx, and B-Roll capture & insert",
-    "Draggable text-only Liquid Glass switches (Captions / Presets and Captions / Character / Background Box)",
-    "Searchable Character Preset Library modal with renameable niche groups and drag-and-drop organization",
-    "Captune-themed Liquid Glass 'Save Character Preset' modal (replaces native browser prompt)",
-    "Glowing version button with What's New release notes popup & dedicated Update Preview modal",
-    "Automatic pre-update backups & 1-click Downgrade to Previous Version inside Settings"
+    "New Curves workspace (Captions | Presets | Curves) with interactive Liquid Glass Bezier editor, draggable handles, live motion preview, 31 built-in presets, custom groups, Import/Export JSON, and real AE Read/Apply keyframes.",
+    "Presets Vault now supports Sound Effects (SFX) and Songs with dedicated filters, color tags, and playhead insertion (auto-disabling video track when saving a video clip as SFX).",
+    "Smart Save Selected Layer workflow: verifies layer selection with a Liquid Glass notice, asks Video layers to save as B-Roll or SFX, and asks Audio layers to save as SFX or Song (removed redundant + Add B-Roll button).",
+    "Strict single-device license lock: blocks sharing the same email + license key across a second PC (DEVICE_LOCKED) and enforces online verification on first-time activation."
   ],
   "fixes": [
-    "Fixed Contact Support ERR_UNKNOWN_URL_SCHEME (-302) crash by launching mailto via Windows OS shell + clipboard copy",
-    "Removed redundant Source Layer card — Generate Captions now automatically inspects the active AE layer first",
-    "Fixed header button clipping on narrow docked After Effects panels"
+    "Fixed ExtendScript response error after 1-click updates by auto-reloading host.jsx into After Effects without requiring an AE restart, and fixed preset payload parsing.",
+    "Fixed Check for Updates to always open the clean Liquid Glass Update Available popup instead of dumping raw changelog text inline in Settings.",
+    "Added cache-busting timestamp query to version.json checks so GitHub CDN cache never delays new update detection."
   ],
-  "published_at": "2026-12-13T13:43:27.396483"
+  "published_at": "2026-12-13T14:26:29.946571"
 }
