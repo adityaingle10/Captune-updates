@@ -1,29 +1,29 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.6",
-  "download_url": "https://github.com/user-attachments/files/36292893/Captune_Patch_v2.9.6.zip",
-  "sha256": "79af748a51e35e7073d31a0466a848f9e58feab6e1e005b201f1c3e0182e621f",
-  "changelog": "Adjustable Liquid Glass B-Roll Video Preview (Vertical & Horizontal Auto-Fit)",
+  "latest_version": "2.9.7",
+  "download_url": "https://github.com/user-attachments/files/36292928/Captune_Patch_v2.9.7.zip",
+  "sha256": "50c8654e042822190eebee4b6d7608186942e1ece48814534706e4ecf76c1d83",
+  "changelog": "Floating Liquid Glass Blur Fix for Font Picker Dropdown",
   "features": [
-    "B-Roll video preview is now smoothly drag-resizable (120px to 500px, just like Curves) with a Liquid Glass bottom grip, remembers your preferred height, and auto-sizes taller for vertical 9:16 videos."
+    "Upgraded the Font Picker dropdown to a top-level floating Liquid Glass portal with soft 28px backdrop blur and smart viewport positioning."
   ],
   "fixes": [
-    "Fixed vertical 9:16 B-Roll previews appearing cramped inside a fixed 185px horizontal box."
+    "Fixed Character panel controls (Font Size, Leading, Tracking, Style) bleeding through and overlapping on top of the open Font Picker dropdown."
   ],
-  "published_at": "2026-12-13T19:20:21.870721",
+  "published_at": "2026-12-13T19:24:17.852693",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "B-Roll",
-      "label": "Drag-Resizable Preview",
-      "badge": "9:16 Ready"
+      "pill": "Liquid Glass",
+      "label": "Soft Frosted Font Menu",
+      "badge": "Clean"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Fixed 185px Box",
-      "after": "Adjustable 120–500px"
+      "before": "Controls Overlapping",
+      "after": "Clean Soft-Blur Float"
     }
   ]
 }
