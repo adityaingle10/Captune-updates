@@ -1,28 +1,29 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.1",
-  "download_url": "https://github.com/user-attachments/files/36291232/Captune_Patch_v2.9.0.zip",
-  "sha256": "787cbcd2bb743d2751d38960f175da7c8d9491dfede05d33774dc484047a3f57",
-  "changelog": "Clean Circular Status Tick Glow & Subtitles Tab Label",
+  "latest_version": "2.9.2",
+  "download_url": "https://github.com/user-attachments/files/36291802/Captune_Patch_v2.9.2.zip",
+  "sha256": "8da36353a54637f5b9837961e8fb56523aecab74e158ef33eefa30e428d5f5d4",
+  "changelog": "Launch-Ready Network & Auto-Updater Reliability Fix (IPv4 + Retry + Diagnostics)",
   "features": [
-    "Renamed the Captions inner tab next to Character to Subtitles for clearer hierarchy inside the Captions workspace."
+    "Upgraded the auto-updater and license network client to prefer IPv4 with 25s/60s timeouts and automatic retry for fast, reliable updates across all ISPs."
   ],
   "fixes": [
-    "Fixed the square-clipped green glow around the status bar checkmark by removing container overflow clipping and refining the circular Liquid Glass glow."
+    "Fixed Update check timed out on dual-stack/IPv6 ISPs and added ZIP integrity + clear SHA-256 diagnostics for patch downloads."
   ],
-  "published_at": "2026-12-13T17:59:55.142209",
+  "published_at": "2026-12-13T18:29:56.208313",
   "feature_demos": [
     {
-      "type": "before_after",
-      "before": "Captions | Character",
-      "after": "Subtitles | Character"
+      "type": "how_it_works",
+      "pill": "Network",
+      "label": "IPv4 + Auto-Retry",
+      "badge": "Fast"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Square-clipped glow",
-      "after": "Clean circular glow"
+      "before": "IPv6 Timeout",
+      "after": "Instant IPv4 Sync"
     }
   ]
 }
