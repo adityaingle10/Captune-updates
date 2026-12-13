@@ -1,42 +1,28 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.9",
-  "download_url": "https://github.com/user-attachments/files/36294531/Captune_Patch_v2.9.9.zip",
-  "sha256": "acfa81f9252525eaf2e2e52d764eed5ba47b922e2bb92998c154e57752094cef",
-  "changelog": "Liquid Glass dropdowns everywhere, Freeze Frame, Reverse Keyframes, Curve Invert button, resizable Presets & B-Rolls, and double-click category tags.",
+  "latest_version": "2.9.10",
+  "download_url": "https://github.com/user-attachments/files/36295030/Captune_Patch_v2.9.10.zip",
+  "sha256": "a1d9444e30d415cd56b2f6f44d8474076aa014ac1b5fed4d7c4a891865ea3ea4",
+  "changelog": "Fixed Freeze Frame in After Effects and upgraded Curve Editor Invert icon & button sizing.",
   "features": [
-    "Universal Liquid Glass dropdowns across the entire app (Model Profile, Language, Kerning, Stroke Order, Groups) matching the frosted Font Picker.",
-    "Added Freeze Frame (below Sequence Layer) to freeze video/precomp layers at the current time indicator, and Reverse Keyframes (below Set Keyframes) to invert values, timing, and easing curves (Ease In ↔ Ease Out).",
-    "Added an icon-only Invert Graph button beside Reset in Curve Editor to flip any Bezier curve (Ease In ↔ Ease Out).",
-    "Renamed Presets & B-Rolls Vault to Presets & B-Rolls with a bottom drag resizer (180px–900px) and double-click category switching on FX/TEXT/B-ROLL/SFX/SONG/COMP/.FFX tags."
+    "Redesigned the Curve Editor Invert icon with mirrored solid/dashed Bezier arcs, glowing endpoints, and curved flip arrows, with balanced larger Invert & Reset buttons."
   ],
   "fixes": [
-    "Eliminated native OS dropdown popups so every menu matches Captune's frosted Liquid Glass theme.",
-    "Made the Presets & B-Rolls list container vertically resizable so tall vertical B-Roll previews are never cut off."
+    "Fixed Freeze Frame error ('property or parent property is hidden') by locking the playhead Hold keyframe before clearing default Time Remapping keys."
   ],
-  "published_at": "2026-12-13T20:50:20.900249",
+  "published_at": "2026-12-13T21:20:46.979100",
   "feature_demos": [
     {
-      "visual": "feat_paragraph",
-      "title": "Liquid Glass Dropdowns Everywhere",
-      "caption": "Every dropdown menu across Captune now uses the frosted-blur Liquid Glass popup with checkmark selection."
-    },
-    {
-      "visual": "feat_comp",
-      "title": "Freeze Frame & Reverse Keyframes",
-      "caption": "Freeze any video layer at the playhead in 1 click, or reverse keyframe values & easing curves (Ease In ↔ Ease Out)."
-    },
-    {
       "visual": "feat_curves",
-      "title": "1-Click Curve Invert",
-      "caption": "Click the Invert icon beside Reset in Curve Editor to flip Ease In into Ease Out instantly."
+      "title": "Refined Invert Curve Icon & Sizing",
+      "caption": "Crisp mirrored-arc SVG icon with larger, balanced Invert and Reset buttons in the Curve Editor header."
     }
   ],
   "fix_demos": [
     {
       "visual": "fix_comp_res_ratio",
-      "title": "Resizable Presets & B-Rolls + Double-Click Tags",
-      "caption": "Drag the bottom handle to expand Presets & B-Rolls, and double-click any FX/TEXT/B-ROLL badge to switch its category."
+      "title": "Bulletproof Freeze Frame at Playhead",
+      "caption": "Instant 1-click Freeze Frame on any video or precomp layer without disabling Time Remapping."
     }
   ]
 }
