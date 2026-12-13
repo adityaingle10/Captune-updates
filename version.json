@@ -1,7 +1,21 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.2.1",
-  "download_url": "https://github.com/user-attachments/files/36282414/Captune_Patch_v2.2.0.zip",
-  "sha256": "938a26f33eee1ef81816a1c6bf14fe9b0b74cde8ef6dd759a5f8e1cb7c4528c5",
-  "changelog": "Clickable Logo Settings Popup, iOS 27 Liquid Glass Switch + Persistent Character Panel & Presets, Elevated Icon Headers, and 1-Click UI Bug Fix."
+  "latest_version": "2.3.0",
+  "download_url": "https://github.com/user-attachments/files/36285328/Captune_Patch_v2.3.0.zip",
+  "sha256": "74f3895db05326cd44f45fa1a759cc631bbfab50cbc0c3f6b18d15056df1e9a0",
+  "changelog": "v2.3.0: Presets & B-Rolls Vault, draggable text-only Liquid Glass switches, grouped Character Preset Library, glowing What's New & Update Preview popups, 1-click Downgrade, and Contact Support fix.",
+  "features": [
+    "New Presets & B-Rolls Vault workspace with 1-click AE Effects, Text, Layer, Comp, .ffx, and B-Roll capture & insert",
+    "Draggable text-only Liquid Glass switches (Captions / Presets and Captions / Character / Background Box)",
+    "Searchable Character Preset Library modal with renameable niche groups and drag-and-drop organization",
+    "Captune-themed Liquid Glass 'Save Character Preset' modal (replaces native browser prompt)",
+    "Glowing version button with What's New release notes popup & dedicated Update Preview modal",
+    "Automatic pre-update backups & 1-click Downgrade to Previous Version inside Settings"
+  ],
+  "fixes": [
+    "Fixed Contact Support ERR_UNKNOWN_URL_SCHEME (-302) crash by launching mailto via Windows OS shell + clipboard copy",
+    "Removed redundant Source Layer card — Generate Captions now automatically inspects the active AE layer first",
+    "Fixed header button clipping on narrow docked After Effects panels"
+  ],
+  "published_at": "2026-12-13T13:43:27.396483"
 }
