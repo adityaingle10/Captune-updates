@@ -1,21 +1,28 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.0.0",
-  "download_url": "https://github.com/user-attachments/files/36295219/Captune_Patch_v3.0.0.zip",
-  "sha256": "89cc766e04b45bef13f144e44776a6998f5fe1d0f2376a70755562d010b0f5e9",
-  "changelog": "Captune v3.0.0: Clean circular Liquid Glass Invert Curve icon with smooth spin animation, Freeze Frame, Reverse Keyframes, Liquid Glass dropdowns everywhere, and instant auto-update popups.",
+  "latest_version": "3.0.1",
+  "download_url": "https://github.com/user-attachments/files/36295604/Captune_Patch_v3.0.1.zip",
+  "sha256": "813e92948794a3adf30735534a1646e2d12819766ca9bf9be171c25097151298",
+  "changelog": "Larger circular Liquid Glass Invert Curve icon inside the same button, accurate Before/After icon showcase, and auto-hidden empty update sections.",
   "features": [
-    "Updated the Curve Editor Invert button with a crisp circular double-arrow Liquid Glass icon and smooth 180-degree spin animation on click."
+    "Upgraded the Curve Editor Invert icon to a larger, bolder circular double-arrow Liquid Glass icon inside the same button, with a Before/After showcase preview."
   ],
-  "fixes": [],
-  "published_at": "2026-12-13T21:32:23.651324",
+  "fixes": [
+    "Auto-hid empty Bugs Fixed / New Features sections in the What's New modal and prevented showcase pills from wrapping or clipping."
+  ],
+  "published_at": "2026-12-13T21:51:24.957112",
   "feature_demos": [
     {
-      "type": "how_it_works",
-      "pill": "Curve Editor",
-      "label": "⟳ Invert Curve (Ease In ↔ Ease Out)",
-      "badge": "Liquid Glass"
+      "type": "before_after",
+      "before": "Small Crossed Icon",
+      "after": "⟳ Larger Circular Icon"
     }
   ],
-  "fix_demos": []
+  "fix_demos": [
+    {
+      "type": "before_after",
+      "before": "Empty Bugs Fixed Box",
+      "after": "Clean Auto-Hidden Layout"
+    }
+  ]
 }
