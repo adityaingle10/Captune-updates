@@ -1,29 +1,21 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.10",
-  "download_url": "https://github.com/user-attachments/files/36295115/Captune_Patch_v2.9.10.zip",
-  "sha256": "5634a70c4edabd71ccf24767511e37777889e86f3a5f8521f8fb110249e69e59",
-  "changelog": "Fixed Freeze Frame in After Effects and upgraded Curve Editor Invert icon & button sizing.",
+  "latest_version": "3.0.0",
+  "download_url": "https://github.com/user-attachments/files/36295219/Captune_Patch_v3.0.0.zip",
+  "sha256": "89cc766e04b45bef13f144e44776a6998f5fe1d0f2376a70755562d010b0f5e9",
+  "changelog": "Captune v3.0.0: Clean circular Liquid Glass Invert Curve icon with smooth spin animation, Freeze Frame, Reverse Keyframes, Liquid Glass dropdowns everywhere, and instant auto-update popups.",
   "features": [
-    "Redesigned the Curve Editor Invert icon with mirrored solid/dashed Bezier arcs, glowing endpoints, and curved flip arrows, with balanced larger Invert & Reset buttons."
+    "Updated the Curve Editor Invert button with a crisp circular double-arrow Liquid Glass icon and smooth 180-degree spin animation on click."
   ],
-  "fixes": [
-    "Fixed Freeze Frame error ('property or parent property is hidden') by locking the playhead Hold keyframe before clearing default Time Remapping keys."
-  ],
-  "published_at": "2026-12-13T21:26:23.544187",
+  "fixes": [],
+  "published_at": "2026-12-13T21:32:23.651324",
   "feature_demos": [
     {
       "type": "how_it_works",
       "pill": "Curve Editor",
-      "label": "Invert Curve (Ease In ↔ Ease Out)",
-      "badge": "New Icon"
+      "label": "⟳ Invert Curve (Ease In ↔ Ease Out)",
+      "badge": "Liquid Glass"
     }
   ],
-  "fix_demos": [
-    {
-      "type": "before_after",
-      "before": "Time Remap Hidden Error",
-      "after": "◆ Hold Key @ Playhead"
-    }
-  ]
+  "fix_demos": []
 }
