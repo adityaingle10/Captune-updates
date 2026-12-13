@@ -1,29 +1,29 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.5",
-  "download_url": "https://github.com/user-attachments/files/36292790/Captune_Patch_v2.9.5.zip",
-  "sha256": "a56c7a1dcffda8e9fe989df6d35933f2cfd3667e5dff8c1aad7723c5858f8766",
-  "changelog": "After Effects-Style Liquid Glass Font Search with Live Sample Previews",
+  "latest_version": "2.9.6",
+  "download_url": "https://github.com/user-attachments/files/36292893/Captune_Patch_v2.9.6.zip",
+  "sha256": "79af748a51e35e7073d31a0466a848f9e58feab6e1e005b201f1c3e0182e621f",
+  "changelog": "Adjustable Liquid Glass B-Roll Video Preview (Vertical & Horizontal Auto-Fit)",
   "features": [
-    "Upgraded Character font search into an After Effects-style Liquid Glass dropdown showing all installed system & Adobe fonts with live Sample previews in each fonts real weight/italic, Favorites filter, keyboard navigation, and 1-click Family + Style selection."
+    "B-Roll video preview is now smoothly drag-resizable (120px to 500px, just like Curves) with a Liquid Glass bottom grip, remembers your preferred height, and auto-sizes taller for vertical 9:16 videos."
   ],
   "fixes": [
-    "Replaced the basic browser datalist on Font Family with a full live-filtering Liquid Glass font browser."
+    "Fixed vertical 9:16 B-Roll previews appearing cramped inside a fixed 185px horizontal box."
   ],
-  "published_at": "2026-12-13T19:16:40.188477",
+  "published_at": "2026-12-13T19:20:21.870721",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "Font Picker",
-      "label": "SF Pro Display  •  Sample",
-      "badge": "Live"
+      "pill": "B-Roll",
+      "label": "Drag-Resizable Preview",
+      "badge": "9:16 Ready"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Plain Text Input",
-      "after": "Live AE Font Preview"
+      "before": "Fixed 185px Box",
+      "after": "Adjustable 120–500px"
     }
   ]
 }
