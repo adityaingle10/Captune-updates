@@ -1,35 +1,29 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.3",
-  "download_url": "https://github.com/user-attachments/files/36292606/Captune_Patch_v2.9.3.zip",
-  "sha256": "1a00505cd9aaed995a52cfc001dc094686526bdce6817b87fdd1272ae6e996ce",
-  "changelog": "Live B-Roll Video Preview (Auto WebM Proxy) & Clean Before/After Cards",
+  "latest_version": "2.9.4",
+  "download_url": "https://github.com/user-attachments/files/36292710/Captune_Patch_v2.9.4.zip",
+  "sha256": "8bc6745d016c0ccdb09a529f25c5281004de26130275e2573cd51d7876e160ce",
+  "changelog": "Trimmed Timeline B-Roll, SFX & Song Saving, Previewing & Inserting",
   "features": [
-    "B-Roll previews now auto-generate a fast cached 540p WebM preview via bundled FFmpeg so MP4, MOV, and ProRes clips display crisp video + audio right inside After Effects."
+    "Saving a B-Roll, Sound Effect, or Song from your timeline now captures the exact trimmed In/Out slice (and time stretch)—both the inline preview and Insert button use only that trimmed clip instead of the full uncut video."
   ],
   "fixes": [
-    "Fixed blank black video screen in B-Roll preview caused by Adobe CEP Chromium lacking H.264/HEVC decoders.",
-    "Fixed BEFORE / AFTER labels overlapping card text inside the Whats New and Update Available modals."
+    "Fixed B-Roll saving and previewing the entire uncut source video instead of the trimmed layer segment on your timeline."
   ],
-  "published_at": "2026-12-13T19:03:28.606545",
+  "published_at": "2026-12-13T19:12:24.577681",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "B-Roll",
-      "label": "Cached 540p WebM Video",
-      "badge": "Live"
+      "pill": "Trimmed Clip",
+      "label": "Saves Exact In/Out Slice",
+      "badge": "1-Click"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Black H.264 Box",
-      "after": "Crisp WebM Video"
-    },
-    {
-      "type": "before_after",
-      "before": "Overlapping Labels",
-      "after": "Clean Stacked Layout"
+      "before": "Full 1:52 Raw Video",
+      "after": "Exact 0:03 Trimmed Shot"
     }
   ]
 }
