@@ -1,29 +1,29 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.4",
-  "download_url": "https://github.com/user-attachments/files/36292710/Captune_Patch_v2.9.4.zip",
-  "sha256": "8bc6745d016c0ccdb09a529f25c5281004de26130275e2573cd51d7876e160ce",
-  "changelog": "Trimmed Timeline B-Roll, SFX & Song Saving, Previewing & Inserting",
+  "latest_version": "2.9.5",
+  "download_url": "https://github.com/user-attachments/files/36292790/Captune_Patch_v2.9.5.zip",
+  "sha256": "a56c7a1dcffda8e9fe989df6d35933f2cfd3667e5dff8c1aad7723c5858f8766",
+  "changelog": "After Effects-Style Liquid Glass Font Search with Live Sample Previews",
   "features": [
-    "Saving a B-Roll, Sound Effect, or Song from your timeline now captures the exact trimmed In/Out slice (and time stretch)—both the inline preview and Insert button use only that trimmed clip instead of the full uncut video."
+    "Upgraded Character font search into an After Effects-style Liquid Glass dropdown showing all installed system & Adobe fonts with live Sample previews in each fonts real weight/italic, Favorites filter, keyboard navigation, and 1-click Family + Style selection."
   ],
   "fixes": [
-    "Fixed B-Roll saving and previewing the entire uncut source video instead of the trimmed layer segment on your timeline."
+    "Replaced the basic browser datalist on Font Family with a full live-filtering Liquid Glass font browser."
   ],
-  "published_at": "2026-12-13T19:12:24.577681",
+  "published_at": "2026-12-13T19:16:40.188477",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "Trimmed Clip",
-      "label": "Saves Exact In/Out Slice",
-      "badge": "1-Click"
+      "pill": "Font Picker",
+      "label": "SF Pro Display  •  Sample",
+      "badge": "Live"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Full 1:52 Raw Video",
-      "after": "Exact 0:03 Trimmed Shot"
+      "before": "Plain Text Input",
+      "after": "Live AE Font Preview"
     }
   ]
 }
