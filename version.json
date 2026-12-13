@@ -1,8 +1,8 @@
 {
   "brand": "Captune by Aditya",
   "latest_version": "2.9.10",
-  "download_url": "https://github.com/user-attachments/files/36295030/Captune_Patch_v2.9.10.zip",
-  "sha256": "a1d9444e30d415cd56b2f6f44d8474076aa014ac1b5fed4d7c4a891865ea3ea4",
+  "download_url": "https://github.com/user-attachments/files/36295115/Captune_Patch_v2.9.10.zip",
+  "sha256": "5634a70c4edabd71ccf24767511e37777889e86f3a5f8521f8fb110249e69e59",
   "changelog": "Fixed Freeze Frame in After Effects and upgraded Curve Editor Invert icon & button sizing.",
   "features": [
     "Redesigned the Curve Editor Invert icon with mirrored solid/dashed Bezier arcs, glowing endpoints, and curved flip arrows, with balanced larger Invert & Reset buttons."
@@ -10,19 +10,20 @@
   "fixes": [
     "Fixed Freeze Frame error ('property or parent property is hidden') by locking the playhead Hold keyframe before clearing default Time Remapping keys."
   ],
-  "published_at": "2026-12-13T21:20:46.979100",
+  "published_at": "2026-12-13T21:26:23.544187",
   "feature_demos": [
     {
-      "visual": "feat_curves",
-      "title": "Refined Invert Curve Icon & Sizing",
-      "caption": "Crisp mirrored-arc SVG icon with larger, balanced Invert and Reset buttons in the Curve Editor header."
+      "type": "how_it_works",
+      "pill": "Curve Editor",
+      "label": "Invert Curve (Ease In ↔ Ease Out)",
+      "badge": "New Icon"
     }
   ],
   "fix_demos": [
     {
-      "visual": "fix_comp_res_ratio",
-      "title": "Bulletproof Freeze Frame at Playhead",
-      "caption": "Instant 1-click Freeze Frame on any video or precomp layer without disabling Time Remapping."
+      "type": "before_after",
+      "before": "Time Remap Hidden Error",
+      "after": "◆ Hold Key @ Playhead"
     }
   ]
 }
