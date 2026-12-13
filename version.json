@@ -1,29 +1,35 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.2",
-  "download_url": "https://github.com/user-attachments/files/36292063/Captune_Patch_v2.9.2.zip",
-  "sha256": "c794b68a8278b9af307c4c72ce4aa69ad4e9ac84c2b8696ac708daf0f2956df8",
-  "changelog": "ISP-Proof 3-Tier Auto-Updater Failover, IPv4 Priority & Launch-Ready Config",
+  "latest_version": "2.9.3",
+  "download_url": "https://github.com/user-attachments/files/36292606/Captune_Patch_v2.9.3.zip",
+  "sha256": "1a00505cd9aaed995a52cfc001dc094686526bdce6817b87fdd1272ae6e996ce",
+  "changelog": "Live B-Roll Video Preview (Auto WebM Proxy) & Clean Before/After Cards",
   "features": [
-    "Upgraded the auto-updater with 3-tier ISP-proof failover (raw.githubusercontent.com -> GitHub Raw API -> jsDelivr CDN), IPv4 priority, and automatic retry so updates never time out on Indian ISPs."
+    "B-Roll previews now auto-generate a fast cached 540p WebM preview via bundled FFmpeg so MP4, MOV, and ProRes clips display crisp video + audio right inside After Effects."
   ],
   "fixes": [
-    "Fixed Update check timed out on Jio/Airtel/dual-stack ISPs and added ZIP magic-byte + SHA-256 diagnostics for patch downloads."
+    "Fixed blank black video screen in B-Roll preview caused by Adobe CEP Chromium lacking H.264/HEVC decoders.",
+    "Fixed BEFORE / AFTER labels overlapping card text inside the Whats New and Update Available modals."
   ],
-  "published_at": "2026-12-13T18:37:26.024000",
+  "published_at": "2026-12-13T19:03:28.606545",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "ISP-Proof",
-      "label": "GitHub API + CDN Failover",
-      "badge": "Instant"
+      "pill": "B-Roll",
+      "label": "Cached 540p WebM Video",
+      "badge": "Live"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "raw.github Timeout",
-      "after": "Instant 3-Tier Sync"
+      "before": "Black H.264 Box",
+      "after": "Crisp WebM Video"
+    },
+    {
+      "type": "before_after",
+      "before": "Overlapping Labels",
+      "after": "Clean Stacked Layout"
     }
   ]
 }
