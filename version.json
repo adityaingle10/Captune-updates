@@ -1,34 +1,42 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.8",
-  "download_url": "https://github.com/user-attachments/files/36293261/Captune_Patch_v2.9.8.zip",
-  "sha256": "40684ae1c674058c8741b865a2ddc93dae998c79bd62d88cbd707afc8f625e47",
-  "changelog": "After Effects-style Liquid Glass Font Style picker & instant automatic update popups whenever a new version is pushed.",
+  "latest_version": "2.9.9",
+  "download_url": "https://github.com/user-attachments/files/36294531/Captune_Patch_v2.9.9.zip",
+  "sha256": "acfa81f9252525eaf2e2e52d764eed5ba47b922e2bb92998c154e57752094cef",
+  "changelog": "Liquid Glass dropdowns everywhere, Freeze Frame, Reverse Keyframes, Curve Invert button, resizable Presets & B-Rolls, and double-click category tags.",
   "features": [
-    "After Effects-style Liquid Glass Font Style picker with frosted blur, active checkmark, and live Sample previews for every weight in the selected font family.",
-    "Instant automatic Update Popup: Captune now checks on launch, on window focus, and every 3 minutes in the background so every open panel pops up the Update modal as soon as a new version is pushed."
+    "Universal Liquid Glass dropdowns across the entire app (Model Profile, Language, Kerning, Stroke Order, Groups) matching the frosted Font Picker.",
+    "Added Freeze Frame (below Sequence Layer) to freeze video/precomp layers at the current time indicator, and Reverse Keyframes (below Set Keyframes) to invert values, timing, and easing curves (Ease In ↔ Ease Out).",
+    "Added an icon-only Invert Graph button beside Reset in Curve Editor to flip any Bezier curve (Ease In ↔ Ease Out).",
+    "Renamed Presets & B-Rolls Vault to Presets & B-Rolls with a bottom drag resizer (180px–900px) and double-click category switching on FX/TEXT/B-ROLL/SFX/SONG/COMP/.FFX tags."
   ],
   "fixes": [
-    "Replaced the native browser datalist on the Font Style field with a top-level portaled Liquid Glass dropdown that matches the Font Family picker and never bleeds through or overlaps controls."
+    "Eliminated native OS dropdown popups so every menu matches Captune's frosted Liquid Glass theme.",
+    "Made the Presets & B-Rolls list container vertically resizable so tall vertical B-Roll previews are never cut off."
   ],
-  "published_at": "2026-12-13T19:37:55.729937",
+  "published_at": "2026-12-13T20:50:20.900249",
   "feature_demos": [
     {
       "visual": "feat_paragraph",
-      "title": "After Effects-Style Font Weight Picker",
-      "caption": "Click the Font Style field to browse every installed weight for the active font with a checkmark and live Sample preview."
+      "title": "Liquid Glass Dropdowns Everywhere",
+      "caption": "Every dropdown menu across Captune now uses the frosted-blur Liquid Glass popup with checkmark selection."
     },
     {
-      "visual": "feat_updater",
-      "title": "Instant Automatic Update Popups",
-      "caption": "Captune checks on launch, on focus, and every 3 minutes — popping up the Update modal automatically the moment a new version is pushed."
+      "visual": "feat_comp",
+      "title": "Freeze Frame & Reverse Keyframes",
+      "caption": "Freeze any video layer at the playhead in 1 click, or reverse keyframe values & easing curves (Ease In ↔ Ease Out)."
+    },
+    {
+      "visual": "feat_curves",
+      "title": "1-Click Curve Invert",
+      "caption": "Click the Invert icon beside Reset in Curve Editor to flip Ease In into Ease Out instantly."
     }
   ],
   "fix_demos": [
     {
       "visual": "fix_comp_res_ratio",
-      "title": "Opaque Frosted Liquid Glass Style Dropdown",
-      "caption": "Portaled above every Character panel control with 28px backdrop blur — zero transparency bleed-through."
+      "title": "Resizable Presets & B-Rolls + Double-Click Tags",
+      "caption": "Drag the bottom handle to expand Presets & B-Rolls, and double-click any FX/TEXT/B-ROLL badge to switch its category."
     }
   ]
 }
