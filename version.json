@@ -1,17 +1,18 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.5.0",
-  "download_url": "https://github.com/user-attachments/files/36287202/Captune_Patch_v2.5.0.zip",
-  "sha256": "a7e4ac760255fd05d0f03792cd5639c4c2734c877bcd37ef2b009a110dbab108",
-  "changelog": "v2.5.0: New Liquid Glass Comp workspace (Resolution + layer scaling, FPS, Duration, MBlur/FBlend, Purge Memory), fixed Curves & Presets Vault blur bug, cleaner Character Presets popup (double-click rename + red bin icon, no vertical bar or font subtitle), and clean minimalist Curve Editor logo.",
+  "latest_version": "2.6.0",
+  "download_url": "https://github.com/user-attachments/files/36288054/Captune_Patch_v2.6.0.zip",
+  "sha256": "a12701dfcaebfd50a7185a4f46408a397d5424bd28182ba4c6bc4188046a09e9",
+  "changelog": "v2.6.0: Unified Liquid Glass Comp Studio (single card with 3-tab Resolution | Frame Rate | Duration switch + custom Liquid Glass steppers), 1:1 HiDPI Liquid Glass Curve Editor (Captune blue lines + frosted glass orbs), Liquid Glass scrollbars, smooth Comp tab sliding, Presets Vault blur fix, and 1-Ctrl+Z single undo groups everywhere.",
   "features": [
-    "New Liquid Glass Comp panel next to Curves (Captions | Presets | Curves | Comp) with 1-click Resolution presets & custom W×H + proportional layer scaling, Frame Rate presets & custom FPS, Duration ±1s/±5s/±10s & custom seconds, Motion Blur / Frame Blending toggles, and Purge Memory.",
-    "Cleaner Character Presets & Presets Vault groups: double-click any group name to rename inline, with a sleek red trash-bin delete icon right beside the group name.",
-    "Redesigned minimalist Apple-style Bezier S-curve icon for the Curve Editor header."
+    "Redesigned Comp workspace into a single unified Liquid Glass card with a draggable 3-way switch (Resolution | Frame Rate | Duration), aspect-ratio cards, W×H swap, and custom Liquid Glass number steppers (removed Motion Blur/Frame Blending and Memory Cache).",
+    "Upgraded Curve Editor to a responsive 1:1 square Retina HiDPI canvas with Captune ice-blue tangent lines, Apple Liquid Glass control orbs, and razor-sharp axis markings.",
+    "Added Liquid Glass custom scrollbars across the Preset Library and Vault, and softened empty-group text to: Empty group (save a layer or drag presets here)."
   ],
   "fixes": [
-    "Fixed Curves Editor canvas, 31 curve preset thumbnails, and Presets Vault cards rendering blurred behind glass-card backdrop-filter layers in CEP 11.",
-    "Removed the stray vertical white bar and redundant font description line from Character Preset cards so only the clean preset name appears."
+    "Fixed Presets Vault blur layering glitch with CSS isolation and GPU-composited z-index layers.",
+    "Fixed Comp ExtendScript empty response error (JSON.stringify) and fixed the workspace switch snapping glitch on Comp.",
+    "Wrapped all After Effects mutations—including full caption generation—into single Undo Groups so one Ctrl+Z reverts any action completely."
   ],
-  "published_at": "2026-12-13T15:01:19.221006"
+  "published_at": "2026-12-13T15:40:39.680751"
 }
