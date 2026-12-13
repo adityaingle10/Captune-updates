@@ -1,29 +1,34 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.9.7",
-  "download_url": "https://github.com/user-attachments/files/36292928/Captune_Patch_v2.9.7.zip",
-  "sha256": "50c8654e042822190eebee4b6d7608186942e1ece48814534706e4ecf76c1d83",
-  "changelog": "Floating Liquid Glass Blur Fix for Font Picker Dropdown",
+  "latest_version": "2.9.8",
+  "download_url": "https://github.com/user-attachments/files/36293261/Captune_Patch_v2.9.8.zip",
+  "sha256": "40684ae1c674058c8741b865a2ddc93dae998c79bd62d88cbd707afc8f625e47",
+  "changelog": "After Effects-style Liquid Glass Font Style picker & instant automatic update popups whenever a new version is pushed.",
   "features": [
-    "Upgraded the Font Picker dropdown to a top-level floating Liquid Glass portal with soft 28px backdrop blur and smart viewport positioning."
+    "After Effects-style Liquid Glass Font Style picker with frosted blur, active checkmark, and live Sample previews for every weight in the selected font family.",
+    "Instant automatic Update Popup: Captune now checks on launch, on window focus, and every 3 minutes in the background so every open panel pops up the Update modal as soon as a new version is pushed."
   ],
   "fixes": [
-    "Fixed Character panel controls (Font Size, Leading, Tracking, Style) bleeding through and overlapping on top of the open Font Picker dropdown."
+    "Replaced the native browser datalist on the Font Style field with a top-level portaled Liquid Glass dropdown that matches the Font Family picker and never bleeds through or overlaps controls."
   ],
-  "published_at": "2026-12-13T19:24:17.852693",
+  "published_at": "2026-12-13T19:37:55.729937",
   "feature_demos": [
     {
-      "type": "how_it_works",
-      "pill": "Liquid Glass",
-      "label": "Soft Frosted Font Menu",
-      "badge": "Clean"
+      "visual": "feat_paragraph",
+      "title": "After Effects-Style Font Weight Picker",
+      "caption": "Click the Font Style field to browse every installed weight for the active font with a checkmark and live Sample preview."
+    },
+    {
+      "visual": "feat_updater",
+      "title": "Instant Automatic Update Popups",
+      "caption": "Captune checks on launch, on focus, and every 3 minutes — popping up the Update modal automatically the moment a new version is pushed."
     }
   ],
   "fix_demos": [
     {
-      "type": "before_after",
-      "before": "Controls Overlapping",
-      "after": "Clean Soft-Blur Float"
+      "visual": "fix_comp_res_ratio",
+      "title": "Opaque Frosted Liquid Glass Style Dropdown",
+      "caption": "Portaled above every Character panel control with 28px backdrop blur — zero transparency bleed-through."
     }
   ]
 }
