@@ -1,18 +1,36 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.7.0",
-  "download_url": "https://github.com/user-attachments/files/36289015/Captune_Patch_v2.7.0.zip",
-  "sha256": "ab40c8ccd84dbaeb1980f4e93cd0dfe94b4f650a2e7c1ed047af25c5509939a8",
-  "changelog": "v2.7.0: Apple-style animated Before/After & How-It-Works release modals, draggable 1:1 Curve Editor resizer, Liquid Glass Motion Preview orb, cleaner hover-tooltip Settings, fixed hover-blank buttons + universal Liquid Glass shine, matched Comp switch track, taller Duration buttons, zero square focus outlines, and custom Liquid Glass checkboxes.",
+  "latest_version": "2.8.0",
+  "download_url": "https://github.com/user-attachments/files/36290084/Captune_Patch_v2.8.0.zip",
+  "sha256": "14bcfc2010293a6e00e9dbc44fd7c45b3526b182cf9e66ec0a7c0f4ff88490ec",
+  "changelog": "Paragraph Panel, Anchor Point + 6 Comp Tools, Double-Click Vault Rename, and Hover-Blank Fix",
   "features": [
-    "Apple-style animated Update & What's New modals showing visual Before/After bug fix cards and live How-It-Works motion previews.",
-    "Adjustable 1:1 Curve Editor with a draggable bottom-right Liquid Glass resize grip (saves your preferred graph size independently of panel width).",
-    "Upgraded the Curves Motion Preview dot to a glowing Apple Liquid Glass orb and cleaned up Settings by moving option descriptions into hover tooltips."
+    {
+      "visual": "feat_paragraph",
+      "text": "New Paragraph tab next to Character inside Captions with 7 alignment modes, margins, indent, paragraph spacing, LTR/RTL, and 1-click Apply to Selected."
+    },
+    {
+      "visual": "feat_anchor_comp",
+      "text": "New 1:1 resizable Anchor Point 3×3 grid + 6 Comp Tools: Smart Precompose (separate precomps per layer), Un-precompose, Fit to Comp, Fill to Comp, Sequence Layer, and Set Keyframes."
+    },
+    {
+      "visual": "feat_vault_rename",
+      "text": "Cleaner Presets Vault cards showing only the preset name—double-click any preset name to rename inline, with red bin delete icons."
+    }
   ],
   "fixes": [
-    "Fixed action buttons going blank on hover by placing the Liquid Glass hover shine strictly behind button text, and enabled the same smooth shine on Presets and Curves buttons.",
-    "Matched the Comp panel switch track (Resolution | Frame Rate | Duration) to the full-width Liquid Glass switch style and increased Duration button height for balanced proportions.",
-    "Removed white rectangular focus outlines on filter pills and replaced native white checkboxes (Scale layers to new resolution) with custom Captune Liquid Glass checkboxes."
+    {
+      "visual": "fix_hover_blank",
+      "text": "Permanently fixed action buttons going blank on hover by removing the overlapping shared platter layer so button text always stays sharp over the Liquid Glass shine."
+    },
+    {
+      "visual": "fix_logo_ratio",
+      "text": "Balanced the Captune header logo to a 54×54 Apple proportion and restricted the hover glow strictly to the logo tile (removed the outer box highlight)."
+    },
+    {
+      "visual": "fix_checkbox_font",
+      "text": "Matched Comp’s Scale Layers checkbox pixel-for-pixel to Captions toggles and unified all Comp numbers/buttons to Captune’s UI font."
+    }
   ],
-  "published_at": "2026-12-13T16:20:10.552974"
+  "published_at": "2026-12-13T17:07:49.459734"
 }
