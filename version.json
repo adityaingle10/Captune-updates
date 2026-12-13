@@ -1,29 +1,29 @@
 {
   "brand": "Captune by Aditya",
   "latest_version": "2.9.2",
-  "download_url": "https://github.com/user-attachments/files/36291802/Captune_Patch_v2.9.2.zip",
-  "sha256": "8da36353a54637f5b9837961e8fb56523aecab74e158ef33eefa30e428d5f5d4",
-  "changelog": "Launch-Ready Network & Auto-Updater Reliability Fix (IPv4 + Retry + Diagnostics)",
+  "download_url": "https://github.com/user-attachments/files/36291969/Captune_Patch_v2.9.2.zip",
+  "sha256": "c794b68a8278b9af307c4c72ce4aa69ad4e9ac84c2b8696ac708daf0f2956df8",
+  "changelog": "ISP-Proof 3-Tier Auto-Updater Failover, IPv4 Priority & Launch-Ready Config",
   "features": [
-    "Upgraded the auto-updater and license network client to prefer IPv4 with 25s/60s timeouts and automatic retry for fast, reliable updates across all ISPs."
+    "Upgraded the auto-updater with 3-tier ISP-proof failover (raw.githubusercontent.com -> GitHub Raw API -> jsDelivr CDN), IPv4 priority, and automatic retry so updates never time out on Indian ISPs."
   ],
   "fixes": [
-    "Fixed Update check timed out on dual-stack/IPv6 ISPs and added ZIP integrity + clear SHA-256 diagnostics for patch downloads."
+    "Fixed Update check timed out on Jio/Airtel/dual-stack ISPs and added ZIP magic-byte + SHA-256 diagnostics for patch downloads."
   ],
-  "published_at": "2026-12-13T18:29:56.208313",
+  "published_at": "2026-12-13T18:37:26.024000",
   "feature_demos": [
     {
       "type": "how_it_works",
-      "pill": "Network",
-      "label": "IPv4 + Auto-Retry",
-      "badge": "Fast"
+      "pill": "ISP-Proof",
+      "label": "GitHub API + CDN Failover",
+      "badge": "Instant"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "IPv6 Timeout",
-      "after": "Instant IPv4 Sync"
+      "before": "raw.github Timeout",
+      "after": "Instant 3-Tier Sync"
     }
   ]
 }
