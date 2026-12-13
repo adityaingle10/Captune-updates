@@ -1,19 +1,17 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "2.4.0",
-  "download_url": "https://github.com/user-attachments/files/36286299/Captune_Patch_v2.4.0.zip",
-  "sha256": "790921e868c3e6df3e198a5fb4be3a899cf852bab12369652b5ee832d5c158d3",
-  "changelog": "v2.4.0: New Liquid Glass Curves workspace (31 presets + AE Read/Apply), smart Save Selected Layer with B-Roll/SFX/Song popups, strict single-device license lock, instant host.jsx auto-reload fix, and cache-busted Update Preview popup.",
+  "latest_version": "2.5.0",
+  "download_url": "https://github.com/user-attachments/files/36287202/Captune_Patch_v2.5.0.zip",
+  "sha256": "a7e4ac760255fd05d0f03792cd5639c4c2734c877bcd37ef2b009a110dbab108",
+  "changelog": "v2.5.0: New Liquid Glass Comp workspace (Resolution + layer scaling, FPS, Duration, MBlur/FBlend, Purge Memory), fixed Curves & Presets Vault blur bug, cleaner Character Presets popup (double-click rename + red bin icon, no vertical bar or font subtitle), and clean minimalist Curve Editor logo.",
   "features": [
-    "New Curves workspace (Captions | Presets | Curves) with interactive Liquid Glass Bezier editor, draggable handles, live motion preview, 31 built-in presets, custom groups, Import/Export JSON, and real AE Read/Apply keyframes.",
-    "Presets Vault now supports Sound Effects (SFX) and Songs with dedicated filters, color tags, and playhead insertion (auto-disabling video track when saving a video clip as SFX).",
-    "Smart Save Selected Layer workflow: verifies layer selection with a Liquid Glass notice, asks Video layers to save as B-Roll or SFX, and asks Audio layers to save as SFX or Song (removed redundant + Add B-Roll button).",
-    "Strict single-device license lock: blocks sharing the same email + license key across a second PC (DEVICE_LOCKED) and enforces online verification on first-time activation."
+    "New Liquid Glass Comp panel next to Curves (Captions | Presets | Curves | Comp) with 1-click Resolution presets & custom W×H + proportional layer scaling, Frame Rate presets & custom FPS, Duration ±1s/±5s/±10s & custom seconds, Motion Blur / Frame Blending toggles, and Purge Memory.",
+    "Cleaner Character Presets & Presets Vault groups: double-click any group name to rename inline, with a sleek red trash-bin delete icon right beside the group name.",
+    "Redesigned minimalist Apple-style Bezier S-curve icon for the Curve Editor header."
   ],
   "fixes": [
-    "Fixed ExtendScript response error after 1-click updates by auto-reloading host.jsx into After Effects without requiring an AE restart, and fixed preset payload parsing.",
-    "Fixed Check for Updates to always open the clean Liquid Glass Update Available popup instead of dumping raw changelog text inline in Settings.",
-    "Added cache-busting timestamp query to version.json checks so GitHub CDN cache never delays new update detection."
+    "Fixed Curves Editor canvas, 31 curve preset thumbnails, and Presets Vault cards rendering blurred behind glass-card backdrop-filter layers in CEP 11.",
+    "Removed the stray vertical white bar and redundant font description line from Character Preset cards so only the clean preset name appears."
   ],
-  "published_at": "2026-12-13T14:26:29.946571"
+  "published_at": "2026-12-13T15:01:19.221006"
 }
