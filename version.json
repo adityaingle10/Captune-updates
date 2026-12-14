@@ -1,40 +1,24 @@
 {
-  "latest_version": "3.0.5",
+  "latest_version": "3.0.6",
   "release_date": "2026-12-14",
   "min_supported_version": "2.0.0",
-  "headline": "Inspect Layer Button, Copiable Logs & Live JSON Hotfix",
-  "download_url": "https://github.com/user-attachments/files/36313927/Captune_Patch_v3.0.5.zip",
-  "sha256": "3028c0933922422360023c6b8bc7500bff372fe58b3b722f7232d641600d92ca",
-  "size_bytes": 182745,
+  "headline": "Live Google Sheets Version Sync on Launch & Update",
+  "download_url": "https://github.com/user-attachments/files/36314542/Captune_Patch_v3.0.6.zip",
+  "sha256": "6ffa9268c2ded4e1c42c47cd92c4f62a77eedb8e084ac93db3e421ee6aa54d4c",
+  "size_bytes": 182953,
   "features": [
-    "Replaced 'Import & Align SRT' with a dedicated 'Inspect Layer' button in Actions & Recovery for the clean 2-step Inspect -> Generate workflow.",
-    "Made Processing & Diagnostic Log text directly selectable and added a 1-click Copy button in the log header bar."
+    "Automatically syncs each user's installed Captune version, LastSeenAt, and LastUpdatedAt timestamps to Google Sheets whenever they launch or update."
   ],
   "feature_demos": [
     {
       "type": "before_after",
-      "before": "Import & Align SRT",
-      "after": "Inspect Layer Button"
-    },
-    {
-      "type": "before_after",
-      "before": "Non-Copiable Logs",
-      "after": "Select + 1-Click Copy"
+      "before": "Static Install Version",
+      "after": "Live Sheets Version Sync"
     }
   ],
-  "fixes": [
-    "Force-upgraded the ExtendScript JSON serializer in memory on panel reload so Generate Captions and Import SRT work immediately without restarting After Effects."
-  ],
-  "fix_demos": [
-    {
-      "type": "before_after",
-      "before": "undefined: undefined",
-      "after": "Generate & SRT Working"
-    }
-  ],
+  "fixes": [],
+  "fix_demos": [],
   "changelog": [
-    "Replaced 'Import & Align SRT' with a dedicated 'Inspect Layer' button in Actions & Recovery.",
-    "Made Processing & Diagnostic Log text directly selectable with a 1-click Copy button.",
-    "Force-upgraded ExtendScript JSON.stringify in memory on panel reload, permanently fixing 'undefined: undefined' without restarting After Effects."
+    "Added automatic live version syncing to Google Sheets (AppVersion, LastSeenAt, and LastUpdatedAt) on every launch, update, and version restore."
   ]
 }
