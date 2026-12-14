@@ -1,34 +1,28 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.0.3",
-  "download_url": "https://github.com/user-attachments/files/36312631/Captune_Patch_v3.0.3.zip",
-  "sha256": "cbb4b000cdf8bda8d2d4ec3f281ba503668bd3c1d34742149e9b96fcae3aca94",
-  "changelog": "Fixed Generate Captions ExtendScript empty response error, fixed Pre-Update popup previews, and added a resizable Processing & Diagnostic Log panel.",
+  "latest_version": "3.0.4",
+  "download_url": "https://github.com/user-attachments/files/36313017/Captune_Patch_v3.0.4.zip",
+  "sha256": "d66a1051529857b1d9adb57b2279e67297d2a086e395e10be1b1b8eea9e61b0f",
+  "changelog": "Fixed Generate Captions returning 'undefined: undefined' in After Effects by correcting the ExtendScript ES3 JSON serializer.",
   "features": [
-    "Made the Processing & Diagnostic Log panel vertically resizable via a bottom Liquid Glass drag handle (double-click to reset)."
+    "Verified ES3 JSON serializer for After Effects ExtendScript — guarantees clean layer inspection and instant caption generation on fresh AE sessions."
   ],
   "fixes": [
-    "Fixed 'ExtendScript response error: (empty response)' blocking Generate Captions by adding a built-in ES3 JSON polyfill inside host.jsx for After Effects.",
-    "Fixed the Update Available popup to display each update's exact Before/After previews BEFORE updating instead of falling back to old placeholders."
+    "Fixed Generate Captions returning 'undefined: undefined' on After Effects by correcting the backspace escape in the ExtendScript JSON serializer."
   ],
-  "published_at": "2026-12-14T08:48:22.763879",
+  "published_at": "2026-12-14T08:58:28.941859",
   "feature_demos": [
     {
       "type": "before_after",
-      "before": "Fixed Log Height",
-      "after": "Drag-Resizable Logs"
+      "before": "undefined: undefined",
+      "after": "Instant Generate Ready"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Empty ExtendScript Error",
-      "after": "Instant Generate Ready"
-    },
-    {
-      "type": "before_after",
-      "before": "Stale Update Preview",
-      "after": "Live Pre-Update Preview"
+      "before": "Stuck on Inspecting Layer",
+      "after": "Captions Generate Instantly"
     }
   ]
 }
