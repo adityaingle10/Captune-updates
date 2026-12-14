@@ -1,28 +1,34 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.0.2",
-  "download_url": "https://github.com/user-attachments/files/36311870/Captune_Patch_v3.0.2.zip",
-  "sha256": "09cd4781c2871424bf1bbfa3d3da9d2d78647df2854cb1656a3ca8fdc570cdd7",
-  "changelog": "Fixed stuck layer inspection (now inspects strictly on Generate click) and upgraded auto-updater so any version != latest receives the latest update.",
+  "latest_version": "3.0.3",
+  "download_url": "https://github.com/user-attachments/files/36312631/Captune_Patch_v3.0.3.zip",
+  "sha256": "cbb4b000cdf8bda8d2d4ec3f281ba503668bd3c1d34742149e9b96fcae3aca94",
+  "changelog": "Fixed Generate Captions ExtendScript empty response error, fixed Pre-Update popup previews, and added a resizable Processing & Diagnostic Log panel.",
   "features": [
-    "Universal Updater: Anyone on any version that differs from the latest published release now automatically receives the update popup."
+    "Made the Processing & Diagnostic Log panel vertically resizable via a bottom Liquid Glass drag handle (double-click to reset)."
   ],
   "fixes": [
-    "Fixed 'Inspecting active AE layer...' getting stuck on launch — Captune now inspects the selected layer strictly when you click Generate, with full ExtendScript error recovery."
+    "Fixed 'ExtendScript response error: (empty response)' blocking Generate Captions by adding a built-in ES3 JSON polyfill inside host.jsx for After Effects.",
+    "Fixed the Update Available popup to display each update's exact Before/After previews BEFORE updating instead of falling back to old placeholders."
   ],
-  "published_at": "2026-12-14T08:29:48.075008",
+  "published_at": "2026-12-14T08:48:22.763879",
   "feature_demos": [
     {
       "type": "before_after",
-      "before": "Newer Versions Only",
-      "after": "Any Version → Latest"
+      "before": "Fixed Log Height",
+      "after": "Drag-Resizable Logs"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Stuck on Launch Inspect",
-      "after": "Inspects on Generate Only"
+      "before": "Empty ExtendScript Error",
+      "after": "Instant Generate Ready"
+    },
+    {
+      "type": "before_after",
+      "before": "Stale Update Preview",
+      "after": "Live Pre-Update Preview"
     }
   ]
 }
