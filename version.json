@@ -1,32 +1,23 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.5",
-  "download_url": "https://github.com/user-attachments/files/36327177/Captune_Patch_v3.1.5.zip",
-  "sha256": "5b27319fbc94a0e340f1874d5ff5e46228575b7fb648756e7c8bc31f4c99eba3",
-  "changelog": "Background Noise Remover (Comp Studio) & Cleaner Diagnostic Logs",
-  "features": [
-    "Added a new Noise Remover tab next to Duration in Comp Studio: select any video, audio, or pre-comp layer to remove background noise (Light / Balanced / Strong + optional Vocal Clarity Boost) and automatically insert a synced [Clean Audio] layer above it.",
-    "Cleaned up startup and license log messages to remove repeated 'Captune by Aditya' text (now shows crisp 'Captune v3.1.5')."
+  "latest_version": "3.1.6",
+  "download_url": "https://github.com/user-attachments/files/36327895/Captune_Patch_v3.1.6.zip",
+  "sha256": "c2ee9b48992a3f6717b7b3755b59b6da2691dada10023357b2c83ac1d88c3546",
+  "changelog": "Noise Remover Pre-Comp Support & Anti-Freeze Protection",
+  "features": [],
+  "feature_demos": [],
+  "fixes": [
+    "Fixed Noise Remover on Pre-Composed layers (both single-clip and multi-cut pre-comps) alongside video and audio layers, with non-blocking threaded FFmpeg (-nostdin -threads 2) and filter scripts so After Effects never hangs or goes Not Responding."
   ],
-  "feature_demos": [
+  "fix_demos": [
     {
       "type": "before_after",
-      "visual": "feat_noise_remover",
-      "before": "Background Noise & Hiss",
-      "after": "[Clean Audio] Clear Vocals",
+      "visual": "fix_noise_precomp_freeze",
+      "before": "Pre-Comp Error / AE Freeze",
+      "after": "Smooth Video, Audio & Pre-Comp",
       "before_tone": "bad",
-      "after_tone": "ok"
-    },
-    {
-      "type": "before_after",
-      "visual": "feat_clean_logs_v315",
-      "before": "Repeated Brand Text",
-      "after": "Clean Captune v3.1.5 Logs",
-      "before_tone": "warn",
       "after_tone": "ok"
     }
   ],
-  "fixes": [],
-  "fix_demos": [],
-  "published_at": "2026-12-14T19:08:00+05:30"
+  "published_at": "2026-12-14T19:23:00+05:30"
 }
