@@ -1,34 +1,23 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.2",
-  "download_url": "https://github.com/user-attachments/files/36324480/Captune_Patch_v3.1.2.zip",
-  "sha256": "24e935005a0cf6824deeaa1c2d23cec36f7f603d15e56cb750b2e6585e8ef8fd",
-  "changelog": "Clean Header Focus Rings, Balanced Lockup Spacing & Max Silence Gap Fit",
-  "features": [
-    "Refined spacing between Captune and by Aditya inside the 54px lockup and removed harsh square browser focus boxes on the logo and text links."
-  ],
-  "feature_demos": [
-    {
-      "type": "before_after",
-      "visual": "feat_header_polish_v312",
-      "before": "Square Focus & Tight Text",
-      "after": "Clean Rounded Lockup",
-      "before_tone": "warn",
-      "after_tone": "ok"
-    }
-  ],
+  "latest_version": "3.1.3",
+  "download_url": "https://github.com/user-attachments/files/36325060/Captune_Patch_v3.1.3.zip",
+  "sha256": "e084860dd52e753606424b1e2d0a31778ac9d6a0232ca0a9604de004f3047e7f",
+  "changelog": "Max Silence Gap Column Alignment Fix",
+  "features": [],
+  "feature_demos": [],
   "fixes": [
-    "Shortened 'Max Silence Gap (0 = All):' to 'Max Silence Gap' so the input stays cleanly inside the panel frame without overflowing."
+    "Removed the leftover hardcoded 148px label width on Max Silence Gap so its input box aligns flush with Roundness and V-Margin inside the panel frame."
   ],
   "fix_demos": [
     {
       "type": "before_after",
       "visual": "fix_max_silence_fit",
       "before": "Input Overflowing Frame",
-      "after": "Fits Cleanly Inside Panel",
+      "after": "Aligned Inside Frame",
       "before_tone": "bad",
       "after_tone": "ok"
     }
   ],
-  "published_at": "2026-12-14T18:25:00+05:30"
+  "published_at": "2026-12-14T18:29:00+05:30"
 }
