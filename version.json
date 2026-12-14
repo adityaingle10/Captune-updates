@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "release_date": "2026-12-14",
+  "brand": "Captune by Aditya",
+  "latest_version": "3.1.0",
   "download_url": "https://github.com/user-attachments/files/36319173/Captune_Patch_v3.1.0.zip",
   "sha256": "48838579c01833e4e3330efafb580348c1c01692553b802bd56e9d57c904a70d",
-  "headline": "Un-precompose Order Fix, Liquid Glass Tooltips & Tamper Guard",
+  "changelog": "Un-precompose Order Fix, Liquid Glass Tooltips & Tamper Guard",
   "features": [
     "Upgraded every hover tooltip across Captune to the unified Liquid Glass popup style — no more gray system tooltips.",
     "Made the Curves Preset Library drag-resizable, separated Comp and .ffx filter pills, removed '+' prefixes, and renamed Max Silence Gap.",
@@ -43,5 +43,6 @@
       "before_tone": "bad",
       "after_tone": "ok"
     }
-  ]
+  ],
+  "published_at": "2026-12-14T17:10:00+05:30"
 }
