@@ -1,28 +1,40 @@
 {
-  "brand": "Captune by Aditya",
-  "latest_version": "3.0.4",
-  "download_url": "https://github.com/user-attachments/files/36313017/Captune_Patch_v3.0.4.zip",
-  "sha256": "d66a1051529857b1d9adb57b2279e67297d2a086e395e10be1b1b8eea9e61b0f",
-  "changelog": "Fixed Generate Captions returning 'undefined: undefined' in After Effects by correcting the ExtendScript ES3 JSON serializer.",
+  "latest_version": "3.0.5",
+  "release_date": "2026-12-14",
+  "min_supported_version": "2.0.0",
+  "headline": "Inspect Layer Button, Copiable Logs & Live JSON Hotfix",
+  "download_url": "https://github.com/user-attachments/files/36313927/Captune_Patch_v3.0.5.zip",
+  "sha256": "3028c0933922422360023c6b8bc7500bff372fe58b3b722f7232d641600d92ca",
+  "size_bytes": 182745,
   "features": [
-    "Verified ES3 JSON serializer for After Effects ExtendScript — guarantees clean layer inspection and instant caption generation on fresh AE sessions."
+    "Replaced 'Import & Align SRT' with a dedicated 'Inspect Layer' button in Actions & Recovery for the clean 2-step Inspect -> Generate workflow.",
+    "Made Processing & Diagnostic Log text directly selectable and added a 1-click Copy button in the log header bar."
   ],
-  "fixes": [
-    "Fixed Generate Captions returning 'undefined: undefined' on After Effects by correcting the backspace escape in the ExtendScript JSON serializer."
-  ],
-  "published_at": "2026-12-14T08:58:28.941859",
   "feature_demos": [
     {
       "type": "before_after",
-      "before": "undefined: undefined",
-      "after": "Instant Generate Ready"
+      "before": "Import & Align SRT",
+      "after": "Inspect Layer Button"
+    },
+    {
+      "type": "before_after",
+      "before": "Non-Copiable Logs",
+      "after": "Select + 1-Click Copy"
     }
+  ],
+  "fixes": [
+    "Force-upgraded the ExtendScript JSON serializer in memory on panel reload so Generate Captions and Import SRT work immediately without restarting After Effects."
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Stuck on Inspecting Layer",
-      "after": "Captions Generate Instantly"
+      "before": "undefined: undefined",
+      "after": "Generate & SRT Working"
     }
+  ],
+  "changelog": [
+    "Replaced 'Import & Align SRT' with a dedicated 'Inspect Layer' button in Actions & Recovery.",
+    "Made Processing & Diagnostic Log text directly selectable with a 1-click Copy button.",
+    "Force-upgraded ExtendScript JSON.stringify in memory on panel reload, permanently fixing 'undefined: undefined' without restarting After Effects."
   ]
 }
