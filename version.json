@@ -1,28 +1,28 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.0.1",
-  "download_url": "https://github.com/user-attachments/files/36295604/Captune_Patch_v3.0.1.zip",
-  "sha256": "813e92948794a3adf30735534a1646e2d12819766ca9bf9be171c25097151298",
-  "changelog": "Larger circular Liquid Glass Invert Curve icon inside the same button, accurate Before/After icon showcase, and auto-hidden empty update sections.",
+  "latest_version": "3.0.2",
+  "download_url": "https://github.com/user-attachments/files/36311870/Captune_Patch_v3.0.2.zip",
+  "sha256": "09cd4781c2871424bf1bbfa3d3da9d2d78647df2854cb1656a3ca8fdc570cdd7",
+  "changelog": "Fixed stuck layer inspection (now inspects strictly on Generate click) and upgraded auto-updater so any version != latest receives the latest update.",
   "features": [
-    "Upgraded the Curve Editor Invert icon to a larger, bolder circular double-arrow Liquid Glass icon inside the same button, with a Before/After showcase preview."
+    "Universal Updater: Anyone on any version that differs from the latest published release now automatically receives the update popup."
   ],
   "fixes": [
-    "Auto-hid empty Bugs Fixed / New Features sections in the What's New modal and prevented showcase pills from wrapping or clipping."
+    "Fixed 'Inspecting active AE layer...' getting stuck on launch — Captune now inspects the selected layer strictly when you click Generate, with full ExtendScript error recovery."
   ],
-  "published_at": "2026-12-13T21:51:24.957112",
+  "published_at": "2026-12-14T08:29:48.075008",
   "feature_demos": [
     {
       "type": "before_after",
-      "before": "Small Crossed Icon",
-      "after": "⟳ Larger Circular Icon"
+      "before": "Newer Versions Only",
+      "after": "Any Version → Latest"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "before": "Empty Bugs Fixed Box",
-      "after": "Clean Auto-Hidden Layout"
+      "before": "Stuck on Launch Inspect",
+      "after": "Inspects on Generate Only"
     }
   ]
 }
