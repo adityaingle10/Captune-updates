@@ -1,34 +1,32 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.4",
-  "download_url": "https://github.com/user-attachments/files/36326000/Captune_Patch_v3.1.4.zip",
-  "sha256": "02b6fb184aa9f3e5a73d3e05d2474ec3ee88c8a2df571abdbbd95fdb90aa431a",
-  "changelog": "Accurate Update Preview Cards & Clean Empty-Section Handling",
+  "latest_version": "3.1.5",
+  "download_url": "https://github.com/user-attachments/files/36327177/Captune_Patch_v3.1.5.zip",
+  "sha256": "5b27319fbc94a0e340f1874d5ff5e46228575b7fb648756e7c8bc31f4c99eba3",
+  "changelog": "Background Noise Remover (Comp Studio) & Cleaner Diagnostic Logs",
   "features": [
-    "Removed all legacy placeholder fallback visuals (B-Roll Preview and Double-Click Rename) so every update preview card accurately reflects the exact change."
+    "Added a new Noise Remover tab next to Duration in Comp Studio: select any video, audio, or pre-comp layer to remove background noise (Light / Balanced / Strong + optional Vocal Clarity Boost) and automatically insert a synced [Clean Audio] layer above it.",
+    "Cleaned up startup and license log messages to remove repeated 'Captune by Aditya' text (now shows crisp 'Captune v3.1.5')."
   ],
   "feature_demos": [
     {
       "type": "before_after",
-      "visual": "feat_accurate_update_cards",
-      "before": "Unrelated Preview Cards",
-      "after": "Exact Change Previews",
+      "visual": "feat_noise_remover",
+      "before": "Background Noise & Hiss",
+      "after": "[Clean Audio] Clear Vocals",
       "before_tone": "bad",
       "after_tone": "ok"
-    }
-  ],
-  "fixes": [
-    "Auto-hides the What's Included section on bug-fix-only releases instead of duplicating the changelog title with an unrelated visual card."
-  ],
-  "fix_demos": [
+    },
     {
       "type": "before_after",
-      "visual": "fix_hide_empty_features",
-      "before": "Stale Fallback Section",
-      "after": "Clean Auto-Hidden Section",
+      "visual": "feat_clean_logs_v315",
+      "before": "Repeated Brand Text",
+      "after": "Clean Captune v3.1.5 Logs",
       "before_tone": "warn",
       "after_tone": "ok"
     }
   ],
-  "published_at": "2026-12-14T18:39:00+05:30"
+  "fixes": [],
+  "fix_demos": [],
+  "published_at": "2026-12-14T19:08:00+05:30"
 }
