@@ -15,21 +15,24 @@
       "before": "Gray Browser Tooltips",
       "after": "Liquid Glass Popups",
       "before_tone": "warn",
-      "after_tone": "info"
+      "after_tone": "info",
+      "type": "before_after"
     },
     {
       "visual": "feat_curve_resizer_vault",
       "before": "Fixed Grid & Merged Filter",
       "after": "Resizable Grid & Comp / .ffx",
       "before_tone": "warn",
-      "after_tone": "info"
+      "after_tone": "info",
+      "type": "before_after"
     },
     {
       "visual": "feat_licensed_security",
       "before": "Long Email Badge",
       "after": "Licensed / Tamper Guard",
       "before_tone": "warn",
-      "after_tone": "ok"
+      "after_tone": "ok",
+      "type": "before_after"
     }
   ],
   "fixes": [
@@ -41,7 +44,8 @@
       "before": "Inverted Top-to-Bottom",
       "after": "Exact Bottom-to-Top Order",
       "before_tone": "bad",
-      "after_tone": "ok"
+      "after_tone": "ok",
+      "type": "before_after"
     }
   ],
   "published_at": "2026-12-14T17:10:00+05:30"
