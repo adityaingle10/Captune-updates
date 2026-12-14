@@ -1,24 +1,47 @@
 {
-  "latest_version": "3.0.6",
+  "version": "3.1.0",
   "release_date": "2026-12-14",
-  "min_supported_version": "2.0.0",
-  "headline": "Live Google Sheets Version Sync on Launch & Update",
-  "download_url": "https://github.com/user-attachments/files/36314542/Captune_Patch_v3.0.6.zip",
-  "sha256": "6ffa9268c2ded4e1c42c47cd92c4f62a77eedb8e084ac93db3e421ee6aa54d4c",
-  "size_bytes": 182953,
+  "download_url": "https://github.com/user-attachments/files/36319173/Captune_Patch_v3.1.0.zip",
+  "sha256": "48838579c01833e4e3330efafb580348c1c01692553b802bd56e9d57c904a70d",
+  "headline": "Un-precompose Order Fix, Liquid Glass Tooltips & Tamper Guard",
   "features": [
-    "Automatically syncs each user's installed Captune version, LastSeenAt, and LastUpdatedAt timestamps to Google Sheets whenever they launch or update."
+    "Upgraded every hover tooltip across Captune to the unified Liquid Glass popup style — no more gray system tooltips.",
+    "Made the Curves Preset Library drag-resizable, separated Comp and .ffx filter pills, removed '+' prefixes, and renamed Max Silence Gap.",
+    "Streamlined the header pill to a crisp green 'Licensed' badge with zero-false-positive red 'Suspicious Activity Detected' tamper alerts synced to Google Sheets, plus clickable 'Captune by Aditya' Instagram links."
   ],
   "feature_demos": [
     {
-      "type": "before_after",
-      "before": "Static Install Version",
-      "after": "Live Sheets Version Sync"
+      "visual": "feat_glass_tooltips",
+      "before": "Gray Browser Tooltips",
+      "after": "Liquid Glass Popups",
+      "before_tone": "warn",
+      "after_tone": "info"
+    },
+    {
+      "visual": "feat_curve_resizer_vault",
+      "before": "Fixed Grid & Merged Filter",
+      "after": "Resizable Grid & Comp / .ffx",
+      "before_tone": "warn",
+      "after_tone": "info"
+    },
+    {
+      "visual": "feat_licensed_security",
+      "before": "Long Email Badge",
+      "after": "Licensed / Tamper Guard",
+      "before_tone": "warn",
+      "after_tone": "ok"
     }
   ],
-  "fixes": [],
-  "fix_demos": [],
-  "changelog": [
-    "Added automatic live version syncing to Google Sheets (AppVersion, LastSeenAt, and LastUpdatedAt) on every launch, update, and version restore."
+  "fixes": [
+    "Fixed Un-precompose inverting the layer sequence so unpacked layers now preserve exact bottom-to-top stacking order."
+  ],
+  "fix_demos": [
+    {
+      "visual": "fix_unprecompose_order",
+      "before": "Inverted Top-to-Bottom",
+      "after": "Exact Bottom-to-Top Order",
+      "before_tone": "bad",
+      "after_tone": "ok"
+    }
   ]
 }
