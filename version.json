@@ -1,8 +1,8 @@
 {
   "brand": "Captune by Aditya",
   "latest_version": "3.2.9",
-  "download_url": "https://github.com/user-attachments/files/36387635/Captune_Patch_v3.2.9.zip",
-  "sha256": "6e79e70ed7524d2df446ec9859f510b13b4bca741fe08a3f41dd70e8b62b6f0e",
+  "download_url": "https://github.com/user-attachments/files/36388234/Captune_Patch_v3.2.9.zip",
+  "sha256": "90ef55c40b8ca242be39de2bcda8e3f6b5c063b56c6f8a11b9753648ee8b9b12",
   "changelog": "Add Custom GIFs from Device & Instant Copy-Paste to Community Library",
   "features": [
     {
@@ -26,5 +26,5 @@
       }
     }
   ],
-  "published_at": "2026-12-15T14:44:15.258598"
+  "published_at": "2026-12-15T15:00:26.301935"
 }
