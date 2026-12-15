@@ -1,12 +1,16 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.1",
-  "download_url": "https://github.com/user-attachments/files/36390857/Captune_Patch_v3.3.1.zip",
-  "sha256": "08e95c9e9dafcc1794b3e2254a03262be6ba557befb57de1f8cbeaf53f603085",
-  "changelog": "Analytics graph now updates live when unchecking tasks",
-  "features": [],
-  "fixes": [
-    "Analytics bar now drops accurately when a To-Do task or edit is unchecked"
+  "latest_version": "3.3.2",
+  "download_url": "https://github.com/user-attachments/files/36392082/Captune_Patch_v3.3.2.zip",
+  "sha256": "3d921617f8f23a2ee6c630e8abb00e8cec82b6cddb3731f22543114692e8fee4",
+  "changelog": "Safer quick replies, faster note sync & 0% productivity fix",
+  "features": [
+    "Quick replies now fill the reply box before sending",
+    "Faster real-time Creator's Note & reply sync (8-10s)"
   ],
-  "published_at": "2026-12-15T15:51:51.129898"
+  "fixes": [
+    "Fixed Productivity showing 30% when 0 tasks are done",
+    "Creator's Note no longer closes on outside clicks"
+  ],
+  "published_at": "2026-12-15T16:16:44.531911"
 }
