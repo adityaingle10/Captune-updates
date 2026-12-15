@@ -1,42 +1,52 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.1",
-  "download_url": "https://github.com/user-attachments/files/36375940/Captune_Patch_v3.2.1.zip",
-  "sha256": "a855d89029707b7e6bb3790605da543113d257ae334f968f7a3e87d74d872fe7",
-  "changelog": "Captune v3.2.1: Liquid Glass 12-hour dial time picker with AM/PM & Date calendar toggle, minimal notification sound chime, direct custom reply box on Creator's Note, cleaner Notes History without timestamps, and refined Notes dashboard.",
+  "latest_version": "3.2.2",
+  "download_url": "https://github.com/user-attachments/files/36379460/Captune_Patch_v3.2.2.zip",
+  "sha256": "2e0dc8d3562590b9fdf14ae6afd2fe6e8e03db7f2e9601b97e5bfc140eddfa2a",
+  "changelog": "Captune v3.2.2: Report a Bug button in the header (auto-swaps for glowing Update pill), smarter Edits & Tasks To-Do list (default 3 edits, 0 = regular task, no date clutter), compact Notes History search bar, no overlapping Time Dial tip, and automatic curl retry fallback fixing ETIMEDOUT after downgrade.",
   "features": [
-    "Liquid Glass 12-Hour Time Dial: Single-click any date/time pill across To-Do List & Reminders to scrub time on an interactive tick-mark dial with AM/PM toggle and collapsible Date calendar.",
-    "Minimal Notification Tone: Crisp built-in sound chime plays automatically for Reminders, Creator's Notes, and 6-Hour Activity check-ins.",
-    "Direct Custom Replies: Type and send a custom reply directly inside the Creator's Note popup alongside one-tap quick replies.",
-    "Cleaner Notes Dashboard: Spacious Liquid Glass layout with tucked character counter, single-row mini To-Do progress bar, and uncluttered Notes History."
+    "Report a Bug Button: Quickly report issues anytime from the top bar next to Clear temp/cache (temporarily swaps to the glowing Update button when an update is ready).",
+    "Smarter Edits & Tasks To-Do List: Default Number of Edits is now 3, setting 0 creates a regular task, Date/Time clutter is removed from To-Do, and progress accurately reads Edits & Tasks.",
+    "Liquid Glass 12-Hour Time Dial & Minimal Chime: Drag or scroll the clean 12-hour tick dial in Reminders (with no overlapping tip popup) plus built-in notification chimes."
   ],
   "fixes": [
-    "Removed native white browser time dropdown & small clock icon, removed date/time clutter from Notes History, and simplified Enter Task Name and Number Of Edits hover tooltips."
+    "Fixed ETIMEDOUT errors when re-upgrading after a downgrade using automatic curl retry fallback, compacted the Notes History search bar, and synced all Before/After update visual previews."
   ],
-  "published_at": "2026-12-15T10:17:35.883016",
-  "headline": "Liquid Glass 12-Hour Time Dial, Minimal Notification Chime, Direct Custom Replies & Cleaner Notes UI",
+  "published_at": "2026-12-15T11:33:43.020595",
+  "headline": "Report a Bug Button, Smarter Edits & Tasks Progress, 12-Hour Time Dial & Bulletproof Updater",
   "feature_demos": [
     {
-      "visual": "feat_workspace_hub",
-      "text": "Liquid Glass 12-Hour Time Dial: Single-click any date/time pill across To-Do List & Reminders to drag or scroll an interactive tick-mark dial with a single-click AM/PM toggle and collapsible Date calendar."
+      "visual": "feat_report_bug",
+      "type": "how_it_works",
+      "pill": "Header Action",
+      "label": "Report a Bug ↔ Glowing Update",
+      "badge": "Direct",
+      "text": "Report a Bug Button: Quickly report issues anytime from the top bar next to Clear temp/cache (temporarily swaps to the glowing Update button when an update is ready)."
     },
     {
-      "visual": "feat_6hr_activity",
-      "text": "Minimal Notification Chime: Clean, subtle built-in notification tone plays automatically whenever a Reminder, Creator's Note, or 6-Hour Activity alert appears."
+      "visual": "feat_edits_and_tasks",
+      "type": "how_it_works",
+      "pill": "To-Do List",
+      "label": "Default 3 Edits • 0 = Task",
+      "badge": "Edits & Tasks",
+      "text": "Smarter Edits & Tasks To-Do List: Default Number of Edits is now 3, setting 0 creates a regular task, Date/Time clutter is removed from To-Do, and progress accurately reads 'Edits & Tasks'."
     },
     {
-      "visual": "feat_creators_note",
-      "text": "Direct Custom Replies: Write and send a custom message directly inside the Creator's Note popup alongside quick replies."
-    },
-    {
-      "visual": "feat_workspace_hub",
-      "text": "Cleaner Notes Dashboard: Spacious Liquid Glass cards, character counter tucked inside the note box, single-row mini To-Do progress bar, and uncluttered Notes History."
+      "visual": "feat_time_dial",
+      "type": "how_it_works",
+      "pill": "12-Hour Dial",
+      "label": "Clean Dial • No Tip Overlap",
+      "badge": "Reminders",
+      "text": "Liquid Glass 12-Hour Time Dial & Minimal Chime: Drag or scroll the clean 12-hour tick dial in Reminders (with no overlapping tip popup) plus built-in notification chimes."
     }
   ],
   "fix_demos": [
     {
-      "visual": "fix_responsive_logs",
-      "text": "Replaced the native white time dropdown & clock icon with the Liquid Glass 12-hour dial, removed timestamps from Notes History, and simplified Task Name & Number Of Edits hover tooltips."
+      "visual": "fix_updater_timeout",
+      "type": "before_after",
+      "before": "ETIMEDOUT & Oversized Search",
+      "after": "Auto-Retry Curl & Compact UI",
+      "text": "Fixed ETIMEDOUT errors when re-upgrading after a downgrade using automatic curl retry fallback, compacted the Notes History search bar, and synced all Before/After update visual previews."
     }
   ]
 }
