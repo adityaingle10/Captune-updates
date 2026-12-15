@@ -1,41 +1,23 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.7",
-  "download_url": "https://github.com/user-attachments/files/36362725/Captune_Patch_v3.1.7.zip",
-  "sha256": "351cd174b1c0522c23216232a5cbb858ec8bdb1b3e92fd9d32ba3691bc4cbbba",
-  "changelog": "Smart Fit/Ctrl→Fill, Centre in Comp & Flip X / Flip Y",
-  "features": [
-    "Combined Fit to Comp and Fill to Comp into one smart button — hover normally for Fit to Comp, or hold Ctrl while hovering to morph it into Fill to Comp.",
-    "Added a dedicated Centre in Comp button (replacing Fill to Comp) to move selected layer(s) to the exact visual centre of the composition in one click.",
-    "Added Flip X ↔ (below Freeze Frame) and Flip Y ↕ (below Reverse Keyframes) to mirror selected layers horizontally or vertically."
+  "latest_version": "3.1.8",
+  "download_url": "https://github.com/user-attachments/files/36363148/Captune_Patch_v3.1.8.zip",
+  "sha256": "7539f4a18740978591351eb7e206e4a6f4382851e373b2e65b444e127f6294f3",
+  "changelog": "Balanced Anchor + Flip X / Flip Y Layout & Single-Line Buttons",
+  "features": [],
+  "feature_demos": [],
+  "fixes": [
+    "Moved Flip X and Flip Y (without arrow icons) directly below the Anchor Point square to eliminate dead space, keep both columns flush in height, and keep all Comp Tool labels on a single crisp line."
   ],
-  "feature_demos": [
+  "fix_demos": [
     {
       "type": "before_after",
-      "visual": "feat_smart_fit_fill",
-      "before": "Separate Fit & Fill Buttons",
-      "after": "Fit to Comp (Ctrl → Fill)",
-      "before_tone": "warn",
-      "after_tone": "ok"
-    },
-    {
-      "type": "before_after",
-      "visual": "feat_centre_comp",
-      "before": "Manual Layer Centering",
-      "after": "1-Click Centre in Comp",
-      "before_tone": "warn",
-      "after_tone": "ok"
-    },
-    {
-      "type": "before_after",
-      "visual": "feat_flip_xy",
-      "before": "Manual Negative Scale",
-      "after": "Flip X ↔ & Flip Y ↕",
-      "before_tone": "warn",
+      "visual": "fix_anchor_flip_layout",
+      "before": "Blank Space & 2-Line Wrap",
+      "after": "Flip X/Y Under Anchor Pad",
+      "before_tone": "bad",
       "after_tone": "ok"
     }
   ],
-  "fixes": [],
-  "fix_demos": [],
-  "published_at": "2026-12-15T10:46:00+05:30"
+  "published_at": "2026-12-15T11:00:00+05:30"
 }
