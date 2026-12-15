@@ -1,23 +1,51 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.8",
-  "download_url": "https://github.com/user-attachments/files/36363148/Captune_Patch_v3.1.8.zip",
-  "sha256": "7539f4a18740978591351eb7e206e4a6f4382851e373b2e65b444e127f6294f3",
-  "changelog": "Balanced Anchor + Flip X / Flip Y Layout & Single-Line Buttons",
-  "features": [],
-  "feature_demos": [],
+  "latest_version": "3.1.9",
+  "download_url": "https://github.com/user-attachments/files/36366492/Captune_Patch_v3.1.9.zip",
+  "sha256": "68e55e8be663df05cb3b34165fe43d98594ddb00608230bab8f478eec4c88dae",
+  "changelog": "Captune v3.1.9: Workspace Hub (Notes, To-Do List, Reminders), Horizontal Layout & Screen Ratio Adapter, Creator's Note popups, 6-Hour IST Activity Check-In, and small-screen UI & log fixes.",
+  "features": [
+    "Creator's Note: Receive direct notes and announcements from the creator right inside Captune with one-tap quick replies.",
+    "New Workspace Panel (Notes, To-Do List & Reminders): Resizable text-only workspace with auto-saving pinned notes, tags, project task lists, reusable task templates, custom & quick reminders, and crash auto-recovery.",
+    "6-Hour IST Activity Check-In: Non-interrupting productivity summary popup every 6 hours (IST) showing completed tasks, active time, and notes created.",
+    "Horizontal Layout & Screen Ratio Adapter: Switch between Vertical and Horizontal layouts across all panels and set your screen size & ratio in Settings for compact laptops."
+  ],
   "fixes": [
-    "Moved Flip X and Flip Y (without arrow icons) directly below the Anchor Point square to eliminate dead space, keep both columns flush in height, and keep all Comp Tool labels on a single crisp line."
+    "Fixed cropped Comp Tools button labels on small laptop screens, shortened startup & license logs, and replaced the overflowing Show Logs text with a crisp chevron toggle inside the frame."
+  ],
+  "published_at": "2026-12-15T07:08:08.518320",
+  "feature_demos": [
+    {
+      "visual": "feat_creators_note",
+      "type": "before_after",
+      "before": "No Direct Creator Notes",
+      "after": "Creator's Note + Quick Replies"
+    },
+    {
+      "visual": "feat_workspace_hub",
+      "type": "before_after",
+      "before": "Captions • Presets • Curves • Comp",
+      "after": "+ Workspace (Notes • To-Do • Reminders)"
+    },
+    {
+      "visual": "feat_6hr_activity",
+      "type": "before_after",
+      "before": "No Session Progress Check-In",
+      "after": "6-Hour IST Activity Summary Ring"
+    },
+    {
+      "visual": "feat_horizontal_layout",
+      "type": "before_after",
+      "before": "Vertical Scroll Only on Laptops",
+      "after": "Horizontal Layout + Screen Ratio Fit"
+    }
   ],
   "fix_demos": [
     {
+      "visual": "fix_responsive_logs",
       "type": "before_after",
-      "visual": "fix_anchor_flip_layout",
-      "before": "Blank Space & 2-Line Wrap",
-      "after": "Flip X/Y Under Anchor Pad",
-      "before_tone": "bad",
-      "after_tone": "ok"
+      "before": "Cropped Labels & Show Logs Overflow",
+      "after": "Clean Fit + Arrow Toggle + Short Logs"
     }
-  ],
-  "published_at": "2026-12-15T11:00:00+05:30"
+  ]
 }
