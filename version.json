@@ -1,51 +1,42 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.1.9 patch",
-  "download_url": "https://github.com/user-attachments/files/36368173/Captune_Patch_v3.1.9.zip",
-  "sha256": "c1a61bdbfbf339e51ef5e7330372c2bca20c3597fc1f8672798cb9346626f99d",
-  "changelog": "Captune v3.1.9: Liquid Glass Workspace Hub (Notes, To-Do List, Reminders, Analytics), Draggable Tasks & Clean Calendar Popover, Horizontal Layout (Horizontally & Vertically Adjustable), Creator's Note (10 Quick Replies + View Replies Modal), 6-Hour IST Activity Check-In, and small-screen UI & log fixes.",
+  "latest_version": "3.2.0",
+  "download_url": "https://github.com/user-attachments/files/36373767/Captune_Patch_v3.2.0.zip",
+  "sha256": "6f94471f5d7371e31dbc989e4a392e856694f7e569b82a12397800b409d3a378",
+  "changelog": "Captune v3.2.0: Multi-Edit To-Do checkpoints, real 24-hour IST Analytics graph, expanded Creator's Note quick replies, +45 min reminders with title prompts, and Liquid Glass UI fixes across Settings, Workspace, and Presets.",
   "features": [
-    "Creator's Note: Receive direct notes and announcements from the creator right inside Captune with one-tap quick replies.",
-    "New Liquid Glass Workspace Panel (Notes, To-Do List, Reminders & Analytics): Draggable slider tabs, Quick Note + Upcoming Reminder + Notes History + 24h Analytics, draggable task reordering, default Today due date with clean Calendar popover, reusable task templates, and crash auto-recovery.",
-    "6-Hour IST Activity Check-In: Non-interrupting productivity summary popup every 6 hours (IST) showing completed tasks, active time, and notes created.",
-    "Horizontal Layout & Screen Ratio Adapter: Switch between Vertical and Horizontal layouts across all panels with both horizontally and vertically adjustable columns, plus Screen Size & Ratio Apply controls in Settings."
+    "Multi-Edit To-Do Checkpoints: Set Number of Edits per task (1-50) to auto-generate Edit 1, Edit 2, Edit 3... Liquid Glass checkboxes with live completion progress and drag-to-reorder.",
+    "Real 24-Hour IST Analytics Graph: Tracks live hourly active time, completed tasks & edits, notes, and caption/noise jobs across all 24 hours (IST) with interactive hover tooltips.",
+    "Expanded Creator's Note Quick Replies: Cleaner default replies, categorized + More replies popup, and interactive Questions, Technical Support & Feature Suggestions replies.",
+    "Upgraded Reminders: Added +45 min quick reminder alongside +15m, +30m, and +1h, plus instant title prompts before setting any quick reminder."
   ],
   "fixes": [
-    "Fixed cropped Comp Tools button labels on small laptop screens, shortened startup & license logs, and replaced the overflowing Show Logs text with a crisp chevron toggle inside the frame."
+    "Fixed Settings scrollbar clipping inside rounded corners, upgraded all Settings dropdowns to Liquid Glass, restored full-width Workspace slider with neat Reset Size button, and added spacing under Presets filter pills."
   ],
-  "published_at": "2026-12-15T07:50:10.724920",
+  "published_at": "2026-12-15T09:03:44.782968",
+  "headline": "Multi-Edit To-Do Checkpoints, Real 24h IST Analytics, Expanded Quick Replies & Liquid Glass Polish",
   "feature_demos": [
     {
-      "visual": "feat_creators_note",
-      "type": "before_after",
-      "before": "No Direct Creator Notes",
-      "after": "Creator's Note + 10 Quick Replies"
-    },
-    {
       "visual": "feat_workspace_hub",
-      "type": "before_after",
-      "before": "Captions • Presets • Curves • Comp",
-      "after": "+ Workspace (Notes • To-Do • Reminders • Analytics)"
+      "text": "Multi-Edit To-Do Checkpoints: Set Number of Edits per task (1–50) to auto-generate Edit 1, Edit 2, Edit 3... Liquid Glass checkboxes with live completion progress and drag-to-reorder."
     },
     {
       "visual": "feat_6hr_activity",
-      "type": "before_after",
-      "before": "No Session Progress Check-In",
-      "after": "6-Hour IST Activity Summary Ring"
+      "text": "Real 24-Hour IST Analytics Graph: Tracks live hourly active time, completed tasks & edits, notes, and caption/noise jobs across all 24 hours (IST) with interactive hover tooltips."
     },
     {
-      "visual": "feat_horizontal_layout",
-      "type": "before_after",
-      "before": "Vertical Scroll Only on Laptops",
-      "after": "2-Col Adjustable Horizontal Layout"
+      "visual": "feat_creators_note",
+      "text": "Expanded Creator's Note Quick Replies: Cleaner default replies, categorized + More replies popup, and interactive Questions, Technical Support & Feature Suggestions replies."
+    },
+    {
+      "visual": "feat_workspace_hub",
+      "text": "Upgraded Reminders: Added +45 min quick reminder alongside +15m, +30m, and +1h, plus instant title prompts before setting any quick reminder."
     }
   ],
   "fix_demos": [
     {
       "visual": "fix_responsive_logs",
-      "type": "before_after",
-      "before": "Cropped Labels & Show Logs Overflow",
-      "after": "Clean Fit + Arrow Toggle + Short Logs"
+      "text": "Fixed Settings scrollbar clipping inside rounded corners, upgraded all Settings dropdowns to Liquid Glass, restored full-width Workspace slider with neat Reset Size button, and added spacing under Presets filter pills."
     }
   ]
 }
