@@ -1,42 +1,42 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.0",
-  "download_url": "https://github.com/user-attachments/files/36373767/Captune_Patch_v3.2.0.zip",
-  "sha256": "6f94471f5d7371e31dbc989e4a392e856694f7e569b82a12397800b409d3a378",
-  "changelog": "Captune v3.2.0: Multi-Edit To-Do checkpoints, real 24-hour IST Analytics graph, expanded Creator's Note quick replies, +45 min reminders with title prompts, and Liquid Glass UI fixes across Settings, Workspace, and Presets.",
+  "latest_version": "3.2.1",
+  "download_url": "https://github.com/user-attachments/files/36375940/Captune_Patch_v3.2.1.zip",
+  "sha256": "a855d89029707b7e6bb3790605da543113d257ae334f968f7a3e87d74d872fe7",
+  "changelog": "Captune v3.2.1: Liquid Glass 12-hour dial time picker with AM/PM & Date calendar toggle, minimal notification sound chime, direct custom reply box on Creator's Note, cleaner Notes History without timestamps, and refined Notes dashboard.",
   "features": [
-    "Multi-Edit To-Do Checkpoints: Set Number of Edits per task (1-50) to auto-generate Edit 1, Edit 2, Edit 3... Liquid Glass checkboxes with live completion progress and drag-to-reorder.",
-    "Real 24-Hour IST Analytics Graph: Tracks live hourly active time, completed tasks & edits, notes, and caption/noise jobs across all 24 hours (IST) with interactive hover tooltips.",
-    "Expanded Creator's Note Quick Replies: Cleaner default replies, categorized + More replies popup, and interactive Questions, Technical Support & Feature Suggestions replies.",
-    "Upgraded Reminders: Added +45 min quick reminder alongside +15m, +30m, and +1h, plus instant title prompts before setting any quick reminder."
+    "Liquid Glass 12-Hour Time Dial: Single-click any date/time pill across To-Do List & Reminders to scrub time on an interactive tick-mark dial with AM/PM toggle and collapsible Date calendar.",
+    "Minimal Notification Tone: Crisp built-in sound chime plays automatically for Reminders, Creator's Notes, and 6-Hour Activity check-ins.",
+    "Direct Custom Replies: Type and send a custom reply directly inside the Creator's Note popup alongside one-tap quick replies.",
+    "Cleaner Notes Dashboard: Spacious Liquid Glass layout with tucked character counter, single-row mini To-Do progress bar, and uncluttered Notes History."
   ],
   "fixes": [
-    "Fixed Settings scrollbar clipping inside rounded corners, upgraded all Settings dropdowns to Liquid Glass, restored full-width Workspace slider with neat Reset Size button, and added spacing under Presets filter pills."
+    "Removed native white browser time dropdown & small clock icon, removed date/time clutter from Notes History, and simplified Enter Task Name and Number Of Edits hover tooltips."
   ],
-  "published_at": "2026-12-15T09:03:44.782968",
-  "headline": "Multi-Edit To-Do Checkpoints, Real 24h IST Analytics, Expanded Quick Replies & Liquid Glass Polish",
+  "published_at": "2026-12-15T10:17:35.883016",
+  "headline": "Liquid Glass 12-Hour Time Dial, Minimal Notification Chime, Direct Custom Replies & Cleaner Notes UI",
   "feature_demos": [
     {
       "visual": "feat_workspace_hub",
-      "text": "Multi-Edit To-Do Checkpoints: Set Number of Edits per task (1–50) to auto-generate Edit 1, Edit 2, Edit 3... Liquid Glass checkboxes with live completion progress and drag-to-reorder."
+      "text": "Liquid Glass 12-Hour Time Dial: Single-click any date/time pill across To-Do List & Reminders to drag or scroll an interactive tick-mark dial with a single-click AM/PM toggle and collapsible Date calendar."
     },
     {
       "visual": "feat_6hr_activity",
-      "text": "Real 24-Hour IST Analytics Graph: Tracks live hourly active time, completed tasks & edits, notes, and caption/noise jobs across all 24 hours (IST) with interactive hover tooltips."
+      "text": "Minimal Notification Chime: Clean, subtle built-in notification tone plays automatically whenever a Reminder, Creator's Note, or 6-Hour Activity alert appears."
     },
     {
       "visual": "feat_creators_note",
-      "text": "Expanded Creator's Note Quick Replies: Cleaner default replies, categorized + More replies popup, and interactive Questions, Technical Support & Feature Suggestions replies."
+      "text": "Direct Custom Replies: Write and send a custom message directly inside the Creator's Note popup alongside quick replies."
     },
     {
       "visual": "feat_workspace_hub",
-      "text": "Upgraded Reminders: Added +45 min quick reminder alongside +15m, +30m, and +1h, plus instant title prompts before setting any quick reminder."
+      "text": "Cleaner Notes Dashboard: Spacious Liquid Glass cards, character counter tucked inside the note box, single-row mini To-Do progress bar, and uncluttered Notes History."
     }
   ],
   "fix_demos": [
     {
       "visual": "fix_responsive_logs",
-      "text": "Fixed Settings scrollbar clipping inside rounded corners, upgraded all Settings dropdowns to Liquid Glass, restored full-width Workspace slider with neat Reset Size button, and added spacing under Presets filter pills."
+      "text": "Replaced the native white time dropdown & clock icon with the Liquid Glass 12-hour dial, removed timestamps from Notes History, and simplified Task Name & Number Of Edits hover tooltips."
     }
   ]
 }
