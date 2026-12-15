@@ -1,39 +1,39 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.5",
-  "download_url": "https://github.com/user-attachments/files/36382813/Captune_Patch_v3.2.5.zip",
-  "sha256": "9bd82458364aaa1235b3e75d92b883b34f604699b98a5168ae80eae00a447726",
-  "changelog": "GIFs in Creator's Notes, smart 0-100% 6-Hour Activity feedback, and live motion-graphics update previews.",
+  "latest_version": "3.2.6",
+  "download_url": "https://github.com/user-attachments/files/36383520/Captune_Patch_v3.2.6.zip",
+  "sha256": "88f861412df01150312ca14846f65015e0950fd3cf0f0706d0750d8bbdedd3f9",
+  "changelog": "Expanded GIF Library with Saved & Recent filters, Universal Community GIFs, and Before-Update Motion-Graphics parity.",
   "features": [
-    "GIFs in Creator's Notes: Receive animated GIFs in Creator's Notes and reply with searchable reaction GIFs right inside the popup."
+    "Expanded GIF Library with Saved & Recent Filters: Browse a huge categorized GIF library with Trending, Community, Recent, and Saved ★ tabs—plus star any GIF to bookmark it.",
+    "Universal Community GIF Library: Any GIF added via Paste URL is automatically shared into the Universal Community Library for everyone to enjoy and save."
   ],
   "fixes": [
-    "Smart 6-Hour Activity Feedback: Feedback headings and supporting text now match your exact completion percentage (0% to 100%) with cleaner spacing.",
-    "Motion-Graphics Update Previews: Before-update and What's New previews now use live animated motion graphics to accurately show each change."
+    "Before-Update Motion-Graphics Parity: Update previews now render live motion-graphics cards accurately both before updating and in What's New."
   ],
-  "published_at": "2026-12-15T12:56:05.992056",
-  "version": "3.2.5",
-  "headline": "GIFs in Creator's Notes, Smart 6-Hour Activity Feedback & Motion-Graphics Previews",
+  "published_at": "2026-12-15T13:11:19.367571",
+  "version": "3.2.6",
+  "headline": "Expanded GIF Library, Saved & Recent Filters & Universal Community GIFs",
   "feature_demos": [
     {
       "type": "before_after",
-      "visual": "feat_creator_gifs",
-      "before": "Text-only Creator's Notes & replies",
-      "after": "Animated GIFs in Notes & GIF replies"
+      "visual": "feat_huge_gif_library",
+      "before": "9-GIF list with no filters",
+      "after": "Huge Library + Recent & ★ Saved Tabs"
+    },
+    {
+      "type": "before_after",
+      "visual": "feat_universal_gif_url",
+      "before": "Private one-time GIF URL paste",
+      "after": "Universal Community GIF Library"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "visual": "fix_activity_pct_feedback",
-      "before": "0% Done -> Keep up the great work!",
-      "after": "0%-100% Accurate Tier Feedback + Spacing"
-    },
-    {
-      "type": "before_after",
       "visual": "feat_motion_update_previews",
-      "before": "Static preview cards",
-      "after": "Live Motion-Graphics Previews"
+      "before": "Basic Before-Update preview cards",
+      "after": "Accurate Motion-Graphics Previews"
     }
   ]
 }
