@@ -1,14 +1,12 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.0",
-  "download_url": "https://github.com/user-attachments/files/36389998/Captune_Patch_v3.3.0.zip",
-  "sha256": "0f6deb94dac5522350a68c8a1a54d0bfc6a7e95baf9737c03283fd2cbf1d44b9",
-  "changelog": "Compact Report button & cleaner update experience",
-  "features": [
-    "Renamed header button to concise \"Report\"",
-    "Quick bullet-point summary before updating",
-    "Visual motion-graphics What's New after updating"
+  "latest_version": "3.3.1",
+  "download_url": "https://github.com/user-attachments/files/36390857/Captune_Patch_v3.3.1.zip",
+  "sha256": "08e95c9e9dafcc1794b3e2254a03262be6ba557befb57de1f8cbeaf53f603085",
+  "changelog": "Analytics graph now updates live when unchecking tasks",
+  "features": [],
+  "fixes": [
+    "Analytics bar now drops accurately when a To-Do task or edit is unchecked"
   ],
-  "fixes": [],
-  "published_at": "2026-12-15T15:35:31.686010"
+  "published_at": "2026-12-15T15:51:51.129898"
 }
