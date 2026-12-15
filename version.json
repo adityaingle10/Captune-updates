@@ -1,30 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.9",
-  "download_url": "https://github.com/user-attachments/files/36388234/Captune_Patch_v3.2.9.zip",
-  "sha256": "90ef55c40b8ca242be39de2bcda8e3f6b5c063b56c6f8a11b9753648ee8b9b12",
-  "changelog": "Add Custom GIFs from Device & Instant Copy-Paste to Community Library",
+  "latest_version": "3.3.0",
+  "download_url": "https://github.com/user-attachments/files/36389998/Captune_Patch_v3.3.0.zip",
+  "sha256": "0f6deb94dac5522350a68c8a1a54d0bfc6a7e95baf9737c03283fd2cbf1d44b9",
+  "changelog": "Compact Report button & cleaner update experience",
   "features": [
-    {
-      "visual": "feat_add_custom_gif_device",
-      "text": "Add Custom GIFs from Your Device: Click 'Add GIF' in the GIF Library (or while replying to a Creator's Note) to upload any GIF from your laptop/PC straight into the shared Community Library for all users.",
-      "motion_card": {
-        "chip": "GIF",
-        "title": "Add GIF from Device",
-        "badge": "Community",
-        "caption": "Laptop / PC Upload → Shared with All Users"
-      }
-    }
+    "Renamed header button to concise \"Report\"",
+    "Quick bullet-point summary before updating",
+    "Visual motion-graphics What's New after updating"
   ],
-  "fixes": [
-    {
-      "visual": "fix_copypaste_gif_upload",
-      "text": "Copy-Paste GIF Fix: Removed manual URL entry and fixed direct Copy-Paste GIF/image uploading so pasted GIFs sync cleanly to the Community Library.",
-      "before_after": {
-        "before": "Paste Failing / URL Only",
-        "after": "Instant Copy-Paste Sync"
-      }
-    }
-  ],
-  "published_at": "2026-12-15T15:00:26.301935"
+  "fixes": [],
+  "published_at": "2026-12-15T15:35:31.686010"
 }
