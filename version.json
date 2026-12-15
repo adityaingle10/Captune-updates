@@ -1,37 +1,37 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.3",
-  "download_url": "https://github.com/user-attachments/files/36380948/Captune_Patch_v3.2.3.zip",
-  "sha256": "623ef9265d7c0f894b32589fb7ef4c95c5db1bbddf52164f2cdb9f493a723e1a",
-  "changelog": "Report a Bug fix and exact 1-minute Reminder time flexibility.",
+  "latest_version": "3.2.4",
+  "download_url": "https://github.com/user-attachments/files/36381593/Captune_Patch_v3.2.4.zip",
+  "sha256": "4f1fa300d19b86c9d52e0e114faec5bb724e85a1c133cb3bd9234061744f453e",
+  "changelog": "Background timeline reminder alerts and full-length bug reports.",
   "features": [],
   "fixes": [
-    "Report a Bug Fixed: Captune users can now report any bug or issue directly from the top bar without errors.",
-    "Exact Reminder Time Flexibility: The 12-hour Reminders dial now lets you choose any exact minute (e.g., 5:23 PM) by dragging, scrolling, or typing the time directly."
+    "Background Reminder Alerts Fixed: Reminders now fire on the exact minute with a Windows desktop notification and chime even while editing on the After Effects timeline or when Captune is unfocused.",
+    "Full-Length Bug Reports Fixed: Increased bug report limit to 2,000 characters and fixed message truncation so full bug reports are delivered completely."
   ],
-  "published_at": "2026-12-15T12:17:44.787107",
-  "version": "3.2.3",
-  "headline": "Report a Bug Fix & Exact Reminder Time Flexibility",
+  "published_at": "2026-12-15T12:32:25.507296",
+  "version": "3.2.4",
+  "headline": "Background Timeline Reminders & Full-Length Bug Reports",
   "feature_demos": [],
   "fix_demos": [
     {
-      "visual": "fix_bug_report_action",
-      "text": "Report a Bug Fixed: Captune users can now report any bug or issue directly from the top bar without errors.",
+      "visual": "fix_exact_reminder_time",
+      "text": "Background Reminder Alerts Fixed: Reminders now fire on the exact minute with a Windows desktop notification and chime even while editing on the After Effects timeline or when Captune is unfocused.",
       "before_after": {
-        "before_label": "v3.2.2",
-        "after_label": "v3.2.3",
-        "before_text": "Could not send: Unknown action.",
-        "after_text": "Bug report sent directly from top bar"
+        "before_label": "v3.2.3",
+        "after_label": "v3.2.4",
+        "before_text": "Only alerted after clicking back into Captune",
+        "after_text": "Fires on the exact minute with desktop toast + chime while editing"
       }
     },
     {
-      "visual": "fix_exact_reminder_time",
-      "text": "Exact Reminder Time Flexibility: The 12-hour Reminders dial now lets you choose any exact minute (e.g., 5:23 PM) by dragging, scrolling, or typing the time directly.",
+      "visual": "fix_bug_report_action",
+      "text": "Full-Length Bug Reports Fixed: Increased bug report limit to 2,000 characters and fixed message truncation so full bug reports are delivered completely.",
       "before_after": {
-        "before_label": "v3.2.2",
-        "after_label": "v3.2.3",
-        "before_text": "Snapped to 5-minute intervals only",
-        "after_text": "Any exact minute (e.g., 5:23 PM) via drag, scroll, or typing"
+        "before_label": "v3.2.3",
+        "after_label": "v3.2.4",
+        "before_text": "Long bug reports cut off at 200 characters",
+        "after_text": "Full bug reports up to 2,000 characters delivered intact"
       }
     }
   ]
