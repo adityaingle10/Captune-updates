@@ -1,39 +1,43 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.6",
-  "download_url": "https://github.com/user-attachments/files/36383520/Captune_Patch_v3.2.6.zip",
-  "sha256": "88f861412df01150312ca14846f65015e0950fd3cf0f0706d0750d8bbdedd3f9",
-  "changelog": "Expanded GIF Library with Saved & Recent filters, Universal Community GIFs, and Before-Update Motion-Graphics parity.",
+  "latest_version": "3.2.7",
+  "download_url": "https://github.com/user-attachments/files/36384585/Captune_Patch_v3.2.7.zip",
+  "sha256": "157529a68fd5511e905485ca2f90d54cd2d6189165efb2972ac39ae36e8bde43",
+  "changelog": "GIF Library in Settings, direct copy-paste GIFs from web/WhatsApp/Instagram, and Liquid Glass GIF tab slider.",
   "features": [
-    "Expanded GIF Library with Saved & Recent Filters: Browse a huge categorized GIF library with Trending, Community, Recent, and Saved ★ tabs—plus star any GIF to bookmark it.",
-    "Universal Community GIF Library: Any GIF added via Paste URL is automatically shared into the Universal Community Library for everyone to enjoy and save."
+    "GIF Library in Settings: Open the GIF Library anytime right from Settings to browse, star/save favorites, and add GIFs to the Community Library.",
+    "Direct Copy & Paste GIFs: Copy any GIF from the web, WhatsApp, or Instagram and paste it directly into the GIF Library bar to add it straight to Community."
   ],
   "fixes": [
-    "Before-Update Motion-Graphics Parity: Update previews now render live motion-graphics cards accurately both before updating and in What's New."
+    "Liquid Glass GIF Tabs & Cleaner Spacing: Renamed the modal to 'GIF Library', added the Liquid Glass sliding lens to Trending/Community/Recent/Saved, and refined spacing above the category scrollbar."
   ],
-  "published_at": "2026-12-15T13:11:19.367571",
-  "version": "3.2.6",
-  "headline": "Expanded GIF Library, Saved & Recent Filters & Universal Community GIFs",
+  "published_at": "2026-12-15T13:35:47.911958",
+  "version": "3.2.7",
+  "headline": "GIF Library in Settings, Direct Copy-Paste GIFs & Liquid Glass Slider Polish",
   "feature_demos": [
     {
-      "type": "before_after",
-      "visual": "feat_huge_gif_library",
-      "before": "9-GIF list with no filters",
-      "after": "Huge Library + Recent & ★ Saved Tabs"
+      "type": "motion_card",
+      "visual": "feat_gif_settings_access",
+      "badge": "Settings",
+      "title": "GIF Library",
+      "status": "Open Anytime",
+      "bar_text": "Browse, ★ Save & Add GIFs straight from Settings"
     },
     {
-      "type": "before_after",
-      "visual": "feat_universal_gif_url",
-      "before": "Private one-time GIF URL paste",
-      "after": "Universal Community GIF Library"
+      "type": "motion_card",
+      "visual": "feat_gif_clipboard_paste",
+      "badge": "Ctrl+V",
+      "title": "Copy & Paste Any GIF",
+      "status": "+ Community",
+      "bar_text": "Web • WhatsApp • Instagram → Paste to Community"
     }
   ],
   "fix_demos": [
     {
       "type": "before_after",
-      "visual": "feat_motion_update_previews",
-      "before": "Basic Before-Update preview cards",
-      "after": "Accurate Motion-Graphics Previews"
+      "visual": "fix_gif_liquid_slider",
+      "before": "Static Tabs & Tight Bar",
+      "after": "Liquid Glass Slider + Clean Gap"
     }
   ]
 }
