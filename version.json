@@ -1,40 +1,30 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.2.8",
-  "download_url": "https://github.com/user-attachments/files/36386493/Captune_Patch_v3.2.8.zip",
-  "sha256": "d16d1ec8a7ec20cf861bf8b8b2660c70f7488db7bef67f1213f162724c8e6c0e",
-  "changelog": "Adaptive GIF Display, Liquid Glass Context Menu & WhatsApp/Web GIF Paste Fix",
+  "latest_version": "3.2.9",
+  "download_url": "https://github.com/user-attachments/files/36387635/Captune_Patch_v3.2.9.zip",
+  "sha256": "6e79e70ed7524d2df446ec9859f510b13b4bca741fe08a3f41dd70e8b62b6f0e",
+  "changelog": "Add Custom GIFs from Device & Instant Copy-Paste to Community Library",
   "features": [
     {
-      "visual": "feat_gif_adaptive_view",
-      "text": "Adaptive GIF Display: Sent and received GIFs in Creator's Notes now automatically adapt to their true aspect ratio (portrait, square, or wide) with zero blank side space.",
+      "visual": "feat_add_custom_gif_device",
+      "text": "Add Custom GIFs from Your Device: Click 'Add GIF' in the GIF Library (or while replying to a Creator's Note) to upload any GIF from your laptop/PC straight into the shared Community Library for all users.",
       "motion_card": {
         "chip": "GIF",
-        "title": "Adaptive Ratio View",
-        "badge": "Zero Gaps",
-        "caption": "Portrait 9:16 • Square 1:1 • Landscape 16:9"
-      }
-    },
-    {
-      "visual": "feat_glass_context_menu",
-      "text": "Liquid Glass Right-Click Menu & Resizable GIF Library: Replaced the white right-click menu with Captune's Liquid Glass menu, upgraded the GIF Library slider, and made the GIF Library freely resizable.",
-      "motion_card": {
-        "chip": "UI",
-        "title": "Liquid Glass Menu",
-        "badge": "Resizable",
-        "caption": "Dark Glass Right-Click • Electric Blue Slider"
+        "title": "Add GIF from Device",
+        "badge": "Community",
+        "caption": "Laptop / PC Upload → Shared with All Users"
       }
     }
   ],
   "fixes": [
     {
-      "visual": "fix_gif_paste_links",
-      "text": "WhatsApp & Web GIF Link Paste Fix: Pasting GIFs from WhatsApp Desktop or web GIF links (GIPHY/Tenor) now resolves and displays cleanly, and GIF replies close the note immediately after sending.",
+      "visual": "fix_copypaste_gif_upload",
+      "text": "Copy-Paste GIF Fix: Removed manual URL entry and fixed direct Copy-Paste GIF/image uploading so pasted GIFs sync cleanly to the Community Library.",
       "before_after": {
-        "before": "Broken Web / WA Paste",
-        "after": "Instant GIF & Clean Close"
+        "before": "Paste Failing / URL Only",
+        "after": "Instant Copy-Paste Sync"
       }
     }
   ],
-  "published_at": "2026-12-15T14:18:59.035329"
+  "published_at": "2026-12-15T14:44:15.258598"
 }
