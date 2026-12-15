@@ -1,16 +1,12 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.2",
-  "download_url": "https://github.com/user-attachments/files/36392082/Captune_Patch_v3.3.2.zip",
-  "sha256": "3d921617f8f23a2ee6c630e8abb00e8cec82b6cddb3731f22543114692e8fee4",
-  "changelog": "Safer quick replies, faster note sync & 0% productivity fix",
-  "features": [
-    "Quick replies now fill the reply box before sending",
-    "Faster real-time Creator's Note & reply sync (8-10s)"
-  ],
+  "latest_version": "3.3.3",
+  "download_url": "https://github.com/user-attachments/files/36392787/Captune_Patch_v3.3.3.zip",
+  "sha256": "cbe99d2fcde25f99e141e86e52cb7a3da3afa30d1b42274296f664afcd635fc4",
+  "changelog": "Fixed Creator's Note re-opening after GIF replies",
+  "features": [],
   "fixes": [
-    "Fixed Productivity showing 30% when 0 tasks are done",
-    "Creator's Note no longer closes on outside clicks"
+    "Creator's Note now closes cleanly after GIF replies without re-opening"
   ],
-  "published_at": "2026-12-15T16:16:44.531911"
+  "published_at": "2026-12-15T16:35:10.963988"
 }
