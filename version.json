@@ -1,12 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.9",
-  "download_url": "https://github.com/user-attachments/files/36443865/Captune_Patch_v3.3.9.zip",
-  "sha256": "bdcd1c5c193fd1f088236b6847a5f307ece5aa62dcffd5b7fe7c4407097ba59b",
-  "changelog": "Live Character Panel auto-sync when selecting or double-clicking AE Text Layers",
+  "latest_version": "3.4.0",
+  "download_url": "https://github.com/user-attachments/files/36444704/v3.4.0.zip",
+  "sha256": "b63120610a9582f5492e9466a63c57a05179cf1f9953457464b1f34ebaba2260",
+  "changelog": "Live Character Panel & Drag Scrubbers",
   "features": [
-    "Selecting or double-clicking any Text Layer in After Effects now auto-syncs its live Character settings into Captune's Character panel"
+    "Added After Effects-style left-click + horizontal drag scrubbers to all 8 Character numeric controls (hold Shift for 10x speed, Alt for fine precision)."
   ],
-  "fixes": [],
-  "published_at": "2026-12-16T13:54:39.089253"
+  "fixes": [
+    "Fixed Character panel edits not applying to the selected After Effects Text Layer. Fonts, weights/styles, colors, toggles, and numeric values now update AE live in real time.",
+    "Added exact OpenType/TrueType PostScript font resolution so font families and styles switch reliably in AE 2022 through AE 2026."
+  ],
+  "published_at": "2026-12-16T14:08:45.565512"
 }
