@@ -1,16 +1,12 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.8",
-  "download_url": "https://github.com/user-attachments/files/36443003/Captune_Patch_v3.3.8.zip",
-  "sha256": "df673c1e923b3a4838d287fbdd4d6f9a02faca7271504b435867eeaa20f713f4",
-  "changelog": "Double-click to rename sub-tasks, unified Tasks progress label, and Analytics across all Workspace tabs",
+  "latest_version": "3.3.9",
+  "download_url": "https://github.com/user-attachments/files/36443865/Captune_Patch_v3.3.9.zip",
+  "sha256": "bdcd1c5c193fd1f088236b6847a5f307ece5aa62dcffd5b7fe7c4407097ba59b",
+  "changelog": "Live Character Panel auto-sync when selecting or double-clicking AE Text Layers",
   "features": [
-    "Sub-tasks (Task 1, Task 2, ...) can now be renamed inline by double-clicking",
-    "Analytics section now stays visible across Notes, To-Do List, and Reminders"
+    "Selecting or double-clicking any Text Layer in After Effects now auto-syncs its live Character settings into Captune's Character panel"
   ],
-  "fixes": [
-    "Progress bar now displays 'Tasks' (e.g. 2 / 8 Tasks (25%)) instead of 'Edits & Tasks'",
-    "Renamed 'Number Of Edits' input label to 'Number of tasks'"
-  ],
-  "published_at": "2026-12-16T13:39:54.473026"
+  "fixes": [],
+  "published_at": "2026-12-16T13:54:39.089253"
 }
