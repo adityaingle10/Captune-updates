@@ -1,12 +1,16 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.5",
-  "download_url": "https://github.com/user-attachments/files/36428931/Captune_Patch_v3.3.5.zip",
-  "sha256": "1f0766f96468926501f99d036c0c8632ba89a079fde49073ef7280da2e35e608",
-  "changelog": "Fixed Analytics graph to show 0/100 at 0% productivity",
-  "features": [],
-  "fixes": [
-    "Analytics graph now shows Score: 0/100 and a flat baseline bar at 0% productivity, scaling 1:1 with completed tasks"
+  "latest_version": "3.3.6",
+  "download_url": "https://github.com/user-attachments/files/36432640/Captune_Patch_v3.3.6.zip",
+  "sha256": "d458b9f899daebf49e0046a921f9a205841a7c3d5fac2f830484bb4d59d5d714",
+  "changelog": "Image/Logo detection, B-Roll Video & Image filters, and Save with/without Effects & Keyframes toggle",
+  "features": [
+    "Image layers (PNG, JPEG, etc.) now detect as Image with B-Roll (Video & image) and Logo (Watermarks and logos) options",
+    "Added Video and Image sub-filters under B-Rolls, plus a Logos filter pill",
+    "Added checkbox when saving any layer to include or exclude timeline effects, keyframes, and modifications"
   ],
-  "published_at": "2026-12-16T10:20:09.500313"
+  "fixes": [
+    "Changed Save modal label to concise 'Save as' and removed long dashes across the Captune UI"
+  ],
+  "published_at": "2026-12-16T11:25:08.505669"
 }
