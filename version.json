@@ -1,15 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.0",
-  "download_url": "https://github.com/user-attachments/files/36444704/v3.4.0.zip",
-  "sha256": "b63120610a9582f5492e9466a63c57a05179cf1f9953457464b1f34ebaba2260",
-  "changelog": "Live Character Panel & Drag Scrubbers",
-  "features": [
-    "Added After Effects-style left-click + horizontal drag scrubbers to all 8 Character numeric controls (hold Shift for 10x speed, Alt for fine precision)."
-  ],
+  "latest_version": "3.4.1",
+  "download_url": "https://github.com/user-attachments/files/36446023/Captune_Patch_v3.4.1.zip",
+  "sha256": "877aeb502fb11d90814da8cb2895eed4b109a6d78ef8a071e57b88c08a3fc460",
+  "changelog": "Text Editing Stability & Save Fix",
+  "features": [],
   "fixes": [
-    "Fixed Character panel edits not applying to the selected After Effects Text Layer. Fonts, weights/styles, colors, toggles, and numeric values now update AE live in real time.",
-    "Added exact OpenType/TrueType PostScript font resolution so font families and styles switch reliably in AE 2022 through AE 2026."
+    "Fixed AE text cursor jumping to the start while double-clicking or typing in Text Layers (Character sync now triggers only when hovering or focusing Captune, never interrupting AE Type Tool).",
+    "Fixed an ExtendScript JSON parsing error when saving Text Layers containing Shift+Enter soft line breaks or control characters into Presets.",
+    "Simplified the no-layer-selected alert message to Please select a layer."
   ],
-  "published_at": "2026-12-16T14:08:45.565512"
+  "published_at": "2026-12-16T14:27:50.058648"
 }
