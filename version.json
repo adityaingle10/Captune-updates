@@ -1,12 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.3",
-  "download_url": "https://github.com/user-attachments/files/36392787/Captune_Patch_v3.3.3.zip",
-  "sha256": "cbe99d2fcde25f99e141e86e52cb7a3da3afa30d1b42274296f664afcd635fc4",
-  "changelog": "Fixed Creator's Note re-opening after GIF replies",
-  "features": [],
-  "fixes": [
-    "Creator's Note now closes cleanly after GIF replies without re-opening"
+  "latest_version": "3.3.4",
+  "download_url": "https://github.com/user-attachments/files/36428558/Captune_Patch_v3.3.4.zip",
+  "sha256": "927a044733380e66444d1b815f43a5ebf160ef2faf7b71f349c590748e607fc5",
+  "changelog": "Accurate 0-100% Analytics graph & moved support/feature categories into Report pop-up",
+  "features": [
+    "Moved Questions & Clarifications, Technical Support, and Feature Requests & Suggestions from Creator's Note into the Report pop-up"
   ],
-  "published_at": "2026-12-15T16:35:10.963988"
+  "fixes": [
+    "Fixed Analytics graph to use a true fixed 0-100% scale so score 44 and 100 show accurate bar heights",
+    "Checking/unchecking tasks no longer shrinks previous hours' grey bars, and 0/8 tasks stays near baseline"
+  ],
+  "published_at": "2026-12-16T10:12:01.460892"
 }
