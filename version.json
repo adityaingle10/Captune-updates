@@ -1,16 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.6",
-  "download_url": "https://github.com/user-attachments/files/36432640/Captune_Patch_v3.3.6.zip",
-  "sha256": "d458b9f899daebf49e0046a921f9a205841a7c3d5fac2f830484bb4d59d5d714",
-  "changelog": "Image/Logo detection, B-Roll Video & Image filters, and Save with/without Effects & Keyframes toggle",
+  "latest_version": "3.3.7",
+  "download_url": "https://github.com/user-attachments/files/36437705/Captune_Patch_v3.3.7.zip",
+  "sha256": "57881b92d0e3c41a79dc07af3417ea5c02ba83a0445b25512c63797c1490d7c9",
+  "changelog": "Audio Levels & keyframes saving for Songs/SFX/Audio + non-sticky Anchor Point grid",
   "features": [
-    "Image layers (PNG, JPEG, etc.) now detect as Image with B-Roll (Video & image) and Logo (Watermarks and logos) options",
-    "Added Video and Image sub-filters under B-Rolls, plus a Logos filter pill",
-    "Added checkbox when saving any layer to include or exclude timeline effects, keyframes, and modifications"
+    "Audio layers, Songs, SFX, and video layers with audio now save and restore Audio Levels, audio keyframes, and audio effects"
   ],
   "fixes": [
-    "Changed Save modal label to concise 'Save as' and removed long dashes across the Captune UI"
+    "Anchor Point grid buttons no longer stay highlighted after clicking"
   ],
-  "published_at": "2026-12-16T11:25:08.505669"
+  "published_at": "2026-12-16T12:23:04.512893"
 }
