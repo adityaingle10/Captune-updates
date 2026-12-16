@@ -1,14 +1,16 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.7",
-  "download_url": "https://github.com/user-attachments/files/36437705/Captune_Patch_v3.3.7.zip",
-  "sha256": "57881b92d0e3c41a79dc07af3417ea5c02ba83a0445b25512c63797c1490d7c9",
-  "changelog": "Audio Levels & keyframes saving for Songs/SFX/Audio + non-sticky Anchor Point grid",
+  "latest_version": "3.3.8",
+  "download_url": "https://github.com/user-attachments/files/36443003/Captune_Patch_v3.3.8.zip",
+  "sha256": "df673c1e923b3a4838d287fbdd4d6f9a02faca7271504b435867eeaa20f713f4",
+  "changelog": "Double-click to rename sub-tasks, unified Tasks progress label, and Analytics across all Workspace tabs",
   "features": [
-    "Audio layers, Songs, SFX, and video layers with audio now save and restore Audio Levels, audio keyframes, and audio effects"
+    "Sub-tasks (Task 1, Task 2, ...) can now be renamed inline by double-clicking",
+    "Analytics section now stays visible across Notes, To-Do List, and Reminders"
   ],
   "fixes": [
-    "Anchor Point grid buttons no longer stay highlighted after clicking"
+    "Progress bar now displays 'Tasks' (e.g. 2 / 8 Tasks (25%)) instead of 'Edits & Tasks'",
+    "Renamed 'Number Of Edits' input label to 'Number of tasks'"
   ],
-  "published_at": "2026-12-16T12:23:04.512893"
+  "published_at": "2026-12-16T13:39:54.473026"
 }
