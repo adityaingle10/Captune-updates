@@ -1,15 +1,12 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.3.4",
-  "download_url": "https://github.com/user-attachments/files/36428558/Captune_Patch_v3.3.4.zip",
-  "sha256": "927a044733380e66444d1b815f43a5ebf160ef2faf7b71f349c590748e607fc5",
-  "changelog": "Accurate 0-100% Analytics graph & moved support/feature categories into Report pop-up",
-  "features": [
-    "Moved Questions & Clarifications, Technical Support, and Feature Requests & Suggestions from Creator's Note into the Report pop-up"
-  ],
+  "latest_version": "3.3.5",
+  "download_url": "https://github.com/user-attachments/files/36428931/Captune_Patch_v3.3.5.zip",
+  "sha256": "1f0766f96468926501f99d036c0c8632ba89a079fde49073ef7280da2e35e608",
+  "changelog": "Fixed Analytics graph to show 0/100 at 0% productivity",
+  "features": [],
   "fixes": [
-    "Fixed Analytics graph to use a true fixed 0-100% scale so score 44 and 100 show accurate bar heights",
-    "Checking/unchecking tasks no longer shrinks previous hours' grey bars, and 0/8 tasks stays near baseline"
+    "Analytics graph now shows Score: 0/100 and a flat baseline bar at 0% productivity, scaling 1:1 with completed tasks"
   ],
-  "published_at": "2026-12-16T10:12:01.460892"
+  "published_at": "2026-12-16T10:20:09.500313"
 }
