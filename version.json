@@ -1,14 +1,12 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.1",
-  "download_url": "https://github.com/user-attachments/files/36446023/Captune_Patch_v3.4.1.zip",
-  "sha256": "877aeb502fb11d90814da8cb2895eed4b109a6d78ef8a071e57b88c08a3fc460",
-  "changelog": "Text Editing Stability & Save Fix",
+  "latest_version": "3.4.2",
+  "download_url": "https://github.com/user-attachments/files/36447607/Captune_Patch_v3.4.2.zip",
+  "sha256": "5573734bc18e41b583f599b1a89746bd945dbab61c9eb59cac86ba856d03d6ad",
+  "changelog": "Character Sync After Undo & Redo",
   "features": [],
   "fixes": [
-    "Fixed AE text cursor jumping to the start while double-clicking or typing in Text Layers (Character sync now triggers only when hovering or focusing Captune, never interrupting AE Type Tool).",
-    "Fixed an ExtendScript JSON parsing error when saving Text Layers containing Shift+Enter soft line breaks or control characters into Presets.",
-    "Simplified the no-layer-selected alert message to Please select a layer."
+    "Fixed Character panel not refreshing to the latest After Effects text settings after Undo (Ctrl+Z) or Redo (Ctrl+Shift+Z), while keeping AE text editing uninterrupted."
   ],
-  "published_at": "2026-12-16T14:27:50.058648"
+  "published_at": "2026-12-16T14:45:08.567342"
 }
