@@ -1,15 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.5",
-  "download_url": "https://github.com/user-attachments/files/36591122/Captune_Patch_v3.4.5.zip",
-  "sha256": "12099e48b65ca87022ded9a9554eb5fd66006ff276f345860fc8e36c257d5a02",
-  "changelog": "Color Picker OK/Cancel & 1-Step Undo Sync",
-  "features": [
-    "Added OK and Cancel buttons to the Color Picker popup (Cancel cleanly reverts your color in both Captune and After Effects)."
-  ],
+  "latest_version": "3.4.6",
+  "download_url": "https://github.com/user-attachments/files/36597016/Captune_Patch_v3.4.6.zip",
+  "sha256": "576ae7ad8f3e9baba5c7436b022647c14d418c5ceb99a5fda42a2f344ff4c643",
+  "changelog": "Per-Line & Per-Word Readback Fix",
+  "features": [],
   "fixes": [
-    "Collapsed live scrubber drags and Color Picker drags into a single After Effects Undo step so 1 Ctrl+Z / Ctrl+Shift+Z reverts or redoes the entire edit.",
-    "Re-selecting any Text Layer now reads back both base Character settings and live Captune per-line/per-word overrides directly from After Effects."
+    "Fixed Baseline, Scale, and Tracking values resetting to 0 in Captune when deselecting and re-selecting a Text Layer with per-line or per-word overrides.",
+    "Added a subtle blue indicator dot on Line and Word chips that have active overrides."
   ],
-  "published_at": "2026-12-19T14:57:31.614522"
+  "published_at": "2026-12-19T17:29:09.422755"
 }
