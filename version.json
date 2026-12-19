@@ -1,13 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.6",
-  "download_url": "https://github.com/user-attachments/files/36597016/Captune_Patch_v3.4.6.zip",
-  "sha256": "576ae7ad8f3e9baba5c7436b022647c14d418c5ceb99a5fda42a2f344ff4c643",
-  "changelog": "Per-Line & Per-Word Readback Fix",
-  "features": [],
-  "fixes": [
-    "Fixed Baseline, Scale, and Tracking values resetting to 0 in Captune when deselecting and re-selecting a Text Layer with per-line or per-word overrides.",
-    "Added a subtle blue indicator dot on Line and Word chips that have active overrides."
+  "latest_version": "3.4.7",
+  "download_url": "https://github.com/user-attachments/files/36597235/Captune_Patch_v3.4.7.zip",
+  "sha256": "872397f87d54d81404201332280d3bdc639314718a054243ad2c5ea78bca2116",
+  "changelog": "Exact 1-Step Undo Sync & Live AE Readback",
+  "features": [
+    "Re-selecting any Text Layer reads back both live AE Character values and active Captune per-line/per-word overrides with an animated blue indicator dot on modified chips."
   ],
-  "published_at": "2026-12-19T17:29:09.422755"
+  "fixes": [
+    "Fixed Baseline and scrubber Undo stopping at 1 instead of 0 by collapsing preview undo steps and Ctrl+Z readbacks in separate awaited AE turns.",
+    "Replaced generic What's New placeholders with accurate animated Captune UI motion graphics."
+  ],
+  "published_at": "2026-12-19T19:47:32.844434"
 }
