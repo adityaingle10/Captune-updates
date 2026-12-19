@@ -1,13 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.3",
-  "download_url": "https://github.com/user-attachments/files/36590429/Captune_Patch_v3.4.3.zip",
-  "sha256": "ffb169aaa7700b545ff58d0fa595f9c4a971cd6dea0c9c7d76d9bfcb509df0e3",
-  "changelog": "Per-Line & Per-Word Text Styling",
-  "features": [
-    "Added a Target selector (All / Lines / Words) to the Character panel so you can style any individual line or word (Baseline, Size, Scale, Tracking, Fill & Stroke) independently on AE 2022 through AE 2026.",
-    "Supports Ctrl+click multi-selection for lines or words, non-destructive Text Animators on AE 2022, native characterRange on AE 24.3+, and 1-click Reset."
+  "latest_version": "3.4.4",
+  "download_url": "https://github.com/user-attachments/files/36590620/Captune_Patch_v3.4.4.zip",
+  "sha256": "869858d2ed6a1811dcc9c2a9899896e80e537a7f134f4d98aa9460bae3806f09",
+  "changelog": "Per-Line / Per-Word Fix & Instant Undo Sync",
+  "features": [],
+  "fixes": [
+    "Fixed Lines and Words targeting in AE 2022 so Baseline, Size, Scale, Tracking, Fill, and Stroke properly apply to the exact selected line(s) or word(s).",
+    "Fixed Character panel not updating after Undo (Ctrl+Z) or Redo (Ctrl+Shift+Z) inside Captune or After Effects.",
+    "Fixed Line/Word target chips staying visible when switching back to All."
   ],
-  "fixes": [],
-  "published_at": "2026-12-18T21:08:10.354450"
+  "published_at": "2026-12-19T14:48:31.650322"
 }
