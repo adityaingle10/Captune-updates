@@ -1,14 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.4",
-  "download_url": "https://github.com/user-attachments/files/36590620/Captune_Patch_v3.4.4.zip",
-  "sha256": "869858d2ed6a1811dcc9c2a9899896e80e537a7f134f4d98aa9460bae3806f09",
-  "changelog": "Per-Line / Per-Word Fix & Instant Undo Sync",
-  "features": [],
-  "fixes": [
-    "Fixed Lines and Words targeting in AE 2022 so Baseline, Size, Scale, Tracking, Fill, and Stroke properly apply to the exact selected line(s) or word(s).",
-    "Fixed Character panel not updating after Undo (Ctrl+Z) or Redo (Ctrl+Shift+Z) inside Captune or After Effects.",
-    "Fixed Line/Word target chips staying visible when switching back to All."
+  "latest_version": "3.4.5",
+  "download_url": "https://github.com/user-attachments/files/36591122/Captune_Patch_v3.4.5.zip",
+  "sha256": "12099e48b65ca87022ded9a9554eb5fd66006ff276f345860fc8e36c257d5a02",
+  "changelog": "Color Picker OK/Cancel & 1-Step Undo Sync",
+  "features": [
+    "Added OK and Cancel buttons to the Color Picker popup (Cancel cleanly reverts your color in both Captune and After Effects)."
   ],
-  "published_at": "2026-12-19T14:48:31.650322"
+  "fixes": [
+    "Collapsed live scrubber drags and Color Picker drags into a single After Effects Undo step so 1 Ctrl+Z / Ctrl+Shift+Z reverts or redoes the entire edit.",
+    "Re-selecting any Text Layer now reads back both base Character settings and live Captune per-line/per-word overrides directly from After Effects."
+  ],
+  "published_at": "2026-12-19T14:57:31.614522"
 }
