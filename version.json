@@ -1,12 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.2",
-  "download_url": "https://github.com/user-attachments/files/36447607/Captune_Patch_v3.4.2.zip",
-  "sha256": "5573734bc18e41b583f599b1a89746bd945dbab61c9eb59cac86ba856d03d6ad",
-  "changelog": "Character Sync After Undo & Redo",
-  "features": [],
-  "fixes": [
-    "Fixed Character panel not refreshing to the latest After Effects text settings after Undo (Ctrl+Z) or Redo (Ctrl+Shift+Z), while keeping AE text editing uninterrupted."
+  "latest_version": "3.4.3",
+  "download_url": "https://github.com/user-attachments/files/36590429/Captune_Patch_v3.4.3.zip",
+  "sha256": "ffb169aaa7700b545ff58d0fa595f9c4a971cd6dea0c9c7d76d9bfcb509df0e3",
+  "changelog": "Per-Line & Per-Word Text Styling",
+  "features": [
+    "Added a Target selector (All / Lines / Words) to the Character panel so you can style any individual line or word (Baseline, Size, Scale, Tracking, Fill & Stroke) independently on AE 2022 through AE 2026.",
+    "Supports Ctrl+click multi-selection for lines or words, non-destructive Text Animators on AE 2022, native characterRange on AE 24.3+, and 1-click Reset."
   ],
-  "published_at": "2026-12-16T14:45:08.567342"
+  "fixes": [],
+  "published_at": "2026-12-18T21:08:10.354450"
 }
