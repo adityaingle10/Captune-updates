@@ -1,13 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.9",
-  "download_url": "https://github.com/user-attachments/files/36611191/Captune_Patch_v3.4.9.zip",
-  "sha256": "af3799a77800efac3eeb4c3918d2bc9e048c82ecbe099bd35b137a998962aa7d",
-  "changelog": "Smooth Main Switch Spring Physics & Clean Pill Validation",
+  "latest_version": "3.5.0",
+  "download_url": "https://github.com/user-attachments/files/36612336/Captune_Patch_v3.5.0.zip",
+  "sha256": "646182fe48b340ae96fc8d874cb49a4e2dcd86acaf1a8cb9abd2222b00953448",
+  "changelog": "120fps iOS 27 Liquid Glass Switches & Auto-Fade Validation",
   "features": [
-    "Fixed the main top switch (Captions, Presets, Curves, Comp, Workspace) snapping on scrollable tabs so the iOS 27 Liquid Glass pill glides and jiggles smoothly across every tab.",
-    "Aligned red required-field highlights cleanly inside every rounded input pill frame, and added validation to Quick Note (+ New Note) and Screen Size & Ratio Width/Height."
+    "Rebuilt all Captune tab switches on a zero-reflow GPU spring engine with iOS 27 prismatic chromatic rim optics, lifted droplet magnification, velocity stretch, and organic liquid jiggle bounce.",
+    "Required-field red highlights now smoothly fade out after a few seconds if untouched and clear instantly the moment you start typing in any field."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T11:11:55.455465"
+  "published_at": "2026-12-20T12:20:03.281776"
 }
