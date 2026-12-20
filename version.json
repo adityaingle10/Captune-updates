@@ -1,14 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.3",
-  "download_url": "https://github.com/user-attachments/files/36613778/Captune_Patch_v3.5.3.zip",
-  "sha256": "731b04df9bbb08a6c9ee6904c45f64831f1bbf552f4779ee2cb9984c50f28f3e",
-  "changelog": "Liquid Glass Preview Window, 12 Live Controls & Right-Click Presets",
+  "latest_version": "3.5.4",
+  "download_url": "https://github.com/user-attachments/files/36614668/Captune_Patch_v3.5.4.zip",
+  "sha256": "886cf81e9c23a505656837b43677067e0f38aa13889010d0701f6380f4fa8e7c",
+  "changelog": "Adjustment Layer Presets, Drag-Reorder & iOS 27 Liquid Glass Polish",
   "features": [
-    "Added a real-time Liquid Glass Preview Window inside Settings with Studio, Prism, and Dark backdrops so every slider and bounce tweak updates live.",
-    "Expanded Liquid Glass Studio to 12 real-time optical and physics controls with Captune Liquid Glass and iOS 27 Clear default presets.",
-    "Cleaned up saved preset chips with a right-click context menu to rename or delete presets."
+    "Fixed the live Liquid Glass preview pill in Settings and added Apply Changes with an interactive Before & After comparison popup to Keep or Revert.",
+    "Added Adjustment Layer as a dedicated Save Preset category with auto-detection and one-click insertion.",
+    "Enabled drag-to-reorder for presets inside groups without visual clutter, plus iOS 27 Liquid Glass spring bounce and click feedback on Curve Editor, Anchor Point, and Analytics."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T13:12:38.438995"
+  "published_at": "2026-12-20T13:52:02.294398"
 }
