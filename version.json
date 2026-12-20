@@ -1,14 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.0",
-  "download_url": "https://github.com/user-attachments/files/36622712/Captune_Patch_v3.6.0.zip",
-  "sha256": "e8479985b117184f7c9c071235066dfc39f157358e07d5811320d3ae795ced09",
-  "changelog": "Editable Liquid Glass Presets with Reset, Pure Captune Anchor Cube & Safe Vault Sync",
+  "latest_version": "3.6.1",
+  "download_url": "https://github.com/user-attachments/files/36623847/Captune_Patch_v3.6.1.zip",
+  "sha256": "72f0df59c871e08a316d09c65dc38def8ca37c873101e0826708c94cd37ff031",
+  "changelog": "GPU WebGL 3D Optical Liquid Glass Engine & Expanded Studio Controls",
   "features": [
-    "Every Liquid Glass preset (including the default Captune Liquid Glass preset) is now directly editable, with a right-click Reset Preset to Default option to restore factory settings anytime.",
-    "Refined the 3x3 Anchor Point Cube to follow the pure Captune ice-blue and white UI theme with zero rainbow chromatic tinting.",
-    "Upgraded local vault merging so your saved Liquid Glass presets and GIFs are always preserved cleanly across updates."
+    "Upgraded the Liquid Glass engine with real-time GPU WebGL 3D meniscus refraction, 6-band spectral chromatic edge dispersion, uniform concentric pill swelling, and smooth pixel-by-pixel active color reveal.",
+    "Expanded Liquid Glass Studio with dedicated 3D Optical Droplet controls including Chromatic Edge Width, Refraction Band Width, Edge Curve Steepness, Center Magnification, Light Source Angle, Velocity Jelly Stretch, and Lock Active Preview."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T21:02:03.244193"
+  "published_at": "2026-12-20T22:03:19.856451"
 }
