@@ -1,13 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.8",
-  "download_url": "https://github.com/user-attachments/files/36610673/Captune_Patch_v3.4.8.zip",
-  "sha256": "82c16fa2c73c6a2885e66b7eb0b2e85aa989ecd37d8c700a7357e03969eda34a",
-  "changelog": "iOS 27 Liquid Glass Pill Physics & Required-Field Validation",
+  "latest_version": "3.4.9",
+  "download_url": "https://github.com/user-attachments/files/36611191/Captune_Patch_v3.4.9.zip",
+  "sha256": "af3799a77800efac3eeb4c3918d2bc9e048c82ecbe099bd35b137a998962aa7d",
+  "changelog": "Smooth Main Switch Spring Physics & Clean Pill Validation",
   "features": [
-    "Upgraded all Captune tab switches (including Workspace and GIF Library) with iOS 27 Liquid Glass snap-to-cursor dragging, slight press inflation, velocity stretch, and elastic liquid jiggle bounce.",
-    "Added instant red required-field highlight across To-Do List, Reminders, Preset and Curve saving, Comp Studio, Bug Report, and License inputs whenever a required name or value is missed."
+    "Fixed the main top switch (Captions, Presets, Curves, Comp, Workspace) snapping on scrollable tabs so the iOS 27 Liquid Glass pill glides and jiggles smoothly across every tab.",
+    "Aligned red required-field highlights cleanly inside every rounded input pill frame, and added validation to Quick Note (+ New Note) and Screen Size & Ratio Width/Height."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T10:52:07.642027"
+  "published_at": "2026-12-20T11:11:55.455465"
 }
