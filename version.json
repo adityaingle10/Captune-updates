@@ -1,13 +1,19 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.1",
-  "download_url": "https://github.com/user-attachments/files/36623847/Captune_Patch_v3.6.1.zip",
-  "sha256": "72f0df59c871e08a316d09c65dc38def8ca37c873101e0826708c94cd37ff031",
-  "changelog": "GPU WebGL 3D Optical Liquid Glass Engine & Expanded Studio Controls",
+  "latest_version": "3.6.2",
+  "download_url": "https://github.com/user-attachments/files/36624813/Captune_Patch_v3.6.2.zip",
+  "sha256": "c6dbd08ee3ad89eca780f43de80bf9fa33a5472806fa381df01680f4a795a11d",
+  "changelog": "Added Dual-Crossing Track-Frame Refraction to the WebGL Liquid Glass engine and Whole-Bar Elastic Spring Physics controls in Liquid Glass Studio.",
   "features": [
-    "Upgraded the Liquid Glass engine with real-time GPU WebGL 3D meniscus refraction, 6-band spectral chromatic edge dispersion, uniform concentric pill swelling, and smooth pixel-by-pixel active color reveal.",
-    "Expanded Liquid Glass Studio with dedicated 3D Optical Droplet controls including Chromatic Edge Width, Refraction Band Width, Edge Curve Steepness, Center Magnification, Light Source Angle, Velocity Jelly Stretch, and Lock Active Preview."
+    {
+      "visual": "feat_track_frame_refraction",
+      "text": "Added Dual-Crossing Grazing-Meniscus Track-Frame Refraction to the WebGL Liquid Glass engine, bending the luminous outer bar border around the top and bottom arcs with natural dark crescent pockets and cyan/red chromatic corner pinch while keeping left and right edges clean."
+    },
+    {
+      "visual": "feat_whole_bar_spring_physics",
+      "text": "Added Whole-Bar Elastic Spring Physics with three new Liquid Glass Studio controls: Whole-Bar Press Scale, Whole-Bar Click Bounce, and Whole-Bar Drag Pull, plus a Frame Refraction toggle and expanded Edge Curve Steepness range."
+    }
   ],
   "fixes": [],
-  "published_at": "2026-12-20T22:03:19.856451"
+  "published_at": "2026-12-20T23:02:53.058345"
 }
