@@ -1,13 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.0",
-  "download_url": "https://github.com/user-attachments/files/36612336/Captune_Patch_v3.5.0.zip",
-  "sha256": "646182fe48b340ae96fc8d874cb49a4e2dcd86acaf1a8cb9abd2222b00953448",
-  "changelog": "120fps iOS 27 Liquid Glass Switches & Auto-Fade Validation",
+  "latest_version": "3.5.1",
+  "download_url": "https://github.com/user-attachments/files/36612505/Captune_Patch_v3.5.1.zip",
+  "sha256": "94466e2e1f1050c6fc01d8635c2658b6211980cbe2942229adf60ec650ad760b",
+  "changelog": "Authentic iOS 27 Liquid Glass Optics & Snappy Red Validation Fade",
   "features": [
-    "Rebuilt all Captune tab switches on a zero-reflow GPU spring engine with iOS 27 prismatic chromatic rim optics, lifted droplet magnification, velocity stretch, and organic liquid jiggle bounce.",
-    "Required-field red highlights now smoothly fade out after a few seconds if untouched and clear instantly the moment you start typing in any field."
+    "Matched authentic iOS 27 Liquid Glass optics: sleek dark smoked-glass pill at rest that transforms into a crystal-clear droplet with razor-thin prismatic rim refraction when pressed or dragged.",
+    "Tightened required-field red validation highlights to fade out smoothly right after the shake finishes, and still clear instantly the moment you type."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T12:20:03.281776"
+  "published_at": "2026-12-20T12:30:01.153039"
 }
