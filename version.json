@@ -1,14 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.4",
-  "download_url": "https://github.com/user-attachments/files/36614668/Captune_Patch_v3.5.4.zip",
-  "sha256": "886cf81e9c23a505656837b43677067e0f38aa13889010d0701f6380f4fa8e7c",
-  "changelog": "Adjustment Layer Presets, Drag-Reorder & iOS 27 Liquid Glass Polish",
+  "latest_version": "3.5.5",
+  "download_url": "https://github.com/user-attachments/files/36614925/Captune_Patch_v3.5.5.zip",
+  "sha256": "2913a207b58a144ac0f496105d69489377e3c5f47a8a4c643884c63d4af76654",
+  "changelog": "True Before & After Popup, Instant Undo/Redo & iOS 27 Edge Distortion",
   "features": [
-    "Fixed the live Liquid Glass preview pill in Settings and added Apply Changes with an interactive Before & After comparison popup to Keep or Revert.",
-    "Added Adjustment Layer as a dedicated Save Preset category with auto-detection and one-click insertion.",
-    "Enabled drag-to-reorder for presets inside groups without visual clutter, plus iOS 27 Liquid Glass spring bounce and click feedback on Curve Editor, Anchor Point, and Analytics."
+    "Fixed the Before & After comparison window to open as a centered Liquid Glass popup instead of below the panel.",
+    "Added an Undo / Ctrl-Redo button between Save and Reset in Liquid Glass Studio with zero-delay instant switching, and eliminated modifier lag on Fit to Comp / Fill to Comp.",
+    "Added Edge Distortion, Glass Refraction, Spring Jiggle, and UI Animations controls to Liquid Glass Studio."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T13:52:02.294398"
+  "published_at": "2026-12-20T14:24:15.669353"
 }
