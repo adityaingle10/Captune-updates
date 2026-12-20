@@ -1,14 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.5",
-  "download_url": "https://github.com/user-attachments/files/36614925/Captune_Patch_v3.5.5.zip",
-  "sha256": "2913a207b58a144ac0f496105d69489377e3c5f47a8a4c643884c63d4af76654",
-  "changelog": "True Before & After Popup, Instant Undo/Redo & iOS 27 Edge Distortion",
+  "latest_version": "3.5.6",
+  "download_url": "https://github.com/user-attachments/files/36619911/Captune_Patch_v3.5.6.zip",
+  "sha256": "3a821e2d02664287bf8491b03db3ca9d67b347182e7336c209016f56325cc40b",
+  "changelog": "Crisp Liquid Glass Polish, Clickable Active Preview & Instant Undo/Redo",
   "features": [
-    "Fixed the Before & After comparison window to open as a centered Liquid Glass popup instead of below the panel.",
-    "Added an Undo / Ctrl-Redo button between Save and Reset in Liquid Glass Studio with zero-delay instant switching, and eliminated modifier lag on Fit to Comp / Fill to Comp.",
-    "Added Edge Distortion, Glass Refraction, Spring Jiggle, and UI Animations controls to Liquid Glass Studio."
+    "Made the At Rest / Liquid Active preview badge clickable so you can lock the active glass state while tuning sliders.",
+    "Removed hover blur on Analytics stat cards for razor-sharp Liquid Glass clarity and kept the selected Anchor Point cell vividly highlighted.",
+    "Styled the Before & After popup buttons to match Captune UI, streamlined Apply Changes into a single full-width button, made Undo / Ctrl-Redo switch instantaneously, and set inserted Adjustment Layers to AE native Lavender label."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T14:24:15.669353"
+  "published_at": "2026-12-20T14:44:20.532830"
 }
