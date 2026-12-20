@@ -1,15 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.9",
-  "download_url": "https://github.com/user-attachments/files/36622217/Captune_Patch_v3.5.9.zip",
-  "sha256": "be8fcabf437c3170e979bfc38a98345e1fe9c43c2f61db9d62f82c5f2703d4d2",
-  "changelog": "Update-Safe Preset & GIF Vault, Bouncy Analytics Graph & Pill-Matched Anchor Cube",
+  "latest_version": "3.6.0",
+  "download_url": "https://github.com/user-attachments/files/36622712/Captune_Patch_v3.6.0.zip",
+  "sha256": "e8479985b117184f7c9c071235066dfc39f157358e07d5811320d3ae795ced09",
+  "changelog": "Editable Liquid Glass Presets with Reset, Pure Captune Anchor Cube & Safe Vault Sync",
   "features": [
-    "Saved Liquid Glass presets, active glass settings, Community & Saved GIFs, and Saved Task Names now persist directly to your local Captune vault so nothing is ever lost after an update.",
-    "Upgraded the 24-hour Analytics bar graph with smooth spring-bounce height animations whenever you check off a task.",
-    "Refined the 3x3 Liquid Glass Anchor Point Cube so its bounce, chromatic rim, and glow match the Liquid Glass slider pill, fading smoothly back to rest in 1 second.",
-    "Streamlined the default Liquid Glass preset to Captune Liquid Glass."
+    "Every Liquid Glass preset (including the default Captune Liquid Glass preset) is now directly editable, with a right-click Reset Preset to Default option to restore factory settings anytime.",
+    "Refined the 3x3 Anchor Point Cube to follow the pure Captune ice-blue and white UI theme with zero rainbow chromatic tinting.",
+    "Upgraded local vault merging so your saved Liquid Glass presets and GIFs are always preserved cleanly across updates."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T20:29:27.212116"
+  "published_at": "2026-12-20T21:02:03.244193"
 }
