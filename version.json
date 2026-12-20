@@ -1,15 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.4.7",
-  "download_url": "https://github.com/user-attachments/files/36597235/Captune_Patch_v3.4.7.zip",
-  "sha256": "872397f87d54d81404201332280d3bdc639314718a054243ad2c5ea78bca2116",
-  "changelog": "Exact 1-Step Undo Sync & Live AE Readback",
+  "latest_version": "3.4.8",
+  "download_url": "https://github.com/user-attachments/files/36610673/Captune_Patch_v3.4.8.zip",
+  "sha256": "82c16fa2c73c6a2885e66b7eb0b2e85aa989ecd37d8c700a7357e03969eda34a",
+  "changelog": "iOS 27 Liquid Glass Pill Physics & Required-Field Validation",
   "features": [
-    "Re-selecting any Text Layer reads back both live AE Character values and active Captune per-line/per-word overrides with an animated blue indicator dot on modified chips."
+    "Upgraded all Captune tab switches (including Workspace and GIF Library) with iOS 27 Liquid Glass snap-to-cursor dragging, slight press inflation, velocity stretch, and elastic liquid jiggle bounce.",
+    "Added instant red required-field highlight across To-Do List, Reminders, Preset and Curve saving, Comp Studio, Bug Report, and License inputs whenever a required name or value is missed."
   ],
-  "fixes": [
-    "Fixed Baseline and scrubber Undo stopping at 1 instead of 0 by collapsing preview undo steps and Ctrl+Z readbacks in separate awaited AE turns.",
-    "Replaced generic What's New placeholders with accurate animated Captune UI motion graphics."
-  ],
-  "published_at": "2026-12-19T19:47:32.844434"
+  "fixes": [],
+  "published_at": "2026-12-20T10:52:07.642027"
 }
