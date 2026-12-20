@@ -1,14 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.6",
-  "download_url": "https://github.com/user-attachments/files/36619911/Captune_Patch_v3.5.6.zip",
-  "sha256": "3a821e2d02664287bf8491b03db3ca9d67b347182e7336c209016f56325cc40b",
-  "changelog": "Crisp Liquid Glass Polish, Clickable Active Preview & Instant Undo/Redo",
+  "latest_version": "3.5.7",
+  "download_url": "https://github.com/user-attachments/files/36620922/Captune_Patch_v3.5.7.zip",
+  "sha256": "44dd2f246e201a990b062d21613bc1a7cfada0534b6a3ebd6960c50f57f1bf00",
+  "changelog": "Liquid Glass Anchor Cube, Full-Screen GIF Preview & Workspace Upgrades",
   "features": [
-    "Made the At Rest / Liquid Active preview badge clickable so you can lock the active glass state while tuning sliders.",
-    "Removed hover blur on Analytics stat cards for razor-sharp Liquid Glass clarity and kept the selected Anchor Point cell vividly highlighted.",
-    "Styled the Before & After popup buttons to match Captune UI, streamlined Apply Changes into a single full-width button, made Undo / Ctrl-Redo switch instantaneously, and set inserted Adjustment Layers to AE native Lavender label."
+    "Redesigned the 3x3 Anchor Point Cube into full iOS 27 Liquid Glass wired to all Liquid Glass Studio settings, with a 1-second active click flash that smoothly fades back to resting glass.",
+    "Added a full-screen Liquid Glass GIF preview popup when clicking any GIF in the GIF Library so the full uncropped GIF and all text are clearly visible before sending or saving.",
+    "Upgraded the To-Do List with a Google Sheets-style saved task names dropdown, a resizable Completed Tasks popup window, cleaner task rows with no 3-dot grip, and fixed To-Do and Analytics overlap.",
+    "Removed hover descriptions from Notes, To-Do List, and Reminders tabs, and added live popup notifications with interactive previews when new Official Liquid Glass presets are released."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T14:44:20.532830"
+  "published_at": "2026-12-20T19:21:37.867043"
 }
