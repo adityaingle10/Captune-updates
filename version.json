@@ -1,13 +1,14 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.2",
-  "download_url": "https://github.com/user-attachments/files/36612853/Captune_Patch_v3.5.2.zip",
-  "sha256": "47e26655c4da0ad3ee8d9762c78816438b8d336a870992aad3390517ad5a14b5",
-  "changelog": "Liquid Glass Studio, Always-On Chromatic Pills & Concentric Spacing",
+  "latest_version": "3.5.3",
+  "download_url": "https://github.com/user-attachments/files/36613778/Captune_Patch_v3.5.3.zip",
+  "sha256": "731b04df9bbb08a6c9ee6904c45f64831f1bbf552f4779ee2cb9984c50f28f3e",
+  "changelog": "Liquid Glass Preview Window, 12 Live Controls & Right-Click Presets",
   "features": [
-    "Added Liquid Glass Studio in Settings with live controls for Chromatic Rim, Edge Caustic, Hue, Glass Tint, Optical Blur, and Liquid Bounce, plus saveable user presets and official presets.",
-    "Refined equal 4px concentric pill spacing across every tab switch and kept the chromatic Liquid Glass look active at rest with an extra highlight boost when clicked or dragged."
+    "Added a real-time Liquid Glass Preview Window inside Settings with Studio, Prism, and Dark backdrops so every slider and bounce tweak updates live.",
+    "Expanded Liquid Glass Studio to 12 real-time optical and physics controls with Captune Liquid Glass and iOS 27 Clear default presets.",
+    "Cleaned up saved preset chips with a right-click context menu to rename or delete presets."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T12:47:07.759317"
+  "published_at": "2026-12-20T13:12:38.438995"
 }
