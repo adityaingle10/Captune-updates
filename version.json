@@ -1,15 +1,15 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.7",
-  "download_url": "https://github.com/user-attachments/files/36620922/Captune_Patch_v3.5.7.zip",
-  "sha256": "44dd2f246e201a990b062d21613bc1a7cfada0534b6a3ebd6960c50f57f1bf00",
-  "changelog": "Liquid Glass Anchor Cube, Full-Screen GIF Preview & Workspace Upgrades",
+  "latest_version": "3.5.8",
+  "download_url": "https://github.com/user-attachments/files/36621877/Captune_Patch_v3.5.8.zip",
+  "sha256": "cb62af0cb2fe45671b5efce4e4eca074a0ad7715af9b2396ae32cdeed3aa2771",
+  "changelog": "Liquid Glass Anchor Cube, Full-Screen GIF Preview, Smooth 60fps Sliders & Workspace Upgrades",
   "features": [
-    "Redesigned the 3x3 Anchor Point Cube into full iOS 27 Liquid Glass wired to all Liquid Glass Studio settings, with a 1-second active click flash that smoothly fades back to resting glass.",
+    "Redesigned the 3x3 Anchor Point Cube into full iOS 27 Liquid Glass wired to all Liquid Glass Studio settings, with an extra-bouncy jelly click and instant 1-second fade back to rest.",
     "Added a full-screen Liquid Glass GIF preview popup when clicking any GIF in the GIF Library so the full uncropped GIF and all text are clearly visible before sending or saving.",
     "Upgraded the To-Do List with a Google Sheets-style saved task names dropdown, a resizable Completed Tasks popup window, cleaner task rows with no 3-dot grip, and fixed To-Do and Analytics overlap.",
-    "Removed hover descriptions from Notes, To-Do List, and Reminders tabs, and added live popup notifications with interactive previews when new Official Liquid Glass presets are released."
+    "Optimized Liquid Glass slider physics to eliminate frame drops, removed hover descriptions from Notes, To-Do List, and Reminders tabs, and added live interactive Official Preset release popups."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T19:21:37.867043"
+  "published_at": "2026-12-20T19:47:44.149119"
 }
