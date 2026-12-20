@@ -1,13 +1,13 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.5.1",
-  "download_url": "https://github.com/user-attachments/files/36612505/Captune_Patch_v3.5.1.zip",
-  "sha256": "94466e2e1f1050c6fc01d8635c2658b6211980cbe2942229adf60ec650ad760b",
-  "changelog": "Authentic iOS 27 Liquid Glass Optics & Snappy Red Validation Fade",
+  "latest_version": "3.5.2",
+  "download_url": "https://github.com/user-attachments/files/36612853/Captune_Patch_v3.5.2.zip",
+  "sha256": "47e26655c4da0ad3ee8d9762c78816438b8d336a870992aad3390517ad5a14b5",
+  "changelog": "Liquid Glass Studio, Always-On Chromatic Pills & Concentric Spacing",
   "features": [
-    "Matched authentic iOS 27 Liquid Glass optics: sleek dark smoked-glass pill at rest that transforms into a crystal-clear droplet with razor-thin prismatic rim refraction when pressed or dragged.",
-    "Tightened required-field red validation highlights to fade out smoothly right after the shake finishes, and still clear instantly the moment you type."
+    "Added Liquid Glass Studio in Settings with live controls for Chromatic Rim, Edge Caustic, Hue, Glass Tint, Optical Blur, and Liquid Bounce, plus saveable user presets and official presets.",
+    "Refined equal 4px concentric pill spacing across every tab switch and kept the chromatic Liquid Glass look active at rest with an extra highlight boost when clicked or dragged."
   ],
   "fixes": [],
-  "published_at": "2026-12-20T12:30:01.153039"
+  "published_at": "2026-12-20T12:47:07.759317"
 }
