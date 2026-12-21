@@ -1,24 +1,20 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.7",
-  "download_url": "https://github.com/user-attachments/files/36661375/Captune_Patch_v3.6.7.zip",
-  "sha256": "14b92b9716ae1e0b118b93874ee281b2a7b754cb2a003cb4698d50aa1a978941",
-  "changelog": "60fps UI Studio sliders with live preview and Undo/Redo, fixed clickable/draggable Liquid Glass toggles, To-Do sub-task checkboxes, and full B&W monochrome polish.",
+  "latest_version": "3.6.8",
+  "download_url": "https://github.com/user-attachments/files/36663423/Captune_Patch_v3.6.8.zip",
+  "sha256": "09548bb3a674e2661b878fddf50e6857de40448bfcc5e842411050acaa983aa8",
+  "changelog": "Removed rectangular focus boxes everywhere, restored What's New popup on version badge click, connected Liquid Active / At Rest preview toggle, fixed white fill inside Curve Preset thumbnails, and switched remaining blue focus rings to white in B&W mode.",
   "features": [
     {
-      "visual": "fix_v367_uibg_60fps_preview",
-      "text": "Upgraded the UI & Background Editor with RAF-throttled 60fps sliders, full live preview syncing for blur, frost, and slider opacity, and instant Undo/Redo history across sliders and presets."
+      "visual": "fix_v368_whats_new_and_preview",
+      "text": "Restored instant What’s New modal opening from the Settings version badge with animated feature previews, and connected the Settings Liquid Active / At Rest preview badge directly to the live WebGL lens."
     }
   ],
   "fixes": [
     {
-      "visual": "fix_v367_toggles_and_subtasks",
-      "text": "Fixed Liquid Glass toggles so clicking and dragging reliably switches state without a rectangular outer glow, and restored crisp checkboxes for To-Do list sub-tasks."
-    },
-    {
-      "visual": "fix_v367_bw_monochrome_and_tooltips",
-      "text": "Fixed the Settings version badge click to open What’s New on top, removed the ghost tooltip while dragging the Diagnostic Log resizer, unified symmetrical tooltip spacing, and replaced remaining blue/chromatic highlights in font pickers, Fill/Strk toggles, and Analytics cards with pure white in B&W mode."
+      "visual": "fix_v368_clean_focus_and_curves",
+      "text": "Removed rectangular focus box highlights on sliders, dropdowns, search bars, and numeric inputs across Captune, switched remaining blue input focus rings to crisp white in B&W mode, and fixed the white interior fill inside Curve Preset Library thumbnails."
     }
   ],
-  "published_at": "2026-12-21T16:03:18.827957"
+  "published_at": "2026-12-21T16:35:39.964040"
 }
