@@ -1,19 +1,24 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.2",
-  "download_url": "https://github.com/user-attachments/files/36624813/Captune_Patch_v3.6.2.zip",
-  "sha256": "c6dbd08ee3ad89eca780f43de80bf9fa33a5472806fa381df01680f4a795a11d",
-  "changelog": "Added Dual-Crossing Track-Frame Refraction to the WebGL Liquid Glass engine and Whole-Bar Elastic Spring Physics controls in Liquid Glass Studio.",
+  "latest_version": "3.6.3",
+  "download_url": "https://github.com/user-attachments/files/36653676/Captune_Patch_v3.6.3.zip",
+  "sha256": "5fd8c89c8e682a5fe0c705ec61f803b86ea6b58c98231468186a37ccff5907a2",
+  "changelog": "Black & White Clean UI Mode, animated WebGL Background Studio with full UI customization, clean Settings editor popups, and cleaner Liquid Glass edge optics.",
   "features": [
     {
-      "visual": "feat_track_frame_refraction",
-      "text": "Added Dual-Crossing Grazing-Meniscus Track-Frame Refraction to the WebGL Liquid Glass engine, bending the luminous outer bar border around the top and bottom arcs with natural dark crescent pockets and cyan/red chromatic corner pinch while keeping left and right edges clean."
+      "visual": "feat_bw_ui_bg_studio",
+      "text": "Introduced Black & White Clean UI Mode and a full GPU WebGL Background Studio with Exact Wallpaper, Molten Silk, and Monochrome Mist backdrops plus complete UI freedom controls (blurriness, contrast, brightness, zoom, silk motion speed, card glass opacity, blur, border glow, corner radius, and track frost lift)."
     },
     {
-      "visual": "feat_whole_bar_spring_physics",
-      "text": "Added Whole-Bar Elastic Spring Physics with three new Liquid Glass Studio controls: Whole-Bar Press Scale, Whole-Bar Click Bounce, and Whole-Bar Drag Pull, plus a Frame Refraction toggle and expanded Edge Curve Steepness range."
+      "visual": "feat_clean_settings_popups",
+      "text": "Reorganized the Settings panel to stay clean and clutter-free with compact Liquid Glass and UI & Background preview cards that open dedicated full Editor popups."
     }
   ],
-  "fixes": [],
-  "published_at": "2026-12-20T23:02:53.058345"
+  "fixes": [
+    {
+      "visual": "fix_clean_ios_edge_optics",
+      "text": "Refined WebGL Liquid Glass edge dispersion to focus cleanly at the rounded corners, removing unwanted blue and yellow tinting along straight top and bottom edges."
+    }
+  ],
+  "published_at": "2026-12-21T13:33:22.686187"
 }
