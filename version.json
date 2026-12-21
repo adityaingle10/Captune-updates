@@ -1,24 +1,24 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.6",
-  "download_url": "https://github.com/user-attachments/files/36659364/Captune_Patch_v3.6.6.zip",
-  "sha256": "59ad822a1561e24504ecbba773ab5b71735c6335da7678fe0245164aaaecba02",
-  "changelog": "Replaced all checkboxes with clickable/draggable iOS 26 Liquid Glass toggles, added interactive live UI Editor preview with Slider Track/Pill BG Opacity, Undo/Redo, and UI presets, fixed Curve preset Undo/Redo, instant Lock Active sync, popup/tooltip z-index layering, strict OK/Cancel dismissal, new Presets icon & spacing, and pure B&W hover/glass polish.",
+  "latest_version": "3.6.7",
+  "download_url": "https://github.com/user-attachments/files/36661375/Captune_Patch_v3.6.7.zip",
+  "sha256": "14b92b9716ae1e0b118b93874ee281b2a7b754cb2a003cb4698d50aa1a978941",
+  "changelog": "60fps UI Studio sliders with live preview and Undo/Redo, fixed clickable/draggable Liquid Glass toggles, To-Do sub-task checkboxes, and full B&W monochrome polish.",
   "features": [
     {
-      "visual": "feat_liquid_glass_toggles",
-      "text": "Replaced every checkbox across Captune with clickable and draggable iOS 26 Liquid Glass toggles that morph into translucent glass lenses when pressed or dragged, sized compactly for clean spacing."
-    },
-    {
-      "visual": "feat_uibg_live_presets_and_slider_bg",
-      "text": "Upgraded the UI & Background Editor with an interactive mini-Captune live preview, Undo/Redo buttons, Slider Track & Pill BG Opacity sliders (pure B&W transparent glass in B&W mode), and saved UI presets with public Classic, Molten Silk, and Monochrome Mist backdrops."
+      "visual": "fix_v367_uibg_60fps_preview",
+      "text": "Upgraded the UI & Background Editor with RAF-throttled 60fps sliders, full live preview syncing for blur, frost, and slider opacity, and instant Undo/Redo history across sliders and presets."
     }
   ],
   "fixes": [
     {
-      "visual": "fix_clean_ios_edge_optics",
-      "text": "Fixed Curve Editor Undo/Redo on Preset Library picks, instant Lock Active and At Rest/Liquid Active preview sync (matched pill size), version badge What's New click layering, tooltip/popup z-index stacking, strict OK/Cancel dialog dismissal, new Presets & B-Rolls icon and spacing, symmetrical hover tooltips, and red hover restricted strictly to delete buttons."
+      "visual": "fix_v367_toggles_and_subtasks",
+      "text": "Fixed Liquid Glass toggles so clicking and dragging reliably switches state without a rectangular outer glow, and restored crisp checkboxes for To-Do list sub-tasks."
+    },
+    {
+      "visual": "fix_v367_bw_monochrome_and_tooltips",
+      "text": "Fixed the Settings version badge click to open What’s New on top, removed the ghost tooltip while dragging the Diagnostic Log resizer, unified symmetrical tooltip spacing, and replaced remaining blue/chromatic highlights in font pickers, Fill/Strk toggles, and Analytics cards with pure white in B&W mode."
     }
   ],
-  "published_at": "2026-12-21T15:25:24.882061"
+  "published_at": "2026-12-21T16:03:18.827957"
 }
