@@ -1,24 +1,20 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.7.1",
-  "download_url": "https://github.com/user-attachments/files/36676539/Captune_Patch_v3.7.1.zip",
-  "sha256": "69429207f8522bd7fb5ae7611cc8d0dee5a4b4e77f5fc5736c043a7c534a779c",
-  "changelog": "To-Do Sub Tasks / Edits Liquid Glass Slider & Minimal Sub-Task Naming Popup",
+  "latest_version": "3.7.2",
+  "download_url": "https://github.com/user-attachments/files/36677481/Captune_Patch_v3.7.2.zip",
+  "sha256": "abf5efebb33da8617b205adc65bfc0294e4436905eb04b84ada6071de1956e06",
+  "changelog": "Compact Single-Row To-Do Header with Inline Sub Tasks / Edits Liquid Glass Slider",
   "features": [
     {
-      "visual": "feat_v371_subtasks_edits_slider",
-      "text": "Added a clickable and draggable Sub Tasks / Edits Liquid Glass slider above the To-Do Add row: Edits mode auto-creates Edit 1, Edit 2, Edit 3 instantly."
-    },
-    {
-      "visual": "feat_v371_subtask_rename_popup",
-      "text": "Sub Tasks mode opens a minimal Liquid Glass popup when clicking Add so you can name each sub-task cleanly before creating the task."
+      "visual": "feat_v372_compact_todo_row",
+      "text": "Moved the clickable and draggable Sub Tasks / Edits Liquid Glass slider inline beside a compact 4-digit sub-task count input and tightened Task Name field."
     }
   ],
   "fixes": [
     {
-      "visual": "fix_v371_subtasks_count_tip",
-      "text": "Updated the To-Do count field hover tooltip to Number of sub tasks."
+      "visual": "fix_v372_narrow_panel_fit",
+      "text": "Made the To-Do header row and Liquid Glass lens auto-adapt cleanly on narrow docked panels with zero frame overflow."
     }
   ],
-  "published_at": "2026-12-21T21:18:37.987678"
+  "published_at": "2026-12-21T21:34:04.341540"
 }
