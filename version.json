@@ -1,24 +1,24 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.4",
-  "download_url": "https://github.com/user-attachments/files/36654847/Captune_Patch_v3.6.4.zip",
-  "sha256": "2d4f7ee341812eeaf297c84090515a48099a932eb35d6e8e59a4e925605f9df6",
-  "changelog": "Renamed backdrop to Obsidian Silk, fixed live glass and true Monochrome B&W UI across panel and all popups (preserving key status colors), and redesigned Settings into clean Apple-style cards with presets moved inside the Editor popup.",
+  "latest_version": "3.6.5",
+  "download_url": "https://github.com/user-attachments/files/36656618/Captune_Patch_v3.6.5.zip",
+  "sha256": "5b0526f08234eaeac4a63e9b5ccb46fdfc2bb370a40026b50f181dd708df01a9",
+  "changelog": "Added live preview in UI & Background Editor, clean sliders, B&W pill glass toggle, Curve Editor Undo/Redo with title-only tooltips, lush frosted Liquid Glass on all popups, and zero leftover blue or log pixelation.",
   "features": [
     {
-      "visual": "feat_obsidian_silk_bw_mode",
-      "text": "Renamed the signature backdrop to Obsidian Silk with cover-crop WebGL framing, transparent smoked glass cards and popups, and true full-panel Monochrome Black & White Clean UI Mode (including Curve Editor canvas) while preserving semantic colors on Clear temp/cache, New Update, Licensed, Status bar, version badge, Active pill, and Switch Email / Sign Out."
+      "visual": "feat_uibg_live_preview_bw_glass",
+      "text": "Added a live top preview inside the UI & Background Editor popup, clean custom sliders without black thumb boxes, a B&W Glass toggle in Liquid Glass Studio to neutralize bluish pill tint while preserving corner chromatic refraction, and lush frosted Liquid Glass styling across Settings, Activity, Report a Bug (Captune Blue selection with clean B&W options), and all popups."
     },
     {
-      "visual": "feat_apple_settings_popups",
-      "text": "Refined Settings into compact Apple-style Liquid Glass and UI & Background cards with sleek Edit pills, live active preset readout in the preview footer, and all Liquid Glass presets moved cleanly inside the Editor popup."
+      "visual": "feat_curve_undo_redo_and_modals",
+      "text": "Added Undo Curve and Redo Curve buttons to the left of Invert Curve with clean title-only hover tooltips on Undo, Redo, Invert, and Reset."
     }
   ],
   "fixes": [
     {
       "visual": "fix_clean_ios_edge_optics",
-      "text": "Fixed default background layer occlusion and card glass opacity/blur bindings so every UI & Background Studio slider updates the entire panel and all popups in real time."
+      "text": "Eliminated all remaining blue hover/ratio/checkbox/subtask/sparkle accents in B&W Clean UI Mode (preserving only the core semantic status colors), improved PINNED badge contrast, and removed nested double-blur pixelation in the Diagnostic Log and cards with HiDPI micro-dithered WebGL rendering."
     }
   ],
-  "published_at": "2026-12-21T13:56:25.241575"
+  "published_at": "2026-12-21T14:29:16.571212"
 }
