@@ -1,20 +1,20 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.8",
-  "download_url": "https://github.com/user-attachments/files/36663423/Captune_Patch_v3.6.8.zip",
-  "sha256": "09548bb3a674e2661b878fddf50e6857de40448bfcc5e842411050acaa983aa8",
-  "changelog": "Removed rectangular focus boxes everywhere, restored What's New popup on version badge click, connected Liquid Active / At Rest preview toggle, fixed white fill inside Curve Preset thumbnails, and switched remaining blue focus rings to white in B&W mode.",
+  "latest_version": "3.6.9",
+  "download_url": "https://github.com/user-attachments/files/36665418/Captune_Patch_v3.6.9.zip",
+  "sha256": "cf3bc2dc2b7576a1f3f5be560306771d85554e8ad77d59b275d1b3f927febc5b",
+  "changelog": "Added To-Do List Undo/Redo buttons, synced all 13 UI Editor sliders on Undo/Redo, aligned concentric 4px Liquid Glass pill spacing, eliminated square-corner focus box artifacts across all inputs/selects, fixed Reminder time readout clipping, and unified B&W Liquid Glass popups.",
   "features": [
     {
-      "visual": "fix_v368_whats_new_and_preview",
-      "text": "Restored instant What’s New modal opening from the Settings version badge with animated feature previews, and connected the Settings Liquid Active / At Rest preview badge directly to the live WebGL lens."
+      "visual": "feat_v369_todo_undo_and_pill_gap",
+      "text": "Added Undo and Redo buttons next to the To-Do List Add button, synced all 13 UI Editor sliders (including Slider Track and Pill BG Opacity) during Undo/Redo, and aligned Liquid Glass pill-to-border spacing to a uniform 4px parallel inset."
     }
   ],
   "fixes": [
     {
-      "visual": "fix_v368_clean_focus_and_curves",
-      "text": "Removed rectangular focus box highlights on sliders, dropdowns, search bars, and numeric inputs across Captune, switched remaining blue input focus rings to crisp white in B&W mode, and fixed the white interior fill inside Curve Preset Library thumbnails."
+      "visual": "fix_v369_bw_popups_and_clean_focus",
+      "text": "Eliminated square-corner focus box artifacts across all inputs, selects, and search bars, widened the Reminder time readout so 10:44 is never clipped, and unified B&W Liquid Glass styling across Context Menus, Saved Task Names, Date & Time popovers, and the Save AE Layer / Preset modal."
     }
   ],
-  "published_at": "2026-12-21T16:35:39.964040"
+  "published_at": "2026-12-21T17:14:36.964569"
 }
