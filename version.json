@@ -1,24 +1,24 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.3",
-  "download_url": "https://github.com/user-attachments/files/36653676/Captune_Patch_v3.6.3.zip",
-  "sha256": "5fd8c89c8e682a5fe0c705ec61f803b86ea6b58c98231468186a37ccff5907a2",
-  "changelog": "Black & White Clean UI Mode, animated WebGL Background Studio with full UI customization, clean Settings editor popups, and cleaner Liquid Glass edge optics.",
+  "latest_version": "3.6.4",
+  "download_url": "https://github.com/user-attachments/files/36654847/Captune_Patch_v3.6.4.zip",
+  "sha256": "2d4f7ee341812eeaf297c84090515a48099a932eb35d6e8e59a4e925605f9df6",
+  "changelog": "Renamed backdrop to Obsidian Silk, fixed live glass and true Monochrome B&W UI across panel and all popups (preserving key status colors), and redesigned Settings into clean Apple-style cards with presets moved inside the Editor popup.",
   "features": [
     {
-      "visual": "feat_bw_ui_bg_studio",
-      "text": "Introduced Black & White Clean UI Mode and a full GPU WebGL Background Studio with Exact Wallpaper, Molten Silk, and Monochrome Mist backdrops plus complete UI freedom controls (blurriness, contrast, brightness, zoom, silk motion speed, card glass opacity, blur, border glow, corner radius, and track frost lift)."
+      "visual": "feat_obsidian_silk_bw_mode",
+      "text": "Renamed the signature backdrop to Obsidian Silk with cover-crop WebGL framing, transparent smoked glass cards and popups, and true full-panel Monochrome Black & White Clean UI Mode (including Curve Editor canvas) while preserving semantic colors on Clear temp/cache, New Update, Licensed, Status bar, version badge, Active pill, and Switch Email / Sign Out."
     },
     {
-      "visual": "feat_clean_settings_popups",
-      "text": "Reorganized the Settings panel to stay clean and clutter-free with compact Liquid Glass and UI & Background preview cards that open dedicated full Editor popups."
+      "visual": "feat_apple_settings_popups",
+      "text": "Refined Settings into compact Apple-style Liquid Glass and UI & Background cards with sleek Edit pills, live active preset readout in the preview footer, and all Liquid Glass presets moved cleanly inside the Editor popup."
     }
   ],
   "fixes": [
     {
       "visual": "fix_clean_ios_edge_optics",
-      "text": "Refined WebGL Liquid Glass edge dispersion to focus cleanly at the rounded corners, removing unwanted blue and yellow tinting along straight top and bottom edges."
+      "text": "Fixed default background layer occlusion and card glass opacity/blur bindings so every UI & Background Studio slider updates the entire panel and all popups in real time."
     }
   ],
-  "published_at": "2026-12-21T13:33:22.686187"
+  "published_at": "2026-12-21T13:56:25.241575"
 }
