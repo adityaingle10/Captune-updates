@@ -1,24 +1,24 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.5",
-  "download_url": "https://github.com/user-attachments/files/36656618/Captune_Patch_v3.6.5.zip",
-  "sha256": "5b0526f08234eaeac4a63e9b5ccb46fdfc2bb370a40026b50f181dd708df01a9",
-  "changelog": "Added live preview in UI & Background Editor, clean sliders, B&W pill glass toggle, Curve Editor Undo/Redo with title-only tooltips, lush frosted Liquid Glass on all popups, and zero leftover blue or log pixelation.",
+  "latest_version": "3.6.6",
+  "download_url": "https://github.com/user-attachments/files/36659364/Captune_Patch_v3.6.6.zip",
+  "sha256": "59ad822a1561e24504ecbba773ab5b71735c6335da7678fe0245164aaaecba02",
+  "changelog": "Replaced all checkboxes with clickable/draggable iOS 26 Liquid Glass toggles, added interactive live UI Editor preview with Slider Track/Pill BG Opacity, Undo/Redo, and UI presets, fixed Curve preset Undo/Redo, instant Lock Active sync, popup/tooltip z-index layering, strict OK/Cancel dismissal, new Presets icon & spacing, and pure B&W hover/glass polish.",
   "features": [
     {
-      "visual": "feat_uibg_live_preview_bw_glass",
-      "text": "Added a live top preview inside the UI & Background Editor popup, clean custom sliders without black thumb boxes, a B&W Glass toggle in Liquid Glass Studio to neutralize bluish pill tint while preserving corner chromatic refraction, and lush frosted Liquid Glass styling across Settings, Activity, Report a Bug (Captune Blue selection with clean B&W options), and all popups."
+      "visual": "feat_liquid_glass_toggles",
+      "text": "Replaced every checkbox across Captune with clickable and draggable iOS 26 Liquid Glass toggles that morph into translucent glass lenses when pressed or dragged, sized compactly for clean spacing."
     },
     {
-      "visual": "feat_curve_undo_redo_and_modals",
-      "text": "Added Undo Curve and Redo Curve buttons to the left of Invert Curve with clean title-only hover tooltips on Undo, Redo, Invert, and Reset."
+      "visual": "feat_uibg_live_presets_and_slider_bg",
+      "text": "Upgraded the UI & Background Editor with an interactive mini-Captune live preview, Undo/Redo buttons, Slider Track & Pill BG Opacity sliders (pure B&W transparent glass in B&W mode), and saved UI presets with public Classic, Molten Silk, and Monochrome Mist backdrops."
     }
   ],
   "fixes": [
     {
       "visual": "fix_clean_ios_edge_optics",
-      "text": "Eliminated all remaining blue hover/ratio/checkbox/subtask/sparkle accents in B&W Clean UI Mode (preserving only the core semantic status colors), improved PINNED badge contrast, and removed nested double-blur pixelation in the Diagnostic Log and cards with HiDPI micro-dithered WebGL rendering."
+      "text": "Fixed Curve Editor Undo/Redo on Preset Library picks, instant Lock Active and At Rest/Liquid Active preview sync (matched pill size), version badge What's New click layering, tooltip/popup z-index stacking, strict OK/Cancel dialog dismissal, new Presets & B-Rolls icon and spacing, symmetrical hover tooltips, and red hover restricted strictly to delete buttons."
     }
   ],
-  "published_at": "2026-12-21T14:29:16.571212"
+  "published_at": "2026-12-21T15:25:24.882061"
 }
