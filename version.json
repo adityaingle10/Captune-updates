@@ -1,9 +1,9 @@
 {
   "brand": "Captune by Aditya",
   "latest_version": "3.7.5",
-  "download_url": "https://github.com/user-attachments/files/36681549/Captune_Patch_v3.7.5.zip",
-  "sha256": "d45896e75b4a8c8dfa30c4b8a24984cfca592d3bee8b678041d7286174722b4b",
-  "changelog": "Solid & Assets Categories, Custom (+) Filter Creator & Dynamic Group Tabs",
+  "download_url": "https://github.com/user-attachments/files/36681666/Captune_Patch_v3.7.5.zip",
+  "sha256": "cb125070d2f17fb047849159794a693f230f849c604521b7845d2922b2290daf",
+  "changelog": "Solid & Assets Categories, Custom (+) Filters, Dynamic Group Tabs & Vault Undo/Redo",
   "features": [
     {
       "visual": "feat_v375_solid_filter_pill",
@@ -16,8 +16,12 @@
     {
       "visual": "feat_v375_dynamic_group_filters",
       "text": "Every custom Preset Vault group now automatically creates its own filter button in the filter bar so you can isolate any group in one click."
+    },
+    {
+      "visual": "feat_v375_vault_undo_redo",
+      "text": "Added Undo and Redo buttons beside the + filter icon to instantly restore accidentally deleted presets, groups, or custom filters."
     }
   ],
   "fixes": [],
-  "published_at": "2026-12-21T23:03:59.398702"
+  "published_at": "2026-12-21T23:09:20.173143"
 }
