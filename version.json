@@ -1,20 +1,32 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.6.9",
-  "download_url": "https://github.com/user-attachments/files/36665418/Captune_Patch_v3.6.9.zip",
-  "sha256": "cf3bc2dc2b7576a1f3f5be560306771d85554e8ad77d59b275d1b3f927febc5b",
-  "changelog": "Added To-Do List Undo/Redo buttons, synced all 13 UI Editor sliders on Undo/Redo, aligned concentric 4px Liquid Glass pill spacing, eliminated square-corner focus box artifacts across all inputs/selects, fixed Reminder time readout clipping, and unified B&W Liquid Glass popups.",
+  "latest_version": "3.7.0",
+  "download_url": "https://github.com/user-attachments/files/36668755/Captune_Patch_v3.7.0.zip",
+  "sha256": "80a453523bef635579fe87c7ae8352dbff023aeedd511287d7d0642856e118da",
+  "changelog": "Flicker-free Liquid Glass toggles, Preset Release notifications with chime and exact 1:1 apply toggle, draggable Studio/Prism/Dark Liquid Glass sliders, live Analytics Undo/Redo sync, point-wise What's New cards, and full B&W Comp/Creator polish.",
   "features": [
     {
-      "visual": "feat_v369_todo_undo_and_pill_gap",
-      "text": "Added Undo and Redo buttons next to the To-Do List Add button, synced all 13 UI Editor sliders (including Slider Track and Pill BG Opacity) during Undo/Redo, and aligned Liquid Glass pill-to-border spacing to a uniform 4px parallel inset."
+      "visual": "feat_v370_preset_release_sound",
+      "text": "Preset Release Popups now play a chime notification, carry exact 1:1 preset settings, and include a Liquid Glass toggle to apply immediately."
+    },
+    {
+      "visual": "feat_v370_studio_prism_dark_slider",
+      "text": "Upgraded Studio, Prism, and Dark backdrop selectors into clickable and draggable Liquid Glass sliders in Settings and Release Previews."
     }
   ],
   "fixes": [
     {
-      "visual": "fix_v369_bw_popups_and_clean_focus",
-      "text": "Eliminated square-corner focus box artifacts across all inputs, selects, and search bars, widened the Reminder time readout so 10:44 is never clipped, and unified B&W Liquid Glass styling across Context Menus, Saved Task Names, Date & Time popovers, and the Save AE Layer / Preset modal."
+      "visual": "fix_v370_zero_toggle_flicker",
+      "text": "Eliminated toggle-to-checkbox flickering across dynamic lists and settings."
+    },
+    {
+      "visual": "fix_v370_analytics_undo_sync",
+      "text": "Synced Workspace Analytics productivity and task counts immediately on To-Do Undo and Redo."
+    },
+    {
+      "visual": "fix_v370_bw_comp_and_creator",
+      "text": "Unified B&W white hover highlights across Duration (+1s/+5s/+10s), Frame Rate chips, Swap Width/Height, and Creator’s Note popups."
     }
   ],
-  "published_at": "2026-12-21T17:14:36.964569"
+  "published_at": "2026-12-21T18:17:49.365131"
 }
