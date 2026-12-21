@@ -1,27 +1,28 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.7.5",
-  "download_url": "https://github.com/user-attachments/files/36681666/Captune_Patch_v3.7.5.zip",
-  "sha256": "cb125070d2f17fb047849159794a693f230f849c604521b7845d2922b2290daf",
-  "changelog": "Solid & Assets Categories, Custom (+) Filters, Dynamic Group Tabs & Vault Undo/Redo",
+  "latest_version": "3.7.6",
+  "download_url": "https://github.com/user-attachments/files/36682042/Captune_Patch_v3.7.6.zip",
+  "sha256": "23480282fbe1e3bb1e0a4019b0c320f8a3fe22764d8949636587d05d781ea804",
+  "changelog": "60 FPS Smooth Scrolling Everywhere, Group Filter Pin (+) & Fixed Bug Status",
   "features": [
     {
-      "visual": "feat_v375_solid_filter_pill",
-      "text": "Replaced the .ffx filter category with a dedicated Solid filter tab next to Comp (existing .ffx presets remain accessible under Effects and All)."
+      "visual": "feat_v376_group_pin_filter",
+      "text": "Added a + button beside each Preset Vault group delete icon to pin or unpin any group as a 1-click filter tab."
     },
     {
-      "visual": "feat_v375_assets_custom_filters",
-      "text": "Added a universal Assets category & filter (save any layer, media, solid, comp, or FX) plus a + button in the filter bar to create your own custom filters."
-    },
-    {
-      "visual": "feat_v375_dynamic_group_filters",
-      "text": "Every custom Preset Vault group now automatically creates its own filter button in the filter bar so you can isolate any group in one click."
-    },
-    {
-      "visual": "feat_v375_vault_undo_redo",
-      "text": "Added Undo and Redo buttons beside the + filter icon to instantly restore accidentally deleted presets, groups, or custom filters."
+      "visual": "feat_v376_bug_fixed_blue",
+      "text": "Added a Fixed button beside Delete in Bug Reports that highlights resolved reports in Captune Blue."
     }
   ],
-  "fixes": [],
-  "published_at": "2026-12-21T23:09:20.173143"
+  "fixes": [
+    {
+      "visual": "fix_v376_smooth_scroll_fps",
+      "text": "Eliminated scroll-time layout reflows and paused heavy backdrop blur/animations while scrolling for smooth 60 FPS scrolling across Curves, Presets, and Workspace."
+    },
+    {
+      "visual": "fix_v376_filter_box_spacing",
+      "text": "Fixed parallel vertical spacing between the New Filter input row and the action buttons below it."
+    }
+  ],
+  "published_at": "2026-12-21T23:29:01.964173"
 }
