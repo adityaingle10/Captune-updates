@@ -1,20 +1,19 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.7.2",
-  "download_url": "https://github.com/user-attachments/files/36677481/Captune_Patch_v3.7.2.zip",
-  "sha256": "abf5efebb33da8617b205adc65bfc0294e4436905eb04b84ada6071de1956e06",
-  "changelog": "Compact Single-Row To-Do Header with Inline Sub Tasks / Edits Liquid Glass Slider",
+  "latest_version": "3.7.3",
+  "download_url": "https://github.com/user-attachments/files/36680839/Captune_Patch_v3.7.3.zip",
+  "sha256": "6d20c9d171f31f509cfa3cdec570d6e148d7f9f64a78c0d0d22032d29ee4d4da",
+  "changelog": "Solid Layer Preset Category & Double-Click Rename for Character Presets",
   "features": [
     {
-      "visual": "feat_v372_compact_todo_row",
-      "text": "Moved the clickable and draggable Sub Tasks / Edits Liquid Glass slider inline beside a compact 4-digit sub-task count input and tightened Task Name field."
-    }
-  ],
-  "fixes": [
+      "visual": "feat_v373_solid_layer_category",
+      "text": "Added Solid Layer to the Preset Vault Category picker with automatic AE Solid detection (preserving color, dimensions, effects, and layer settings) and 1-click insertion at the playhead."
+    },
     {
-      "visual": "fix_v372_narrow_panel_fit",
-      "text": "Made the To-Do header row and Liquid Glass lens auto-adapt cleanly on narrow docked panels with zero frame overflow."
+      "visual": "feat_v373_char_preset_rename",
+      "text": "Double-click any Character Preset name to rename it inline (Enter to save, Escape to cancel)."
     }
   ],
-  "published_at": "2026-12-21T21:34:04.341540"
+  "fixes": [],
+  "published_at": "2026-12-21T22:38:11.582900"
 }
