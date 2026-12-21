@@ -1,15 +1,23 @@
 {
   "brand": "Captune by Aditya",
-  "latest_version": "3.7.4",
-  "download_url": "https://github.com/user-attachments/files/36681142/Captune_Patch_v3.7.4.zip",
-  "sha256": "cfd7f554e6c219a4d270001bdae8bfd0b25b7b5de9ad6e9baf729c1ba2aea0fe",
-  "changelog": "Fixed Duplicate Effects on Inserted Solid & Adjustment Layer Presets",
-  "features": [],
-  "fixes": [
+  "latest_version": "3.7.5",
+  "download_url": "https://github.com/user-attachments/files/36681549/Captune_Patch_v3.7.5.zip",
+  "sha256": "d45896e75b4a8c8dfa30c4b8a24984cfca592d3bee8b678041d7286174722b4b",
+  "changelog": "Solid & Assets Categories, Custom (+) Filter Creator & Dynamic Group Tabs",
+  "features": [
     {
-      "visual": "fix_v374_solid_dup_effects",
-      "text": "Fixed an issue where inserting a Solid Layer or Adjustment Layer preset from the Preset Vault applied saved effects twice."
+      "visual": "feat_v375_solid_filter_pill",
+      "text": "Replaced the .ffx filter category with a dedicated Solid filter tab next to Comp (existing .ffx presets remain accessible under Effects and All)."
+    },
+    {
+      "visual": "feat_v375_assets_custom_filters",
+      "text": "Added a universal Assets category & filter (save any layer, media, solid, comp, or FX) plus a + button in the filter bar to create your own custom filters."
+    },
+    {
+      "visual": "feat_v375_dynamic_group_filters",
+      "text": "Every custom Preset Vault group now automatically creates its own filter button in the filter bar so you can isolate any group in one click."
     }
   ],
-  "published_at": "2026-12-21T22:45:09.682709"
+  "fixes": [],
+  "published_at": "2026-12-21T23:03:59.398702"
 }
