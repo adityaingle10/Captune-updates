@@ -1,29 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.7.7",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.7/Captune_Patch_v3.7.7.zip",
-    "sha256":  "dd730a91483f30cdac366a2dafa7b5d614a390bc3f8a65a81b8dce7dba97d2ed",
-    "changelog":  "Real-Time Background Box on Selected Text Layers, Captune @Usernames, Peer-to-Peer Preset Sharing \u0026 Targeted Studio Releases",
+    "latest_version":  "3.7.8",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.8/Captune_Patch_v3.7.8.zip",
+    "sha256":  "9bcca03a1afbc7f6fd5af4a1dd2dd137700bef024e18192a60e078ce72ad379b",
+    "changelog":  "Display Frame Rate (FPS) Settings (60/120/144/165/Custom), Instagram-Style @Usernames \u0026 Preset Share Fixes",
     "features":  [
                      {
-                         "visual":  "feat_v377_live_bg_box",
-                         "text":  "Checking Enable Background Box now applies a live background box to your selected text layer, with Color, Opacity, Roundness, H-Margin, and V-Margin updating in real time."
-                     },
-                     {
-                         "visual":  "feat_v377_usernames",
-                         "text":  "Choose a unique @username in Settings so you can connect and share presets without ever exposing your email address."
-                     },
-                     {
-                         "visual":  "feat_v377_vault_p2p_share",
-                         "text":  "Added a Share button beside + New Group in Presets \u0026 B-Rolls to send single presets, multiple presets, or entire groups to friends by @username with 1-click import."
-                     },
-                     {
-                         "visual":  "feat_v377_targeted_studio_share",
-                         "text":  "Added targeted audience delivery for Liquid Glass Studio and UI \u0026 Background Studio preset releases."
+                         "visual":  "feat_v378_fps_engine",
+                         "text":  "Added Display Frame Rate (FPS) controls in Settings with 60, 120, 144, 165, and Custom FPS options so Captune runs smoothly on every monitor."
                      }
                  ],
     "fixes":  [
-
+                  {
+                      "visual":  "fix_v378_share_vault_modal",
+                      "text":  "Matched the Share button styling to + New Group and fixed the click handler so the Share Presets modal opens reliably with your groups and presets."
+                  },
+                  {
+                      "visual":  "fix_v378_instagram_username",
+                      "text":  "Fixed username saving and upgraded @usernames to Instagram-style handles (letters, numbers, periods, underscores) with live availability checks as you type."
+                  }
               ],
-    "published_at":  "2026-12-23T12:31:22.162581"
+    "published_at":  "2026-12-23T13:58:57.394807"
 }
