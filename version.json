@@ -1,24 +1,14 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.6",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.6/Captune_Patch_v3.8.6.zip",
-    "sha256":  "656ad927eede8dd917a8dd59776fc4347b4b39ef12ff7b5c2682947204fa2c3f",
-    "changelog":  "Targeted Studio Preset Sharing, Protected GIF Library \u0026 Strict Popup Locks",
+    "latest_version":  "3.8.7",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.7/Captune_Patch_v3.8.7.zip",
+    "sha256":  "2b9a0be948eb81b6b10cddc05bd90c38ac240a0fb65d56b9ef3a91cb7e4713b7",
+    "changelog":  "Strict targeted notifications for Specific, Selected, or All users in Studio preset releases, Publish \u0026 Notify button polish, and instant @username target syncing.",
     "features":  [
-                     {
-                         "visual":  "feat_v386_studio_targeted_share",
-                         "text":  "Added Share with Specific / Selected Users directly in both Liquid Glass Studio and UI \u0026 Background Studio preset menus."
-                     }
+
                  ],
     "fixes":  [
-                  {
-                      "visual":  "fix_v386_gif_library_backup",
-                      "text":  "Protected Community, Recent, and Saved GIFs across updates with atomic disk backups and non-destructive server merging."
-                  },
-                  {
-                      "visual":  "fix_v386_popup_lock_clean_share",
-                      "text":  "Blocked clicking outside to close Shared Preset and Creator Note popups and removed private group names from shared preset cards."
-                  }
+
               ],
-    "published_at":  "2026-12-23T19:47:36.284295"
+    "published_at":  "2026-12-23T20:20:24.050923"
 }
