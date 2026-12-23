@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.1",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.1/Captune_Patch_v3.8.1.zip",
-    "sha256":  "ebbb05520f899617908e4a5e7de5df3299bff3ab54c2a3b99aab2d39ce61c823",
-    "changelog":  "CapCut Classic Font (TikTok Sans), Resizable Preset Library \u0026 Crisp Liquid Glass Sliders",
+    "latest_version":  "3.8.2",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.2/Captune_Patch_v3.8.2.zip",
+    "sha256":  "234a93e94b8baf1e042a1cb9a787f4eedd7f8997091d655d0821ae6d06584998",
+    "changelog":  "Per-Line Fit Background Box, TikTok Sans Font Auto-Install Fix, Clean Toggle Revert \u0026 Universal Number Scrubbing",
     "features":  [
                      {
-                         "visual":  "feat_v381_capcut_classic_font",
-                         "text":  "Bundled and auto-installed the exact CapCut Classic caption font (TikTok Sans Regular, Medium, SemiBold, Bold, and ExtraBold) directly in Captune\u0027s Character font picker."
+                         "visual":  "feat_v382_per_line_bg_box",
+                         "text":  "Added Box Style toggle in Background Box to switch between Per-Line Fit (tightly hugging each line with rounded merged corners) and Simple Box."
                      },
                      {
-                         "visual":  "feat_v381_save_to_library",
-                         "text":  "Added + Save to Library inside Preset Library and Save Preset to Preset Library in studio right-click menus so any manually saved preset can be backed up in 1 click."
+                         "visual":  "feat_v382_universal_num_scrub",
+                         "text":  "Enabled AE-style left/right slide scrubbing on every numeric input across Captune (Subtitles, Character, Paragraph, Background Box, Curves, Comp, Settings, and RGB)."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v381_preset_lib_sliders_resize",
-                      "text":  "Fixed disappearing slider lenses and blurry tab labels in Preset Library, stabilized the popup height across tabs, and added a corner drag handle to resize the window freely."
+                      "visual":  "fix_v382_bg_box_accuracy_revert",
+                      "text":  "Fixed the inaccurate red box glitch on first toggle, aligned Background Box 1:1 to text coordinates, fixed TikTok Sans (CapCut Classic) auto-install \u0026 Times New Roman fallback, renamed the label to Background Box, and made toggling off cleanly revert the box."
                   }
               ],
-    "published_at":  "2026-12-23T15:01:34.210413"
+    "published_at":  "2026-12-23T15:25:09.860732"
 }
