@@ -1,14 +1,14 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.8",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.8/Captune_Patch_v3.8.8.zip",
-    "sha256":  "45482efecbf6483f46cb6da1aa22184f1769fb2af981116834e668ff4c4aad70",
-    "changelog":  "Instant targeted Studio preset notifications, crisp 2x Preset Library sliders, Delete with Undo/Redo in Preset Library, and pinned Done/Close footers on scrollable pop-ups.",
+    "latest_version":  "3.8.9",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.9/Captune_Patch_v3.8.9.zip",
+    "sha256":  "b2186997a9a54699150c480119765c7fcc03d2774738826a51f58935ffa64d75",
+    "changelog":  "Instant targeted Studio preset notifications, live Captune page previews for UI \u0026 Background Studio shares, crisp 2x Preset Library sliders, Delete with Undo/Redo in Preset Library, and smooth-fading pinned Done/Close footers.",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-23T20:39:37.435324"
+    "published_at":  "2026-12-23T20:56:43.887485"
 }
