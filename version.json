@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.2",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.2/Captune_Patch_v3.8.2.zip",
-    "sha256":  "234a93e94b8baf1e042a1cb9a787f4eedd7f8997091d655d0821ae6d06584998",
-    "changelog":  "Per-Line Fit Background Box, TikTok Sans Font Auto-Install Fix, Clean Toggle Revert \u0026 Universal Number Scrubbing",
+    "latest_version":  "3.8.3",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.3/Captune_Patch_v3.8.3.zip",
+    "sha256":  "ac9fa15c4b41a2dfeb9a80dc3046067ddcec5205951b92f55c4f5a609bf0968f",
+    "changelog":  "Smooth CapCut Classic Font, Rounded Outlines \u0026 Zero-Flicker Background Box",
     "features":  [
                      {
-                         "visual":  "feat_v382_per_line_bg_box",
-                         "text":  "Added Box Style toggle in Background Box to switch between Per-Line Fit (tightly hugging each line with rounded merged corners) and Simple Box."
-                     },
-                     {
-                         "visual":  "feat_v382_universal_num_scrub",
-                         "text":  "Enabled AE-style left/right slide scrubbing on every numeric input across Captune (Subtitles, Character, Paragraph, Background Box, Curves, Comp, Settings, and RGB)."
+                         "visual":  "feat_v383_capcut_smooth_font",
+                         "text":  "Added smooth CapCut Classic caption styling with bundled Rubik fonts, automatic local CapCutSans import, and rounded caption stroke joins."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v382_bg_box_accuracy_revert",
-                      "text":  "Fixed the inaccurate red box glitch on first toggle, aligned Background Box 1:1 to text coordinates, fixed TikTok Sans (CapCut Classic) auto-install \u0026 Times New Roman fallback, renamed the label to Background Box, and made toggling off cleanly revert the box."
+                      "visual":  "fix_v383_box_style_slider",
+                      "text":  "Fixed the Background Box Style liquid glass slider overflowing the card frame and matched its height to the main action pills."
+                  },
+                  {
+                      "visual":  "fix_v383_roundness_smooth_box",
+                      "text":  "Clamped high Background Box roundness to eliminate inward pinching and updated Opacity, Roundness, Margin, and Color in-place for zero-flicker live previews."
                   }
               ],
-    "published_at":  "2026-12-23T15:25:09.860732"
+    "published_at":  "2026-12-23T15:46:04.738386"
 }
