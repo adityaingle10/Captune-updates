@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.4",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.4/Captune_Patch_v3.8.4.zip",
-    "sha256":  "efa9c8d688eb2e1831966e038b1645ad389e59958cbf5dca5aba80137181d77a",
-    "changelog":  "Pro Background Box Controls, Compact Style Dropdown \u0026 Accurate Tooltips",
+    "latest_version":  "3.8.5",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.5/Captune_Patch_v3.8.5.zip",
+    "sha256":  "a2f83b249d6541b102a0dc96d3ac2b57387ae622097f2e95dcfc62a840e47edd",
+    "changelog":  "Undo/Redo Controls, Border Color Picker, Reliable @Username Sharing \u0026 High-FPS Sliders",
     "features":  [
                      {
-                         "visual":  "feat_v384_bg_box_pro_controls",
-                         "text":  "Added X-Offset, Y-Offset, Border, Line Gap, and Blur / Feather controls to Background Box with instant zero-flicker live previews."
+                         "visual":  "feat_v385_undo_redo_border_color",
+                         "text":  "Added Undo and Redo icon buttons inside Background Box and split Border into width (px) plus a custom Liquid Glass border color picker."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v384_box_style_dropdown",
-                      "text":  "Replaced the Box Style slider with a compact Liquid Glass dropdown matching Line Mode for balanced two-column alignment."
+                      "visual":  "fix_v385_username_share_locks",
+                      "text":  "Fixed the @username User not found lookup bug, paired Creator Notes with replies in User Replies, and locked preset/note popups until saved or replied."
                   },
                   {
-                      "visual":  "fix_v384_bg_box_tooltips",
-                      "text":  "Fixed Background Box hover tooltips so every control displays its own exact description instead of the generic scrub hint."
+                      "visual":  "fix_v385_liquid_glass_fps",
+                      "text":  "Removed per-frame DOM layout reads from the Liquid Glass slider physics and WebGL renderer for locked high-FPS smoothness."
                   }
               ],
-    "published_at":  "2026-12-23T16:13:41.921728"
+    "published_at":  "2026-12-23T19:17:19.972892"
 }
