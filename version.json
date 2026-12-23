@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.5",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.5/Captune_Patch_v3.8.5.zip",
-    "sha256":  "a2f83b249d6541b102a0dc96d3ac2b57387ae622097f2e95dcfc62a840e47edd",
-    "changelog":  "Undo/Redo Controls, Border Color Picker, Reliable @Username Sharing \u0026 High-FPS Sliders",
+    "latest_version":  "3.8.6",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.6/Captune_Patch_v3.8.6.zip",
+    "sha256":  "656ad927eede8dd917a8dd59776fc4347b4b39ef12ff7b5c2682947204fa2c3f",
+    "changelog":  "Targeted Studio Preset Sharing, Protected GIF Library \u0026 Strict Popup Locks",
     "features":  [
                      {
-                         "visual":  "feat_v385_undo_redo_border_color",
-                         "text":  "Added Undo and Redo icon buttons inside Background Box and split Border into width (px) plus a custom Liquid Glass border color picker."
+                         "visual":  "feat_v386_studio_targeted_share",
+                         "text":  "Added Share with Specific / Selected Users directly in both Liquid Glass Studio and UI \u0026 Background Studio preset menus."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v385_username_share_locks",
-                      "text":  "Fixed the @username User not found lookup bug, paired Creator Notes with replies in User Replies, and locked preset/note popups until saved or replied."
+                      "visual":  "fix_v386_gif_library_backup",
+                      "text":  "Protected Community, Recent, and Saved GIFs across updates with atomic disk backups and non-destructive server merging."
                   },
                   {
-                      "visual":  "fix_v385_liquid_glass_fps",
-                      "text":  "Removed per-frame DOM layout reads from the Liquid Glass slider physics and WebGL renderer for locked high-FPS smoothness."
+                      "visual":  "fix_v386_popup_lock_clean_share",
+                      "text":  "Blocked clicking outside to close Shared Preset and Creator Note popups and removed private group names from shared preset cards."
                   }
               ],
-    "published_at":  "2026-12-23T19:17:19.972892"
+    "published_at":  "2026-12-23T19:47:36.284295"
 }
