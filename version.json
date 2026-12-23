@@ -1,28 +1,29 @@
 {
-  "brand": "Captune by Aditya",
-  "latest_version": "3.7.6",
-  "download_url": "https://github.com/user-attachments/files/36682042/Captune_Patch_v3.7.6.zip",
-  "sha256": "23480282fbe1e3bb1e0a4019b0c320f8a3fe22764d8949636587d05d781ea804",
-  "changelog": "60 FPS Smooth Scrolling Everywhere, Group Filter Pin (+) & Fixed Bug Status",
-  "features": [
-    {
-      "visual": "feat_v376_group_pin_filter",
-      "text": "Added a + button beside each Preset Vault group delete icon to pin or unpin any group as a 1-click filter tab."
-    },
-    {
-      "visual": "feat_v376_bug_fixed_blue",
-      "text": "Added a Fixed button beside Delete in Bug Reports that highlights resolved reports in Captune Blue."
-    }
-  ],
-  "fixes": [
-    {
-      "visual": "fix_v376_smooth_scroll_fps",
-      "text": "Eliminated scroll-time layout reflows and paused heavy backdrop blur/animations while scrolling for smooth 60 FPS scrolling across Curves, Presets, and Workspace."
-    },
-    {
-      "visual": "fix_v376_filter_box_spacing",
-      "text": "Fixed parallel vertical spacing between the New Filter input row and the action buttons below it."
-    }
-  ],
-  "published_at": "2026-12-21T23:29:01.964173"
+    "brand":  "Captune by Aditya",
+    "latest_version":  "3.7.7",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.7/Captune_Patch_v3.7.7.zip",
+    "sha256":  "dd730a91483f30cdac366a2dafa7b5d614a390bc3f8a65a81b8dce7dba97d2ed",
+    "changelog":  "Real-Time Background Box on Selected Text Layers, Captune @Usernames, Peer-to-Peer Preset Sharing \u0026 Targeted Studio Releases",
+    "features":  [
+                     {
+                         "visual":  "feat_v377_live_bg_box",
+                         "text":  "Checking Enable Background Box now applies a live background box to your selected text layer, with Color, Opacity, Roundness, H-Margin, and V-Margin updating in real time."
+                     },
+                     {
+                         "visual":  "feat_v377_usernames",
+                         "text":  "Choose a unique @username in Settings so you can connect and share presets without ever exposing your email address."
+                     },
+                     {
+                         "visual":  "feat_v377_vault_p2p_share",
+                         "text":  "Added a Share button beside + New Group in Presets \u0026 B-Rolls to send single presets, multiple presets, or entire groups to friends by @username with 1-click import."
+                     },
+                     {
+                         "visual":  "feat_v377_targeted_studio_share",
+                         "text":  "Added targeted audience delivery for Liquid Glass Studio and UI \u0026 Background Studio preset releases."
+                     }
+                 ],
+    "fixes":  [
+
+              ],
+    "published_at":  "2026-12-23T12:31:22.162581"
 }
