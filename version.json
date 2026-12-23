@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.0",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.0/Captune_Patch_v3.8.0.zip",
-    "sha256":  "6efdbefcc3584e9c167738f0606e33036971255727496e8d016dc07a045447d2",
-    "changelog":  "Universal Preset Library \u0026 Backup, Live Share Popups with Sound \u0026 Liquid Glass FPS Dropdown",
+    "latest_version":  "3.8.1",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.1/Captune_Patch_v3.8.1.zip",
+    "sha256":  "ebbb05520f899617908e4a5e7de5df3299bff3ab54c2a3b99aab2d39ce61c823",
+    "changelog":  "CapCut Classic Font (TikTok Sans), Resizable Preset Library \u0026 Crisp Liquid Glass Sliders",
     "features":  [
                      {
-                         "visual":  "feat_v380_preset_library",
-                         "text":  "Added Preset Library in Settings with a Liquid Glass My Presets / Shared Presets toggle and a 3-section slider for FX Presets, Liquid Glass, and UI \u0026 Background, complete with automatic disk backup and 1-click restore."
+                         "visual":  "feat_v381_capcut_classic_font",
+                         "text":  "Bundled and auto-installed the exact CapCut Classic caption font (TikTok Sans Regular, Medium, SemiBold, Bold, and ExtraBold) directly in Captune\u0027s Character font picker."
                      },
                      {
-                         "visual":  "feat_v380_share_notif_sound",
-                         "text":  "Receiving a preset now plays a notification chime and shows a popup (@username just shared a preset with you) with 1-click Save Preset or Save to Library."
+                         "visual":  "feat_v381_save_to_library",
+                         "text":  "Added + Save to Library inside Preset Library and Save Preset to Preset Library in studio right-click menus so any manually saved preset can be backed up in 1 click."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v380_fps_liquid_select",
-                      "text":  "Upgraded the Frame Rate (FPS) dropdown to match Captune\u0027s Liquid Glass theme and tightened the empty spacing below the FPS section."
+                      "visual":  "fix_v381_preset_lib_sliders_resize",
+                      "text":  "Fixed disappearing slider lenses and blurry tab labels in Preset Library, stabilized the popup height across tabs, and added a corner drag handle to resize the window freely."
                   }
               ],
-    "published_at":  "2026-12-23T14:35:03.516389"
+    "published_at":  "2026-12-23T15:01:34.210413"
 }
