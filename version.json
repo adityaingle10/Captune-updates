@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.7.8",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.8/Captune_Patch_v3.7.8.zip",
-    "sha256":  "9bcca03a1afbc7f6fd5af4a1dd2dd137700bef024e18192a60e078ce72ad379b",
-    "changelog":  "Display Frame Rate (FPS) Settings (60/120/144/165/Custom), Instagram-Style @Usernames \u0026 Preset Share Fixes",
+    "latest_version":  "3.7.9",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.9/Captune_Patch_v3.7.9.zip",
+    "sha256":  "90ba866164eb2afcafb2d47c58fc2305c38fa5318d6f61b192c31ebd35ceeb9a",
+    "changelog":  "FPS Apply \u0026 Auto-Refresh, Centered Share Icon \u0026 Username Sync to Sheets",
     "features":  [
                      {
-                         "visual":  "feat_v378_fps_engine",
-                         "text":  "Added Display Frame Rate (FPS) controls in Settings with 60, 120, 144, 165, and Custom FPS options so Captune runs smoothly on every monitor."
+                         "visual":  "feat_v379_fps_apply_refresh",
+                         "text":  "Added a bordered FPS selector and Apply button in Settings that saves your chosen frame rate and refreshes Captune to adapt immediately."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v378_share_vault_modal",
-                      "text":  "Matched the Share button styling to + New Group and fixed the click handler so the Share Presets modal opens reliably with your groups and presets."
+                      "visual":  "fix_v379_share_icon_center",
+                      "text":  "Centered the Share icon inside the Share Presets \u0026 Groups modal header badge."
                   },
                   {
-                      "visual":  "fix_v378_instagram_username",
-                      "text":  "Fixed username saving and upgraded @usernames to Instagram-style handles (letters, numbers, periods, underscores) with live availability checks as you type."
+                      "visual":  "fix_v379_username_sheets_sync",
+                      "text":  "Synced saved @usernames directly to the main account sheet alongside the Usernames directory."
                   }
               ],
-    "published_at":  "2026-12-23T13:58:57.394807"
+    "published_at":  "2026-12-23T14:11:58.665137"
 }
