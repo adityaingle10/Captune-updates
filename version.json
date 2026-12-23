@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.3",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.3/Captune_Patch_v3.8.3.zip",
-    "sha256":  "ac9fa15c4b41a2dfeb9a80dc3046067ddcec5205951b92f55c4f5a609bf0968f",
-    "changelog":  "Smooth CapCut Classic Font, Rounded Outlines \u0026 Zero-Flicker Background Box",
+    "latest_version":  "3.8.4",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.4/Captune_Patch_v3.8.4.zip",
+    "sha256":  "efa9c8d688eb2e1831966e038b1645ad389e59958cbf5dca5aba80137181d77a",
+    "changelog":  "Pro Background Box Controls, Compact Style Dropdown \u0026 Accurate Tooltips",
     "features":  [
                      {
-                         "visual":  "feat_v383_capcut_smooth_font",
-                         "text":  "Added smooth CapCut Classic caption styling with bundled Rubik fonts, automatic local CapCutSans import, and rounded caption stroke joins."
+                         "visual":  "feat_v384_bg_box_pro_controls",
+                         "text":  "Added X-Offset, Y-Offset, Border, Line Gap, and Blur / Feather controls to Background Box with instant zero-flicker live previews."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v383_box_style_slider",
-                      "text":  "Fixed the Background Box Style liquid glass slider overflowing the card frame and matched its height to the main action pills."
+                      "visual":  "fix_v384_box_style_dropdown",
+                      "text":  "Replaced the Box Style slider with a compact Liquid Glass dropdown matching Line Mode for balanced two-column alignment."
                   },
                   {
-                      "visual":  "fix_v383_roundness_smooth_box",
-                      "text":  "Clamped high Background Box roundness to eliminate inward pinching and updated Opacity, Roundness, Margin, and Color in-place for zero-flicker live previews."
+                      "visual":  "fix_v384_bg_box_tooltips",
+                      "text":  "Fixed Background Box hover tooltips so every control displays its own exact description instead of the generic scrub hint."
                   }
               ],
-    "published_at":  "2026-12-23T15:46:04.738386"
+    "published_at":  "2026-12-23T16:13:41.921728"
 }
