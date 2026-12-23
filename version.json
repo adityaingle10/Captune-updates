@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.7.9",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.7.9/Captune_Patch_v3.7.9.zip",
-    "sha256":  "90ba866164eb2afcafb2d47c58fc2305c38fa5318d6f61b192c31ebd35ceeb9a",
-    "changelog":  "FPS Apply \u0026 Auto-Refresh, Centered Share Icon \u0026 Username Sync to Sheets",
+    "latest_version":  "3.8.0",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.0/Captune_Patch_v3.8.0.zip",
+    "sha256":  "6efdbefcc3584e9c167738f0606e33036971255727496e8d016dc07a045447d2",
+    "changelog":  "Universal Preset Library \u0026 Backup, Live Share Popups with Sound \u0026 Liquid Glass FPS Dropdown",
     "features":  [
                      {
-                         "visual":  "feat_v379_fps_apply_refresh",
-                         "text":  "Added a bordered FPS selector and Apply button in Settings that saves your chosen frame rate and refreshes Captune to adapt immediately."
+                         "visual":  "feat_v380_preset_library",
+                         "text":  "Added Preset Library in Settings with a Liquid Glass My Presets / Shared Presets toggle and a 3-section slider for FX Presets, Liquid Glass, and UI \u0026 Background, complete with automatic disk backup and 1-click restore."
+                     },
+                     {
+                         "visual":  "feat_v380_share_notif_sound",
+                         "text":  "Receiving a preset now plays a notification chime and shows a popup (@username just shared a preset with you) with 1-click Save Preset or Save to Library."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v379_share_icon_center",
-                      "text":  "Centered the Share icon inside the Share Presets \u0026 Groups modal header badge."
-                  },
-                  {
-                      "visual":  "fix_v379_username_sheets_sync",
-                      "text":  "Synced saved @usernames directly to the main account sheet alongside the Usernames directory."
+                      "visual":  "fix_v380_fps_liquid_select",
+                      "text":  "Upgraded the Frame Rate (FPS) dropdown to match Captune\u0027s Liquid Glass theme and tightened the empty spacing below the FPS section."
                   }
               ],
-    "published_at":  "2026-12-23T14:11:58.665137"
+    "published_at":  "2026-12-23T14:35:03.516389"
 }
