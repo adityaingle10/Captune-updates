@@ -1,14 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.8.9",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.8.9/Captune_Patch_v3.8.9.zip",
-    "sha256":  "b2186997a9a54699150c480119765c7fcc03d2774738826a51f58935ffa64d75",
-    "changelog":  "Instant targeted Studio preset notifications, live Captune page previews for UI \u0026 Background Studio shares, crisp 2x Preset Library sliders, Delete with Undo/Redo in Preset Library, and smooth-fading pinned Done/Close footers.",
+    "latest_version":  "3.9.0",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.0/Captune_Patch_v3.9.0.zip",
+    "sha256":  "18407a34d78e70e5ead431bc7a82061601e027cd90e2c448a9e9abe78fa7777b",
+    "changelog":  "Seamless iOS 27 progressive Liquid Glass blur across every scrollable Captune panel, instant Publish \u0026 Notify preset sharing, live UI \u0026 Background Studio share previews, and Preset Library Delete/Undo/Redo.",
     "features":  [
-
+                     {
+                         "visual":  "feat_v390_ios27_progressive_blur",
+                         "text":  "Upgraded sticky modal headers, Done footers, and every scrollable Captune surface (Settings, Preset Library, GIF Library, Presets \u0026 B-Rolls, Curves, Workspace, and Logs) with seamless iOS 27 progressive blur and smooth scroll-edge fades with zero horizontal divider lines."
+                     },
+                     {
+                         "visual":  "feat_v388_preset_lib_delete_undo",
+                         "text":  "Added Delete icons next to Import plus header Undo and Redo buttons in Preset Library to remove unwanted presets and recover accidental deletions."
+                     }
                  ],
     "fixes":  [
-
+                  {
+                      "visual":  "feat_v387_targeted_publish_notify",
+                      "text":  "Delivered instant targeted Studio preset notifications via Publish \u0026 Notify, live miniature UI \u0026 Background Studio share previews, and 2x supersampled Preset Library slider text."
+                  }
               ],
-    "published_at":  "2026-12-23T20:56:43.887485"
+    "published_at":  "2026-12-23T21:12:12.999011"
 }
