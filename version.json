@@ -1,20 +1,27 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.4",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.4/Captune_Patch_v3.9.4.zip",
-    "sha256":  "b90f5a7520d382587c7a401d5e5a3ff72210c1fc72cfb47c14ce2c65440317fd",
-    "changelog":  "Dual-stage macOS Glide smooth scrolling with dedicated Edit settings popup, cursor-locked inner section scrolling, and live Update download progress bar with fast curl fallback.",
+    "latest_version":  "3.9.5",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.5/Captune_Patch_v3.9.5.zip",
+    "sha256":  "fa16fa3e591fbad609a83f8ee6ce1d46765093643db7369886358c83ad614b87",
+    "changelog":  "Eliminated scroll-start lag and delay with zero-delay native rAF scrolling, zero-recalc scroll state, WebGL scroll-pause, Apple-style What\u0027s New showcase, B\u0026W Liquid Glass Smooth Scrolling popup, and fast native curl.exe update downloads.",
     "features":  [
                      {
-                         "visual":  "feat_v394_macos_scroll_popup",
-                         "text":  "Upgraded Smooth Scrolling with dual-stage macOS velvet glide physics (eliminates mouse-wheel snap) and moved all controls (macOS Glide, Silky, Crisp, Snappy presets, speed, glide smoothness, momentum boost, section lock, and a live scroll test box) into a dedicated Edit pop-up inside Settings."
+                         "title":  "B\u0026W Liquid Glass Smooth Scroll Popup",
+                         "visual":  "feat_v395_bw_smooth_scroll_popup",
+                         "text":  "Matched the Smooth Scrolling popup 100% to Captune\u0027s B\u0026W Liquid Glass theme with full-width monochrome sliders, clean left/right value spacing, and a single bottom Done button."
+                     },
+                     {
+                         "title":  "Apple-Grade What\u0027s New Showcase",
+                         "visual":  "feat_v395_apple_whats_new",
+                         "text":  "Centered and enlarged What\u0027s New motion graphics to full width with crisp bold bullet headlines and clean single-card spacing."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "fix_v394_update_bar_and_scroll_lock",
-                      "text":  "Fixed slow or stuck Update popup downloads with a live percentage/MB progress bar, fast 12-second stall fallback to curl, and Retry button. Locked wheel scrolling strictly inside the hovered section so scrolling Presets or inner lists never drags the whole Captune panel."
+                      "title":  "Zero-Delay Scroll Engine \u0026 Fast Curl Downloads",
+                      "visual":  "fix_v395_curl_fast_download",
+                      "text":  "Eliminated the scroll-start lag and delay by removing the full-DOM scroll style-recalc pass, switching smooth scroll to zero-delay native rAF, pausing WebGL background redraws during scroll, and using native curl.exe first for fast GitHub downloads."
                   }
               ],
-    "published_at":  "2026-12-24T14:31:30.080534"
+    "published_at":  "2026-12-24T15:45:27.566193"
 }
