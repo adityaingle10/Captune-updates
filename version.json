@@ -1,27 +1,36 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.5",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.5/Captune_Patch_v3.9.5.zip",
-    "sha256":  "fa16fa3e591fbad609a83f8ee6ce1d46765093643db7369886358c83ad614b87",
-    "changelog":  "Eliminated scroll-start lag and delay with zero-delay native rAF scrolling, zero-recalc scroll state, WebGL scroll-pause, Apple-style What\u0027s New showcase, B\u0026W Liquid Glass Smooth Scrolling popup, and fast native curl.exe update downloads.",
+    "latest_version":  "3.9.6",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.6/Captune_Patch_v3.9.6.zip",
+    "sha256":  "40d33866c82b5e28ffcd82e698afa0de47951e936193f07de5091f5be26b4bc2",
+    "size_bytes":  1263415,
+    "changelog":  "Interactive What\u0027s New live feature redirects, strict modal background scroll lock, fast IPv4/no-revoke curl.exe progress bar with live speed \u0026 stages, Safe UI Render Mode off by default, and full settings + Fixed bug persistence across updates.",
     "features":  [
                      {
-                         "title":  "B\u0026W Liquid Glass Smooth Scroll Popup",
-                         "visual":  "feat_v395_bw_smooth_scroll_popup",
-                         "text":  "Matched the Smooth Scrolling popup 100% to Captune\u0027s B\u0026W Liquid Glass theme with full-width monochrome sliders, clean left/right value spacing, and a single bottom Done button."
+                         "title":  "Interactive What\u0027s New with Live Feature Redirects",
+                         "visual":  "feat_v396_interactive_whats_new",
+                         "text":  "Jump straight into newly updated settings right from the What\u0027s New popup without hunting through menus.",
+                         "action":  {
+                                        "label":  "Open Smooth Scrolling Settings",
+                                        "target":  "open_smooth_scroll"
+                                    }
                      },
                      {
-                         "title":  "Apple-Grade What\u0027s New Showcase",
-                         "visual":  "feat_v395_apple_whats_new",
-                         "text":  "Centered and enlarged What\u0027s New motion graphics to full width with crisp bold bullet headlines and clean single-card spacing."
+                         "title":  "Strict Modal Background Scroll Lock",
+                         "visual":  "feat_v396_modal_scroll_lock",
+                         "text":  "Scrolling over any open popup backdrop or past an inner list edge now keeps the Captune panel behind it completely frozen.",
+                         "action":  {
+                                        "label":  "Open Captune Settings",
+                                        "target":  "open_settings"
+                                    }
                      }
                  ],
     "fixes":  [
                   {
-                      "title":  "Zero-Delay Scroll Engine \u0026 Fast Curl Downloads",
-                      "visual":  "fix_v395_curl_fast_download",
-                      "text":  "Eliminated the scroll-start lag and delay by removing the full-DOM scroll style-recalc pass, switching smooth scroll to zero-delay native rAF, pausing WebGL background redraws during scroll, and using native curl.exe first for fast GitHub downloads."
+                      "title":  "Fast Curl Progress Bar, Safe UI Default \u0026 Preserved Settings",
+                      "visual":  "fix_v396_fast_curl_preserved_state",
+                      "text":  "Added IPv4/no-revoke curl flags with live MB/s speed and stage steps, kept Safe UI Render Mode strictly off by default, and persisted all settings and Fixed bug badges to disk across updates."
                   }
               ],
-    "published_at":  "2026-12-24T15:45:27.566193"
+    "published_at":  "2026-12-24T16:08:58.305171"
 }
