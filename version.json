@@ -1,36 +1,32 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.6",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.6/Captune_Patch_v3.9.6.zip",
-    "sha256":  "40d33866c82b5e28ffcd82e698afa0de47951e936193f07de5091f5be26b4bc2",
-    "size_bytes":  1263415,
-    "changelog":  "Interactive What\u0027s New live feature redirects, strict modal background scroll lock, fast IPv4/no-revoke curl.exe progress bar with live speed \u0026 stages, Safe UI Render Mode off by default, and full settings + Fixed bug persistence across updates.",
+    "latest_version":  "3.9.7",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.7/Captune_Patch_v3.9.7.zip",
+    "sha256":  "f19c896e7d2d1c7d7bd3f85f17fe28ff6fbe9653ea13cdd5ea3c1c777be6e188",
+    "size_bytes":  1264265,
+    "changelog":  "Live looping What\u0027s New motion graphics, setting-only redirect buttons, strict modal background scroll lock moved to Bugs Fixed, and fast live curl progress bar with preserved settings.",
     "features":  [
                      {
-                         "title":  "Interactive What\u0027s New with Live Feature Redirects",
-                         "visual":  "feat_v396_interactive_whats_new",
-                         "text":  "Jump straight into newly updated settings right from the What\u0027s New popup without hunting through menus.",
+                         "title":  "Animated What\u0027s New with Direct Setting Redirects",
+                         "visual":  "feat_v397_interactive_whats_new",
+                         "text":  "Added live looping motion graphics to What\u0027s New cards and limited redirect buttons strictly to features that have a real setting to open.",
                          "action":  {
                                         "label":  "Open Smooth Scrolling Settings",
                                         "target":  "open_smooth_scroll"
-                                    }
-                     },
-                     {
-                         "title":  "Strict Modal Background Scroll Lock",
-                         "visual":  "feat_v396_modal_scroll_lock",
-                         "text":  "Scrolling over any open popup backdrop or past an inner list edge now keeps the Captune panel behind it completely frozen.",
-                         "action":  {
-                                        "label":  "Open Captune Settings",
-                                        "target":  "open_settings"
                                     }
                      }
                  ],
     "fixes":  [
                   {
+                      "title":  "Strict Modal Background Scroll Lock",
+                      "visual":  "fix_v397_modal_scroll_lock",
+                      "text":  "Scrolling over any open popup backdrop or past an inner list edge keeps the Captune panel behind it completely frozen."
+                  },
+                  {
                       "title":  "Fast Curl Progress Bar, Safe UI Default \u0026 Preserved Settings",
-                      "visual":  "fix_v396_fast_curl_preserved_state",
-                      "text":  "Added IPv4/no-revoke curl flags with live MB/s speed and stage steps, kept Safe UI Render Mode strictly off by default, and persisted all settings and Fixed bug badges to disk across updates."
+                      "visual":  "fix_v397_fast_curl_preserved_state",
+                      "text":  "Live IPv4 curl download stages and speed readout, Safe UI Render Mode strictly off by default, and disk-persisted settings and Fixed bug badges across updates."
                   }
               ],
-    "published_at":  "2026-12-24T16:08:58.305171"
+    "published_at":  "2026-12-24T16:15:00.324435"
 }
