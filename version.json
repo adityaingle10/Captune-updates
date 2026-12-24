@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.2",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.2/Captune_Patch_v3.9.2.zip",
-    "sha256":  "65fd13cc6fe5500003a506040900f33bc800ecd3ee8a80e0c47010df3a9114bb",
-    "changelog":  "Floating share confirmation toasts and zero-lag GPU performance optimization (eliminated scroll/click lag and frame drops), plus strict studio preset separation and SHARED vs OFFICIAL badges.",
+    "latest_version":  "3.9.3",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.3/Captune_Patch_v3.9.3.zip",
+    "sha256":  "fe86219a5fe1a0b2d6343731904c480fa072676397a8aa350aa0bc85dd2d5eb8",
+    "changelog":  "Zero-dependency smooth inertia scrolling (js/smoothScroll.js) with nested scroll chaining and instant Settings toggle, plus floating share toasts and GPU scroll/click optimization.",
     "features":  [
                      {
-                         "visual":  "feat_v392_toast_and_165fps_opt",
-                         "text":  "Added floating confirmation toasts whenever you share or publish presets to friends or all users, and eliminated frame drops and scroll/click lag by replacing heavy multi-pass blur readbacks with GPU-composited smooth fades and smart diff-guarded syncing."
+                         "visual":  "feat_v393_smooth_inertia_scroll",
+                         "text":  "Added a lightweight zero-dependency smooth inertia scrolling engine (js/smoothScroll.js) with frame-rate independent exponential smoothing, nested scroll chaining, opt-out guards for canvas/wheel widgets, and an instant Smooth Scrolling toggle in Settings."
                      },
                      {
-                         "visual":  "feat_v391_studio_presets_shared_badge",
-                         "text":  "Separated Liquid Glass and UI \u0026 Background Studio presets strictly into their own editors, added distinct SHARED vs OFFICIAL badges, kept All/Selected share options available on shared presets, and moved GIF Library right below Preset Library."
+                         "visual":  "feat_v392_toast_and_165fps_opt",
+                         "text":  "Includes floating confirmation toasts whenever presets are shared or published plus zero-lag GPU scroll/click optimizations."
                      }
                  ],
     "fixes":  [
                   {
-                      "visual":  "feat_v388_preset_lib_delete_undo",
-                      "text":  "Includes seamless zero-divider modal header/footer fades, Preset Library Delete with Undo/Redo, instant Publish \u0026 Notify delivery, and live miniature UI \u0026 Background Studio share previews."
+                      "visual":  "feat_v391_studio_presets_shared_badge",
+                      "text":  "Includes strict studio preset separation, SHARED vs OFFICIAL badges, persistent All/Selected sharing options, and GIF Library grouped directly under Preset Library."
                   }
               ],
-    "published_at":  "2026-12-24T13:11:57.819093"
+    "published_at":  "2026-12-24T14:02:53.701049"
 }
