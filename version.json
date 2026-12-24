@@ -1,24 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.1",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.1/Captune_Patch_v3.9.1.zip",
-    "sha256":  "64d768437cb136480ca6d2cd836cc748637d7af249389554adbd4cb15d9818dd",
-    "changelog":  "Seamless 8-step iOS 27 progressive Liquid Glass blur feather, strict studio preset separation, SHARED vs OFFICIAL badges, persistent All/Selected share menu options, and GIF Library grouped below Preset Library.",
+    "latest_version":  "3.9.2",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.2/Captune_Patch_v3.9.2.zip",
+    "sha256":  "65fd13cc6fe5500003a506040900f33bc800ecd3ee8a80e0c47010df3a9114bb",
+    "changelog":  "Floating share confirmation toasts and zero-lag GPU performance optimization (eliminated scroll/click lag and frame drops), plus strict studio preset separation and SHARED vs OFFICIAL badges.",
     "features":  [
                      {
-                         "visual":  "feat_v390_ios27_progressive_blur",
-                         "text":  "Upgraded sticky modal headers, Done footers, and every scrollable Captune surface with a Chromium-safe 8-step progressive Liquid Glass blur feather and smooth scroll-edge fades with zero horizontal divider lines."
+                         "visual":  "feat_v392_toast_and_165fps_opt",
+                         "text":  "Added floating confirmation toasts whenever you share or publish presets to friends or all users, and eliminated frame drops and scroll/click lag by replacing heavy multi-pass blur readbacks with GPU-composited smooth fades and smart diff-guarded syncing."
                      },
                      {
                          "visual":  "feat_v391_studio_presets_shared_badge",
-                         "text":  "Separated Liquid Glass and UI \u0026 Background Studio presets strictly into their own editors, added distinct SHARED vs OFFICIAL badges based on audience, kept All/Selected sharing options available on shared presets, and moved GIF Library right below Preset Library in Settings."
+                         "text":  "Separated Liquid Glass and UI \u0026 Background Studio presets strictly into their own editors, added distinct SHARED vs OFFICIAL badges, kept All/Selected share options available on shared presets, and moved GIF Library right below Preset Library."
                      }
                  ],
     "fixes":  [
                   {
                       "visual":  "feat_v388_preset_lib_delete_undo",
-                      "text":  "Includes Preset Library Delete icons with header Undo/Redo, instant Publish \u0026 Notify targeted preset delivery, live miniature UI \u0026 Background Studio share previews, and 2x supersampled Preset Library slider text."
+                      "text":  "Includes seamless zero-divider modal header/footer fades, Preset Library Delete with Undo/Redo, instant Publish \u0026 Notify delivery, and live miniature UI \u0026 Background Studio share previews."
                   }
               ],
-    "published_at":  "2026-12-24T12:52:58.877790"
+    "published_at":  "2026-12-24T13:11:57.819093"
 }
