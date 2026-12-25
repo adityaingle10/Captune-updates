@@ -1,42 +1,27 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.8",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.8/Captune_Patch_v3.9.8.zip",
-    "sha256":  "eed4dc41018529bc15f30640852cee81f8ef1fffaed881f7c42591e9ec4fdaea",
-    "size_bytes":  1273491,
-    "changelog":  "Round Text Corners, Preset Markers \u0026 Graphs, Faster Captions \u0026 UI Fixes",
+    "latest_version":  "3.9.9",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.9/Captune_Patch_v3.9.9.zip",
+    "sha256":  "8dbd4430dd48a2f9b11ec02ec8ca8a0a0feee63a7804542a966d0eab3bd9648d",
+    "size_bytes":  1274136,
+    "changelog":  "Crisp Alpha-Only Round Text Corners \u0026 Convert to Shape Fix",
     "features":  [
                      {
-                         "title":  "Round Text Corners in Character Studio",
-                         "visual":  "feat_v398_round_text_corners",
-                         "text":  "Soften sharp letterform and stroke corners non-destructively while keeping AE text 100% editable, with a live Roundness slider, quick presets, and 1-click Convert to Shape.",
+                         "title":  "Crisp Alpha-Only Round Text Corners",
+                         "visual":  "feat_v399_crisp_round_corners",
+                         "text":  "Replaced Gaussian Blur + Levels with an alpha-only Matte Choker engine so rounded live text stays razor-sharp with zero white-to-black stroke bleeding or blur.",
                          "action":  {
                                         "label":  "Open Round Text Corners",
                                         "target":  "open_character_round_corners"
                                     }
-                     },
-                     {
-                         "title":  "Saved Presets Preserve Layer Markers \u0026 Keyframe Graphs",
-                         "visual":  "feat_v398_preset_markers_graphs",
-                         "text":  "Saving any layer preset now captures all timeline markers and exact Speed and Value Graph bezier ease curves, restoring them faithfully when applied."
-                     },
-                     {
-                         "title":  "Faster Caption Generation Engine",
-                         "visual":  "feat_v398_fast_captions",
-                         "text":  "Added offline-first local model loading, batched Whisper inference, and direct in-memory WAV loading for Wav2Vec2 alignment with full accuracy preserved."
                      }
                  ],
     "fixes":  [
                   {
-                      "title":  "Character Style Toggles Match AE Character Panel",
-                      "visual":  "fix_v398_character_toggles",
-                      "text":  "Fixed Faux Bold, Faux Italic, All Caps, Small Caps, Superscript, and Subscript buttons with proper mutual exclusion, raised/lowered icons, and full AE 2022 to 2026 support."
-                  },
-                  {
-                      "title":  "Comp Switch Labels \u0026 Captions Slider Script Popup",
-                      "visual":  "fix_v398_comp_switch_and_slider",
-                      "text":  "Fixed invisible dark labels on the Comp tab switch and eliminated the Unterminated string constant popup when switching tabs with multi-line text layers selected."
+                      "title":  "Convert to Shape AE Verification Error Fixed",
+                      "visual":  "fix_v399_convert_to_shape",
+                      "text":  "Fixed After Effects error (29::0) {child not found in parent} when clicking Convert to Shape by running native shape conversion outside the undo group and applying clean vector Round Join and Round Corners."
                   }
               ],
-    "published_at":  "2026-12-25T15:47:32.724442"
+    "published_at":  "2026-12-25T15:59:14.204273"
 }
