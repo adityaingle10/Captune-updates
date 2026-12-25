@@ -1,24 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.0",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.0/Captune_Patch_v4.0.0.zip",
-    "sha256":  "42d12137a64d2a03e8b378086ab5d1b5297f3835df4695d8d224bda9697a0814",
-    "size_bytes":  1278553,
-    "changelog":  "Live Vector Shape Sync, Crisp Alpha Round Corners \u0026 B\u0026W Disk Persistence",
+    "latest_version":  "4.0.1",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.1/Captune_Patch_v4.0.1.zip",
+    "sha256":  "5f62c673609bec7fae2734bd57f1afda5d225083441eecc98a4bdac35348889c",
+    "size_bytes":  1279631,
+    "changelog":  "Saved Preset Round Corners, Accurate Layer Sync \u0026 What\u0027s New Fix",
     "features":  [
                      {
-                         "title":  "Keep Editing Character \u0026 Roundness After Convert to Shape",
-                         "visual":  "feat_v400_live_shape_editing",
-                         "text":  "Converted Shape layers stay linked to their source text layer so the Roundness slider, Sharp/Subtle/Clean/Bubble presets, and every Character setting stay 100% live-editable.",
-                         "action":  {
-                                        "label":  "Open Round Text Corners",
-                                        "target":  "open_character_round_corners"
-                                    }
-                     },
-                     {
-                         "title":  "Crisp Alpha-Only Live Round Text Corners",
-                         "visual":  "feat_v400_crisp_round_corners",
-                         "text":  "Upgraded live text rounding to an alpha-only Matte Choker engine so white text fills and black strokes stay razor-sharp with zero RGB blur.",
+                         "title":  "Round Text Corners Saved With Text Layer Presets",
+                         "visual":  "feat_v401_preset_round_corners",
+                         "text":  "Saving any Text or converted Shape layer as a preset now captures and restores its Round Text Corners toggle, exact pixel radius, and vector shape mode.",
                          "action":  {
                                         "label":  "Open Round Text Corners",
                                         "target":  "open_character_round_corners"
@@ -27,15 +18,15 @@
                  ],
     "fixes":  [
                   {
-                      "title":  "B\u0026W Mode \u0026 UI Appearance Saved Permanently to Disk",
-                      "visual":  "fix_v400_bw_disk_persist",
-                      "text":  "Saved B\u0026W UI mode and all appearance settings directly to disk so opening After Effects on a new day or updating never resets them."
+                      "title":  "Settings Version Button \u0026 What\u0027s New Popup Fixed",
+                      "visual":  "fix_v401_whats_new_btn",
+                      "text":  "Fixed a rendering error in the What\u0027s New visual builder that stopped the version pill button in Settings from opening the release notes popup."
                   },
                   {
-                      "title":  "Roundness Slider Track \u0026 Convert to Shape Error Fixed",
-                      "visual":  "fix_v400_slider_and_shape_err",
-                      "text":  "Fixed the vanishing Roundness slider track on focus/drag, restored all 4 roundness preset buttons, and eliminated the AE (29::0) {child not found in parent} error when converting to Shape."
+                      "title":  "Accurate Round Text Corners Sync When Selecting Layers",
+                      "visual":  "fix_v401_layer_sync_round_corners",
+                      "text":  "Clicking back on any Text or Shape layer in After Effects now accurately updates the Round Text Corners toggle, pixel slider, and active preset chip."
                   }
               ],
-    "published_at":  "2026-12-25T16:14:00.777677"
+    "published_at":  "2026-12-25T16:28:12.888494"
 }
