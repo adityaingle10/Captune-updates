@@ -1,32 +1,42 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.7",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.7/Captune_Patch_v3.9.7.zip",
-    "sha256":  "f19c896e7d2d1c7d7bd3f85f17fe28ff6fbe9653ea13cdd5ea3c1c777be6e188",
-    "size_bytes":  1264265,
-    "changelog":  "Live looping What\u0027s New motion graphics, setting-only redirect buttons, strict modal background scroll lock moved to Bugs Fixed, and fast live curl progress bar with preserved settings.",
+    "latest_version":  "3.9.8",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.8/Captune_Patch_v3.9.8.zip",
+    "sha256":  "eed4dc41018529bc15f30640852cee81f8ef1fffaed881f7c42591e9ec4fdaea",
+    "size_bytes":  1273491,
+    "changelog":  "Round Text Corners, Preset Markers \u0026 Graphs, Faster Captions \u0026 UI Fixes",
     "features":  [
                      {
-                         "title":  "Animated What\u0027s New with Direct Setting Redirects",
-                         "visual":  "feat_v397_interactive_whats_new",
-                         "text":  "Added live looping motion graphics to What\u0027s New cards and limited redirect buttons strictly to features that have a real setting to open.",
+                         "title":  "Round Text Corners in Character Studio",
+                         "visual":  "feat_v398_round_text_corners",
+                         "text":  "Soften sharp letterform and stroke corners non-destructively while keeping AE text 100% editable, with a live Roundness slider, quick presets, and 1-click Convert to Shape.",
                          "action":  {
-                                        "label":  "Open Smooth Scrolling Settings",
-                                        "target":  "open_smooth_scroll"
+                                        "label":  "Open Round Text Corners",
+                                        "target":  "open_character_round_corners"
                                     }
+                     },
+                     {
+                         "title":  "Saved Presets Preserve Layer Markers \u0026 Keyframe Graphs",
+                         "visual":  "feat_v398_preset_markers_graphs",
+                         "text":  "Saving any layer preset now captures all timeline markers and exact Speed and Value Graph bezier ease curves, restoring them faithfully when applied."
+                     },
+                     {
+                         "title":  "Faster Caption Generation Engine",
+                         "visual":  "feat_v398_fast_captions",
+                         "text":  "Added offline-first local model loading, batched Whisper inference, and direct in-memory WAV loading for Wav2Vec2 alignment with full accuracy preserved."
                      }
                  ],
     "fixes":  [
                   {
-                      "title":  "Strict Modal Background Scroll Lock",
-                      "visual":  "fix_v397_modal_scroll_lock",
-                      "text":  "Scrolling over any open popup backdrop or past an inner list edge keeps the Captune panel behind it completely frozen."
+                      "title":  "Character Style Toggles Match AE Character Panel",
+                      "visual":  "fix_v398_character_toggles",
+                      "text":  "Fixed Faux Bold, Faux Italic, All Caps, Small Caps, Superscript, and Subscript buttons with proper mutual exclusion, raised/lowered icons, and full AE 2022 to 2026 support."
                   },
                   {
-                      "title":  "Fast Curl Progress Bar, Safe UI Default \u0026 Preserved Settings",
-                      "visual":  "fix_v397_fast_curl_preserved_state",
-                      "text":  "Live IPv4 curl download stages and speed readout, Safe UI Render Mode strictly off by default, and disk-persisted settings and Fixed bug badges across updates."
+                      "title":  "Comp Switch Labels \u0026 Captions Slider Script Popup",
+                      "visual":  "fix_v398_comp_switch_and_slider",
+                      "text":  "Fixed invisible dark labels on the Comp tab switch and eliminated the Unterminated string constant popup when switching tabs with multi-line text layers selected."
                   }
               ],
-    "published_at":  "2026-12-24T16:15:00.324435"
+    "published_at":  "2026-12-25T15:47:32.724442"
 }
