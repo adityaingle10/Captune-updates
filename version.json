@@ -1,15 +1,24 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "3.9.9",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v3.9.9/Captune_Patch_v3.9.9.zip",
-    "sha256":  "8dbd4430dd48a2f9b11ec02ec8ca8a0a0feee63a7804542a966d0eab3bd9648d",
-    "size_bytes":  1274136,
-    "changelog":  "Crisp Alpha-Only Round Text Corners \u0026 Convert to Shape Fix",
+    "latest_version":  "4.0.0",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.0/Captune_Patch_v4.0.0.zip",
+    "sha256":  "42d12137a64d2a03e8b378086ab5d1b5297f3835df4695d8d224bda9697a0814",
+    "size_bytes":  1278553,
+    "changelog":  "Live Vector Shape Sync, Crisp Alpha Round Corners \u0026 B\u0026W Disk Persistence",
     "features":  [
                      {
-                         "title":  "Crisp Alpha-Only Round Text Corners",
-                         "visual":  "feat_v399_crisp_round_corners",
-                         "text":  "Replaced Gaussian Blur + Levels with an alpha-only Matte Choker engine so rounded live text stays razor-sharp with zero white-to-black stroke bleeding or blur.",
+                         "title":  "Keep Editing Character \u0026 Roundness After Convert to Shape",
+                         "visual":  "feat_v400_live_shape_editing",
+                         "text":  "Converted Shape layers stay linked to their source text layer so the Roundness slider, Sharp/Subtle/Clean/Bubble presets, and every Character setting stay 100% live-editable.",
+                         "action":  {
+                                        "label":  "Open Round Text Corners",
+                                        "target":  "open_character_round_corners"
+                                    }
+                     },
+                     {
+                         "title":  "Crisp Alpha-Only Live Round Text Corners",
+                         "visual":  "feat_v400_crisp_round_corners",
+                         "text":  "Upgraded live text rounding to an alpha-only Matte Choker engine so white text fills and black strokes stay razor-sharp with zero RGB blur.",
                          "action":  {
                                         "label":  "Open Round Text Corners",
                                         "target":  "open_character_round_corners"
@@ -18,10 +27,15 @@
                  ],
     "fixes":  [
                   {
-                      "title":  "Convert to Shape AE Verification Error Fixed",
-                      "visual":  "fix_v399_convert_to_shape",
-                      "text":  "Fixed After Effects error (29::0) {child not found in parent} when clicking Convert to Shape by running native shape conversion outside the undo group and applying clean vector Round Join and Round Corners."
+                      "title":  "B\u0026W Mode \u0026 UI Appearance Saved Permanently to Disk",
+                      "visual":  "fix_v400_bw_disk_persist",
+                      "text":  "Saved B\u0026W UI mode and all appearance settings directly to disk so opening After Effects on a new day or updating never resets them."
+                  },
+                  {
+                      "title":  "Roundness Slider Track \u0026 Convert to Shape Error Fixed",
+                      "visual":  "fix_v400_slider_and_shape_err",
+                      "text":  "Fixed the vanishing Roundness slider track on focus/drag, restored all 4 roundness preset buttons, and eliminated the AE (29::0) {child not found in parent} error when converting to Shape."
                   }
               ],
-    "published_at":  "2026-12-25T15:59:14.204273"
+    "published_at":  "2026-12-25T16:14:00.777677"
 }
