@@ -1,32 +1,18 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.1",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.1/Captune_Patch_v4.0.1.zip",
-    "sha256":  "5f62c673609bec7fae2734bd57f1afda5d225083441eecc98a4bdac35348889c",
-    "size_bytes":  1279631,
-    "changelog":  "Saved Preset Round Corners, Accurate Layer Sync \u0026 What\u0027s New Fix",
+    "latest_version":  "4.0.2",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.2/Captune_Patch_v4.0.2.zip",
+    "sha256":  "765ea4b02faba26b04412f90be87f84b9623cb30a6eacb15a41b55706375e3e5",
+    "size_bytes":  1282687,
+    "changelog":  "Concentric UI polish, specular mouse spotlight, silky iOS motion, and fixes for Comp Duration, Apply to Selected, and Smart Precompose.",
     "features":  [
-                     {
-                         "title":  "Round Text Corners Saved With Text Layer Presets",
-                         "visual":  "feat_v401_preset_round_corners",
-                         "text":  "Saving any Text or converted Shape layer as a preset now captures and restores its Round Text Corners toggle, exact pixel radius, and vector shape mode.",
-                         "action":  {
-                                        "label":  "Open Round Text Corners",
-                                        "target":  "open_character_round_corners"
-                                    }
-                     }
+                     "Concentric Corner Padding \u0026 Tidy Lines Layout: Nested cards, chips, and buttons compute exact concentric inner radii with calmer spacing, softer dividers, outline-on-selected controls, and 3:1 input borders.",
+                     "Dual-Layer Specular Spotlight \u0026 Silky iOS Motion: Inertial 3-stop optical bloom with a crisp 1px rim catchlight at 0% idle CPU and smooth cubic-bezier(0.32, 0.72, 0, 1) transitions."
                  ],
     "fixes":  [
-                  {
-                      "title":  "Settings Version Button \u0026 What\u0027s New Popup Fixed",
-                      "visual":  "fix_v401_whats_new_btn",
-                      "text":  "Fixed a rendering error in the What\u0027s New visual builder that stopped the version pill button in Settings from opening the release notes popup."
-                  },
-                  {
-                      "title":  "Accurate Round Text Corners Sync When Selecting Layers",
-                      "visual":  "fix_v401_layer_sync_round_corners",
-                      "text":  "Clicking back on any Text or Shape layer in After Effects now accurately updates the Round Text Corners toggle, pixel slider, and active preset chip."
-                  }
+                  "Custom Comp Duration now adds (or subtracts with minus) the entered seconds to the active composition instead of overwriting total duration.",
+                  "Character Apply to Selected no longer gets overwritten by hover auto-sync when returning from After Effects.",
+                  "Smart Precompose now moves all attributes into each separate precomp and trims each precomp to the exact layer duration."
               ],
-    "published_at":  "2026-12-25T16:28:12.888494"
+    "published_at":  "2026-12-27T22:48:15.608013"
 }
