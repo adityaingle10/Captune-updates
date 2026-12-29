@@ -2,14 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.0.3",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.3/Captune_Patch_v4.0.3.zip",
-    "sha256":  "65dec75a5f8b1344da08021b68f0743faf293fabbcbcf4aba8bed4123d0d103b",
-    "size_bytes":  1282548,
-    "changelog":  "Restored crisp native ClearType DOM rendering for resting navigation and sub-tab labels while keeping smooth optical lens refraction during drags and slides.",
+    "sha256":  "931b6467c37698e00711edf20f5ece0659cc53c2c6437a51b6ed7627eeced4b2",
+    "size_bytes":  1282759,
+    "changelog":  "Restored crisp native ClearType DOM rendering for resting navigation and sub-tab labels with zero-flicker GPU uniform switching, and refined Comp Resolution card typography.",
     "features":  [
 
                  ],
     "fixes":  [
-                  "Restored crisp native tab labels at rest (fixes thin/blurry idle text without making it bold)"
+                  "Restored crisp native tab labels at rest with zero flicker on click or drag",
+                  "Fixed oddly bold font weights on Comp Resolution cards (Full HD, 4K UHD, Reels, Square)"
               ],
-    "published_at":  "2026-12-29T00:43:48.375137"
+    "published_at":  "2026-12-29T01:05:22.328679"
 }
