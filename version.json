@@ -1,18 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.2",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.2/Captune_Patch_v4.0.2.zip",
-    "sha256":  "765ea4b02faba26b04412f90be87f84b9623cb30a6eacb15a41b55706375e3e5",
-    "size_bytes":  1282687,
-    "changelog":  "Concentric UI polish, specular mouse spotlight, silky iOS motion, and fixes for Comp Duration, Apply to Selected, and Smart Precompose.",
+    "latest_version":  "4.0.3",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.3/Captune_Patch_v4.0.3.zip",
+    "sha256":  "65dec75a5f8b1344da08021b68f0743faf293fabbcbcf4aba8bed4123d0d103b",
+    "size_bytes":  1282548,
+    "changelog":  "Restored crisp native ClearType DOM rendering for resting navigation and sub-tab labels while keeping smooth optical lens refraction during drags and slides.",
     "features":  [
-                     "Concentric Corner Padding \u0026 Tidy Lines Layout: Nested cards, chips, and buttons compute exact concentric inner radii with calmer spacing, softer dividers, outline-on-selected controls, and 3:1 input borders.",
-                     "Dual-Layer Specular Spotlight \u0026 Silky iOS Motion: Inertial 3-stop optical bloom with a crisp 1px rim catchlight at 0% idle CPU and smooth cubic-bezier(0.32, 0.72, 0, 1) transitions."
+
                  ],
     "fixes":  [
-                  "Custom Comp Duration now adds (or subtracts with minus) the entered seconds to the active composition instead of overwriting total duration.",
-                  "Character Apply to Selected no longer gets overwritten by hover auto-sync when returning from After Effects.",
-                  "Smart Precompose now moves all attributes into each separate precomp and trims each precomp to the exact layer duration."
+                  "Restored crisp native tab labels at rest (fixes thin/blurry idle text without making it bold)"
               ],
-    "published_at":  "2026-12-27T22:48:15.608013"
+    "published_at":  "2026-12-29T00:43:48.375137"
 }
