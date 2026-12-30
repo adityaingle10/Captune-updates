@@ -1,17 +1,17 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.8",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.8/Captune_Patch_v4.0.8.zip",
-    "sha256":  "a6903f79feaaba011f7c92a6efe12770e4aa04d665cd8733ba8a738d9e662f91",
-    "size_bytes":  1321208,
-    "changelog":  "After Effects-accurate stereo audio waveform with Alt+Scroll zoomable timeline, fixed Render Independent File saving directly to your assigned Backup Folder subfolder with live FFmpeg progress, Move to folder B-Roll menu, themed Captune glass dropdowns, and fixed GIF Library Liquid Glass slider.",
+    "latest_version":  "4.0.9",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.9/Captune_Patch_v4.0.9.zip",
+    "sha256":  "2ca592a3b6113f6ed7a59c29cb0464490293dad7dc38838f59648c33a812a7bc",
+    "size_bytes":  1326598,
+    "changelog":  "AE layer markers in Independent File Trimmer, resizable trimmer panel, Liquid Glass B\u0026W audio player, post-render Save to Group popup with green NEW and red OLD preset highlights, fixed GIF Library Liquid Glass slider, fixed Move to folder and Output Format pills, cleaner filter pill text, and crisp Close hover tooltips.",
     "features":  [
-                     "After Effects-Accurate Waveform \u0026 Alt+Scroll Zoom: Sample-accurate stereo L/R audio waveform with adaptive timecode ruler, auto-framing of trimmed clips, Alt+Scroll cursor zoom, and direct rendering into your assigned Backup Folder subfolder with a live FFmpeg progress bar.",
-                     "Move to Folder \u0026 Themed Captune Dropdowns: Clean Move to folder label on B-Roll cards and themed Captune dropdown popups across B-Roll Library and Independent File Trimmer."
+                     "AE Layer Markers \u0026 Smart Duplicate Cleanup: Place draggable markers on the trimmer timeline that import directly onto the After Effects layer, save rendered SFX or B-Rolls under any group, and spot new (green NEW) vs old (red OLD) presets with 1-click delete.",
+                     "Liquid Glass B\u0026W Audio Player \u0026 Resizable Trimmer: Custom B\u0026W Liquid Glass audio player replacing the native white bar, plus a freely resizable trimmer panel with live waveform redraw."
                  ],
     "fixes":  [
-                  "Fixed GIF Library Liquid Glass slider to match the main workspace tab pill with crisp single-rim glass and zero double-border overlap.",
-                  "Fixed Render Independent File click handler so renders start immediately with live progress and clear completion feedback."
+                  "Fixed GIF Library Liquid Glass slider by removing the solid grey active-tab double-pill override.",
+                  "Fixed Move to folder and Output Format glass pill borders/chevrons, refined B-Roll filter pill typography, and sharpened Close hover tooltips."
               ],
-    "published_at":  "2026-12-30T16:14:37.915623"
+    "published_at":  "2026-12-30T16:40:34.384448"
 }
