@@ -1,17 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.6",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.6/Captune_Patch_v4.0.6.zip",
-    "sha256":  "4112ac8e83862a871ab1b74f7c960f3f7828cdf0041bfd8945fac43acc1bfd8c",
-    "size_bytes":  1308954,
-    "changelog":  "Smart Trim \u0026 Space-Saver for SFX/B-Rolls from long videos, diff-only Import Backup Folder with summary popup, live backup path, green bullet highlights, red cross close buttons across pop-ups, and zero-flicker Liquid Glass fix.",
+    "latest_version":  "4.0.7",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.7/Captune_Patch_v4.0.7.zip",
+    "sha256":  "dcf495033b27f3dc1d8db2f6bae99bd163f3ed14aa0e8334eb14d96d8bb62045",
+    "size_bytes":  1316626,
+    "changelog":  "Right-click Independent File Trimmer for existing B-Rolls and SFX with live FFmpeg progress and source cleanup, movable B-Rolls with real-time backup sync, live backup folder picker, GIF Library slider fix, balanced toggle spacing, and clean close tooltips.",
     "features":  [
-                     "Smart Trim \u0026 Space-Saver Engine: Trimmed SFX and B-Rolls saved from long videos now extract only the exact trimmed clip at maximum quality via FFmpeg, cutting backup size by up to 99%.",
-                     "Diff-Only Backup Import \u0026 Summary Popup: Import Backup Folder compares against your current library first, imports only missing items with zero duplicates, and shows a feedback summary popup.",
-                     "Refined Pop-Ups \u0026 Live Backup Path: Green bullet highlights, live-updating folder path preview, one-line backup footer, and clean red cross close buttons across Captune pop-ups."
+                     "Independent File Trimmer (Right-Click): Right-click any B-Roll or SFX saved from a large video to trim on a preview timeline, render a standalone file with a live FFmpeg progress bar, and delete the large source file to reclaim space.",
+                     "Movable B-Rolls \u0026 Live Backup Folder Picker: Move B-Rolls between groups via card dropdown or drag-and-drop onto group pills with real-time backup folder sync, plus a clean default placeholder and live folder path display."
                  ],
     "fixes":  [
-                  "Fixed single-frame Liquid Glass slider and background flicker on click or drag while keeping resting tab labels crisp."
+                  "Fixed GIF Library tab slider layering, balanced Sub Tasks / Edits pill spacing, refined What\u0027s New titles, defaulted preview stage to Dark, and made red close button tooltips show only Close."
               ],
-    "published_at":  "2026-12-30T15:25:31.787528"
+    "published_at":  "2026-12-30T15:51:52.169748"
 }
