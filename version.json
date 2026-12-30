@@ -1,17 +1,17 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.5",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.5/Captune_Patch_v4.0.5.zip",
-    "sha256":  "60b43ceef4a595e54636b77048c177b8c020a49dc72bc5a58d3a01a0f429f7a9",
-    "size_bytes":  1304571,
-    "changelog":  "All-platform B-Rolls (Instagram, YouTube, TikTok, Pinterest), real-time group subfolder device backup, quick backup setup with 15m/30m/45m/1h snooze reminders, bullet-point descriptions, and pinned resize footer fix.",
+    "latest_version":  "4.0.6",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.6/Captune_Patch_v4.0.6.zip",
+    "sha256":  "4112ac8e83862a871ab1b74f7c960f3f7828cdf0041bfd8945fac43acc1bfd8c",
+    "size_bytes":  1308954,
+    "changelog":  "Smart Trim \u0026 Space-Saver for SFX/B-Rolls from long videos, diff-only Import Backup Folder with summary popup, live backup path, green bullet highlights, red cross close buttons across pop-ups, and zero-flicker Liquid Glass fix.",
     "features":  [
-                     "All-Platform B-Rolls Library: Import max-quality videos and images from Instagram, YouTube, TikTok, Pinterest, or any website into organized groups.",
-                     "Real-Time Group Subfolder Backup: Automatically mirrors Presets/, B-Rolls/ (by group, e.g. TraxNYC), and GIFs/ to your device folder with 1-click restore.",
-                     "Quick Backup Setup \u0026 Flexible Snooze: Post-update 15-second setup prompt with Remind Me Later options (15 mins, 30 mins, 45 mins, 1 hour) and cleaner bullet-point descriptions."
+                     "Smart Trim \u0026 Space-Saver Engine: Trimmed SFX and B-Rolls saved from long videos now extract only the exact trimmed clip at maximum quality via FFmpeg, cutting backup size by up to 99%.",
+                     "Diff-Only Backup Import \u0026 Summary Popup: Import Backup Folder compares against your current library first, imports only missing items with zero duplicates, and shows a feedback summary popup.",
+                     "Refined Pop-Ups \u0026 Live Backup Path: Green bullet highlights, live-updating folder path preview, one-line backup footer, and clean red cross close buttons across Captune pop-ups."
                  ],
     "fixes":  [
-                  "Fixed B-Rolls Library bottom URL and upload bar floating mid-window when resizing the popup."
+                  "Fixed single-frame Liquid Glass slider and background flicker on click or drag while keeping resting tab labels crisp."
               ],
-    "published_at":  "2026-12-30T14:52:25.870635"
+    "published_at":  "2026-12-30T15:25:31.787528"
 }
