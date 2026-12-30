@@ -1,16 +1,18 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.3",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.3/Captune_Patch_v4.0.3.zip",
-    "sha256":  "931b6467c37698e00711edf20f5ece0659cc53c2c6437a51b6ed7627eeced4b2",
-    "size_bytes":  1282759,
-    "changelog":  "Restored crisp native ClearType DOM rendering for resting navigation and sub-tab labels with zero-flicker GPU uniform switching, and refined Comp Resolution card typography.",
+    "latest_version":  "4.0.4",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.4/Captune_Patch_v4.0.4.zip",
+    "sha256":  "918351c62dfb978d7dc7b284783a98a846fd10c3e5d51f4e2d885a09ec183fe1",
+    "size_bytes":  1300185,
+    "changelog":  "Added persistent B-Rolls Library (device, Pinterest \u0026 web max-quality importer), organized Device Backup Folder with 1-click restore for Presets/GIFs/B-Rolls, GIF naming while saving \u0026 afterwards, and crisp native tab labels.",
     "features":  [
-
+                     "New B-Rolls Library below GIF Library \u0026 inside Presets (add videos/images from device, Pinterest, or any website at max quality)",
+                     "Organized Device Backup Folder with permission prompt, auto-sync \u0026 1-click Import Backup for Presets, GIFs, and B-Rolls",
+                     "Rename GIFs while saving (auto-filled from web filename) and anytime afterwards"
                  ],
     "fixes":  [
                   "Restored crisp native tab labels at rest with zero flicker on click or drag",
-                  "Fixed oddly bold font weights on Comp Resolution cards (Full HD, 4K UHD, Reels, Square)"
+                  "Fixed overly bold font weights on Comp Resolution cards"
               ],
-    "published_at":  "2026-12-29T01:05:22.328679"
+    "published_at":  "2026-12-30T14:09:15.934984"
 }
