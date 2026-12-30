@@ -1,18 +1,17 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.4",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.4/Captune_Patch_v4.0.4.zip",
-    "sha256":  "918351c62dfb978d7dc7b284783a98a846fd10c3e5d51f4e2d885a09ec183fe1",
-    "size_bytes":  1300185,
-    "changelog":  "Added persistent B-Rolls Library (device, Pinterest \u0026 web max-quality importer), organized Device Backup Folder with 1-click restore for Presets/GIFs/B-Rolls, GIF naming while saving \u0026 afterwards, and crisp native tab labels.",
+    "latest_version":  "4.0.5",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.5/Captune_Patch_v4.0.5.zip",
+    "sha256":  "60b43ceef4a595e54636b77048c177b8c020a49dc72bc5a58d3a01a0f429f7a9",
+    "size_bytes":  1304571,
+    "changelog":  "All-platform B-Rolls (Instagram, YouTube, TikTok, Pinterest), real-time group subfolder device backup, quick backup setup with 15m/30m/45m/1h snooze reminders, bullet-point descriptions, and pinned resize footer fix.",
     "features":  [
-                     "New B-Rolls Library below GIF Library \u0026 inside Presets (add videos/images from device, Pinterest, or any website at max quality)",
-                     "Organized Device Backup Folder with permission prompt, auto-sync \u0026 1-click Import Backup for Presets, GIFs, and B-Rolls",
-                     "Rename GIFs while saving (auto-filled from web filename) and anytime afterwards"
+                     "All-Platform B-Rolls Library: Import max-quality videos and images from Instagram, YouTube, TikTok, Pinterest, or any website into organized groups.",
+                     "Real-Time Group Subfolder Backup: Automatically mirrors Presets/, B-Rolls/ (by group, e.g. TraxNYC), and GIFs/ to your device folder with 1-click restore.",
+                     "Quick Backup Setup \u0026 Flexible Snooze: Post-update 15-second setup prompt with Remind Me Later options (15 mins, 30 mins, 45 mins, 1 hour) and cleaner bullet-point descriptions."
                  ],
     "fixes":  [
-                  "Restored crisp native tab labels at rest with zero flicker on click or drag",
-                  "Fixed overly bold font weights on Comp Resolution cards"
+                  "Fixed B-Rolls Library bottom URL and upload bar floating mid-window when resizing the popup."
               ],
-    "published_at":  "2026-12-30T14:09:15.934984"
+    "published_at":  "2026-12-30T14:52:25.870635"
 }
