@@ -1,17 +1,17 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.0",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.0/Captune_Patch_v4.1.0.zip",
-    "sha256":  "1df8a3652c04067a49f1b34cc65c65c643200cda018f244ca01143c0a2e1edf0",
-    "size_bytes":  1328604,
-    "changelog":  "Added non-destructive Trim button left of Import (renamed from Insert) in Presets, 60fps butter-smooth synced playhead and audio scrubber, Captune-scoped Spacebar play/pause without AE overlap, auto-scaling video preview on trimmer resize, clean spacing on the B-Roll filter bar, and universal outside-click lock for modals with Close/Back buttons.",
+    "latest_version":  "4.1.1",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.1/Captune_Patch_v4.1.1.zip",
+    "sha256":  "a35030192e3f21654b3d874c25595a057ab94aaf7ea7217b7ef80db6d2e9a930",
+    "size_bytes":  1328507,
+    "changelog":  "Only Effects show Apply while all timeline items show Import, updated preview loader to Loading preview..., fixed paused B-Rolls auto-playing behind open popups when adding media, and removed title dots from What\u0027s New cards.",
     "features":  [
-                     "Trim \u0026 Import Workflow: Renamed Insert to Import across Presets and added a Trim button beside Import that saves custom In/Out points and AE layer markers non-destructively."
+
                  ],
     "fixes":  [
-                  "60fps Butter-Smooth Playhead: Replaced choppy timeupdate ticks with a synced requestAnimationFrame loop so the playhead and audio bar move seamlessly.",
-                  "Spacebar Focus \u0026 Zero AE Overlap: Spacebar plays/pauses only the active Captune preview when Captune is focused.",
-                  "Auto-Scaling Resizable Preview \u0026 Clean Spacing: Video preview scales smoothly as you resize the trimmer modal, added balanced spacing below the B-Roll filter bar, and pop-ups with Close/Back buttons ignore outside clicks."
+                  "Only Effects show Apply; all timeline items (Text, B-Rolls, SFX, Logos, Comps, Solids) show Import.",
+                  "Updated preview loading text to Loading preview... and stopped paused B-Rolls from auto-playing behind open B-Rolls Library, GIF Library, or Settings popups.",
+                  "Removed the title dot from What\u0027s New cards for a cleaner layout."
               ],
-    "published_at":  "2026-12-30T17:02:12.647691"
+    "published_at":  "2026-12-30T17:23:39.637400"
 }
