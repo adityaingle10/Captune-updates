@@ -1,17 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.1",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.1/Captune_Patch_v4.1.1.zip",
-    "sha256":  "a35030192e3f21654b3d874c25595a057ab94aaf7ea7217b7ef80db6d2e9a930",
-    "size_bytes":  1328507,
-    "changelog":  "Only Effects show Apply while all timeline items show Import, updated preview loader to Loading preview..., fixed paused B-Rolls auto-playing behind open popups when adding media, and removed title dots from What\u0027s New cards.",
+    "latest_version":  "4.1.2",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.2/Captune_Patch_v4.1.2.zip",
+    "sha256":  "a4d44e68b4882e1c96ccd7e3390459f3354b4ad66712d680da5e2a5b51445ec8",
+    "size_bytes":  1339053,
+    "changelog":  "- Drag \u0026 Drop anywhere onto Captune to import videos, images, audio, and .ffx presets\\n- Multi-file batch import from device with automatic file-type detection\\n- Batch review popup to rename every file, switch media tags, and assign individual or bulk groups\\n- Cumulative What\u0027s New: skipping versions now shows all features and fixes added since your previous version",
     "features":  [
 
                  ],
     "fixes":  [
-                  "Only Effects show Apply; all timeline items (Text, B-Rolls, SFX, Logos, Comps, Solids) show Import.",
-                  "Updated preview loading text to Loading preview... and stopped paused B-Rolls from auto-playing behind open B-Rolls Library, GIF Library, or Settings popups.",
-                  "Removed the title dot from What\u0027s New cards for a cleaner layout."
+
               ],
-    "published_at":  "2026-12-30T17:23:39.637400"
+    "published_at":  "2026-12-30T20:13:43.801734"
 }
