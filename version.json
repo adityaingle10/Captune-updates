@@ -1,15 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.2",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.2/Captune_Patch_v4.1.2.zip",
-    "sha256":  "a4d44e68b4882e1c96ccd7e3390459f3354b4ad66712d680da5e2a5b51445ec8",
-    "size_bytes":  1339053,
-    "changelog":  "- Drag \u0026 Drop anywhere onto Captune to import videos, images, audio, and .ffx presets\\n- Multi-file batch import from device with automatic file-type detection\\n- Batch review popup to rename every file, switch media tags, and assign individual or bulk groups\\n- Cumulative What\u0027s New: skipping versions now shows all features and fixes added since your previous version",
+    "latest_version":  "4.1.3",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.3/Captune_Patch_v4.1.3.zip",
+    "sha256":  "7b45b8d98f7ba82107f08c7fdff37bf214a3f9312e29f54412bdf0947c908e0d",
+    "size_bytes":  1339416,
+    "changelog":  "- Fixed Drag \u0026 Drop and multi-file click import reliability\\n- Removed hover effect and tooltip popover from the Drag \u0026 Drop bar\\n- Upgraded Workspace Sub-Tasks and Edits to a clean, uniform aligned grid",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-30T20:13:43.801734"
+    "published_at":  "2026-12-30T21:29:51.387880"
 }
