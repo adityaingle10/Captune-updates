@@ -1,16 +1,17 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.0.7",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.7/Captune_Patch_v4.0.7.zip",
-    "sha256":  "dcf495033b27f3dc1d8db2f6bae99bd163f3ed14aa0e8334eb14d96d8bb62045",
-    "size_bytes":  1316626,
-    "changelog":  "Right-click Independent File Trimmer for existing B-Rolls and SFX with live FFmpeg progress and source cleanup, movable B-Rolls with real-time backup sync, live backup folder picker, GIF Library slider fix, balanced toggle spacing, and clean close tooltips.",
+    "latest_version":  "4.0.8",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.0.8/Captune_Patch_v4.0.8.zip",
+    "sha256":  "a6903f79feaaba011f7c92a6efe12770e4aa04d665cd8733ba8a738d9e662f91",
+    "size_bytes":  1321208,
+    "changelog":  "After Effects-accurate stereo audio waveform with Alt+Scroll zoomable timeline, fixed Render Independent File saving directly to your assigned Backup Folder subfolder with live FFmpeg progress, Move to folder B-Roll menu, themed Captune glass dropdowns, and fixed GIF Library Liquid Glass slider.",
     "features":  [
-                     "Independent File Trimmer (Right-Click): Right-click any B-Roll or SFX saved from a large video to trim on a preview timeline, render a standalone file with a live FFmpeg progress bar, and delete the large source file to reclaim space.",
-                     "Movable B-Rolls \u0026 Live Backup Folder Picker: Move B-Rolls between groups via card dropdown or drag-and-drop onto group pills with real-time backup folder sync, plus a clean default placeholder and live folder path display."
+                     "After Effects-Accurate Waveform \u0026 Alt+Scroll Zoom: Sample-accurate stereo L/R audio waveform with adaptive timecode ruler, auto-framing of trimmed clips, Alt+Scroll cursor zoom, and direct rendering into your assigned Backup Folder subfolder with a live FFmpeg progress bar.",
+                     "Move to Folder \u0026 Themed Captune Dropdowns: Clean Move to folder label on B-Roll cards and themed Captune dropdown popups across B-Roll Library and Independent File Trimmer."
                  ],
     "fixes":  [
-                  "Fixed GIF Library tab slider layering, balanced Sub Tasks / Edits pill spacing, refined What\u0027s New titles, defaulted preview stage to Dark, and made red close button tooltips show only Close."
+                  "Fixed GIF Library Liquid Glass slider to match the main workspace tab pill with crisp single-rim glass and zero double-border overlap.",
+                  "Fixed Render Independent File click handler so renders start immediately with live progress and clear completion feedback."
               ],
-    "published_at":  "2026-12-30T15:51:52.169748"
+    "published_at":  "2026-12-30T16:14:37.915623"
 }
