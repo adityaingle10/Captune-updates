@@ -1,15 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.6",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.6/Captune_Patch_v4.1.6.zip",
-    "sha256":  "13173891ab49234fc357614b25e6b8d3926284026b9dfa35f1b734b3115601e0",
-    "size_bytes":  1360346,
-    "changelog":  "- Crash-Shield \u0026 AE Freeze Guard: independent TopMost Windows rescue popup (works even when Captune is docked inside a frozen AE window), fast Win32 freeze detection, 16GB-RAM-safe quiet pre-freeze saves, and Last 10 verified rescue snapshots\n- Post-Crash Reopen Recovery: automatically scans Captune Rescue, AE Auto-Save, AE Crash files, and Windows Temp after a crash (including right after updating) to reopen your newest progress in 1 click\n- Organized Crash-Shield \u0026 Freeze Recovery into its own dedicated section in Settings with live status badge and seamless popup navigation\n- Fixed Drag \u0026 Drop and multi-file click import reliability, removed the drop bar tooltip while keeping the green hover highlight, and aligned Workspace Sub-Tasks into a uniform grid",
+    "latest_version":  "4.1.7",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.7/Captune_Patch_v4.1.7.zip",
+    "sha256":  "55c20858648518eb282a50080f09dd695bd7ab072658176099194979348331d1",
+    "size_bytes":  1364662,
+    "changelog":  "- Crash-Shield Independent Windows Watchdog: runs completely outside After Effects and CEPHtmlEngine so docked panels still pop up the dark TopMost Rescue Window within ~5 seconds whenever AE freezes or crashes, and auto-closes the instant AE recovers\n- Added 1-click Test Popup button in Settings \u003e Crash-Shield \u003e Configure to preview the TopMost Rescue Window safely without suspending AE\n- Fixed CEP script path resolution so native rescue popups launch reliably across all installation modes\n- Includes 16GB-RAM-safe quiet pre-freeze saves, Last 10 verified rescue snapshots, and Post-Crash Reopen Recovery",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-31T02:09:55.686415"
+    "published_at":  "2026-12-31T02:34:59.603793"
 }
