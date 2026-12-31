@@ -2,8 +2,8 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.1.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.4/Captune_Patch_v4.1.4.zip",
-    "sha256":  "0f8f0ced1bd2fc0e24e19ff921e36bb0c0e1f031c8aae9fed988071de85ba93d",
-    "size_bytes":  1356566,
+    "sha256":  "0e01b253c02a237893883ed18bc3e8ddea5e996d5f7d19b5faf873034a6b9cc8",
+    "size_bytes":  1356570,
     "changelog":  "- Crash-Shield \u0026 AE Freeze Guard: OS-verified freeze detection, early RAM-spike and lag pre-freeze saves, and verified rolling rescue snapshots\n- Post-Crash Reopen Recovery: automatically scans Captune Rescue, AE Auto-Save, AE Crash files, and Windows Temp after a crash (including right after updating) to reopen your newest progress in 1 click\n- Organized Crash-Shield \u0026 Freeze Recovery into its own dedicated section in Settings with live status badge and 1-click Scan Now / Folder controls\n- Fixed Drag \u0026 Drop and multi-file click import reliability, removed the drop bar tooltip while keeping the green hover highlight, and aligned Workspace Sub-Tasks into a uniform grid",
     "features":  [
 
@@ -11,5 +11,5 @@
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-31T01:05:13.787955"
+    "published_at":  "2026-12-31T01:12:17.208902"
 }
