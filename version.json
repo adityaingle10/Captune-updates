@@ -1,15 +1,15 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.3",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.3/Captune_Patch_v4.1.3.zip",
-    "sha256":  "7b45b8d98f7ba82107f08c7fdff37bf214a3f9312e29f54412bdf0947c908e0d",
-    "size_bytes":  1339416,
-    "changelog":  "- Fixed Drag \u0026 Drop and multi-file click import reliability\\n- Removed hover effect and tooltip popover from the Drag \u0026 Drop bar\\n- Upgraded Workspace Sub-Tasks and Edits to a clean, uniform aligned grid",
+    "latest_version":  "4.1.4",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.4/Captune_Patch_v4.1.4.zip",
+    "sha256":  "0f8f0ced1bd2fc0e24e19ff921e36bb0c0e1f031c8aae9fed988071de85ba93d",
+    "size_bytes":  1356566,
+    "changelog":  "- Crash-Shield \u0026 AE Freeze Guard: OS-verified freeze detection, early RAM-spike and lag pre-freeze saves, and verified rolling rescue snapshots\n- Post-Crash Reopen Recovery: automatically scans Captune Rescue, AE Auto-Save, AE Crash files, and Windows Temp after a crash (including right after updating) to reopen your newest progress in 1 click\n- Organized Crash-Shield \u0026 Freeze Recovery into its own dedicated section in Settings with live status badge and 1-click Scan Now / Folder controls\n- Fixed Drag \u0026 Drop and multi-file click import reliability, removed the drop bar tooltip while keeping the green hover highlight, and aligned Workspace Sub-Tasks into a uniform grid",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-30T21:29:51.387880"
+    "published_at":  "2026-12-31T01:05:13.787955"
 }
