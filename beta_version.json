@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.3",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.3-beta/Captune_Patch_v4.2.3.zip",
-    "sha256":  "8716025d00bb5fec0c08847c50620675f5e5cc41654f35cecf13f69fac4b8157",
-    "size_bytes":  1374148,
-    "changelog":  "- Fixed repeating Windows alert sound by removing background ExtendScript auto-save retries (Crash-Shield now silently mirrors Ctrl+S and AE Auto-Save files in pure Node.js)\n- Fixed Beta Channel re-update loop so the newly installed build shows Up to Date until a newer beta hash is pushed\n- Updated startup Ready banner version and added stderr diagnostics to Test Popup",
+    "sha256":  "82047771f8db35c41764f7b3ad9182cba967e9c3ae732e39a9b6d97313543b74",
+    "size_bytes":  1374159,
+    "changelog":  "- Fixed fatal PowerShell syntax error in Crash-Shield Watchdog (Test Popup and AE freeze/crash desktop watchdog now launch instantly)\n- Removed background ExtendScript auto-save retries (100% silent passive Ctrl+S \u0026 AE Auto-Save mirroring)\n- Fixed Beta Channel re-update loop and same-version SHA-256 Beta rebuild detection",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:15:07.093915",
+    "published_at":  "2027-01-01T13:21:34.115379",
     "channel":  "beta"
 }
