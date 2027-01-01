@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "9055f102e9ca3708b91c34481f48fe257bff34b6d8aeccafb452bee76dca53bc",
-    "size_bytes":  1379643,
-    "changelog":  "- Watchdog V9 launches 100% silently with zero PowerShell / Windows Terminal tab flash\n- Always tracks and reopens your currently open project (never falling back to an unrelated older project)\n- Added Instant Pause (5s after edit) and Every 30 secs auto-save intervals for near-real-time in-place .aep protection",
+    "sha256":  "813446c7c3eff5c38d79c3da2201db3a021ec07436b5800a366dedbb94651962",
+    "size_bytes":  1379817,
+    "changelog":  "- Watchdog V10 detects Task Manager End Task and crashes 100% reliably even when Windows reports ExitCode 0 (tracks unsaved * edits without Save-changes modal)\n- Responsive 1s-2s pause auto-save so moving your mouse around AE never delays Instant Pause (5s) or scheduled saves\n- 100% silent startup with zero PowerShell / Windows Terminal tab flash",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T15:08:38.485564",
+    "published_at":  "2027-01-01T15:20:29.962077",
     "channel":  "beta"
 }
