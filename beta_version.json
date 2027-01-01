@@ -1,16 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.2.3",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.3-beta/Captune_Patch_v4.2.3.zip",
-    "sha256":  "82047771f8db35c41764f7b3ad9182cba967e9c3ae732e39a9b6d97313543b74",
-    "size_bytes":  1374159,
-    "changelog":  "- Fixed fatal PowerShell syntax error in Crash-Shield Watchdog (Test Popup and AE freeze/crash desktop watchdog now launch instantly)\n- Removed background ExtendScript auto-save retries (100% silent passive Ctrl+S \u0026 AE Auto-Save mirroring)\n- Fixed Beta Channel re-update loop and same-version SHA-256 Beta rebuild detection",
+    "latest_version":  "4.2.4",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
+    "sha256":  "2d7696baa23dc8abf338702e7c9be1ac564b38b65c1076ea5fe5dab4c108ecba",
+    "size_bytes":  1374175,
+    "changelog":  "- Fixed same-version Beta updater saving installed_build.json inside downloadAndApplyPatch() so updates never repeat after reloading\n- Includes the Crash-Shield Watchdog PowerShell fix (instant Test Popup \u0026 TopMost freeze recovery) and 100% silent passive auto-mirroring",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:21:34.115379",
+    "published_at":  "2027-01-01T13:28:41.353865",
     "channel":  "beta"
 }
