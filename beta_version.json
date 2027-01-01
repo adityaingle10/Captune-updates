@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "3ec7d2930d2daf5f857e0af6dc4a5f6dabe7f8420fb8e5e433044b72ff637196",
-    "size_bytes":  1378858,
-    "changelog":  "- Frameless B\u0026W Liquid Glass Crash-Shield TopMost popup \u0026 Watchdog V7\n- Smart idle-pause in-place saving of your actual .aep (keeping AE Recent Projects clean) + clean numbered backups (project_1.aep, project_2.aep)\n- Reliable Task Manager End Task (ExitCode != 0), ~3.5s Suspend/Freeze trigger, and multi-crash recovery",
+    "sha256":  "ecb8fe9b948e5a6fe659b5b5007d01bb696470098aa7043bcf4a747223baa6a9",
+    "size_bytes":  1379488,
+    "changelog":  "- Watchdog V8 always tracks and reopens your currently open project (never falling back to an unrelated older project)\n- Added Instant Pause (5s after edit) and Every 30 secs auto-save intervals for near-real-time in-place .aep protection\n- Reliable Task Manager End Task (ExitCode != 0), ~3.5s Suspend/Freeze trigger, and clean numbered backups (project_1.aep, project_2.aep)",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T14:50:46.081057",
+    "published_at":  "2027-01-01T15:05:13.024735",
     "channel":  "beta"
 }
