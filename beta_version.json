@@ -1,0 +1,16 @@
+{
+    "brand":  "Captune by Aditya",
+    "latest_version":  "4.2.1",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.1-beta/Captune_Patch_v4.2.1.zip",
+    "sha256":  "87f517f442b80a46633c141cf2fc516f93169282d935ebac266db67e6dd8ed97",
+    "size_bytes":  1372455,
+    "changelog":  "- Upgraded Crash-Shield Watchdog to V3 with triple-check freeze detection (.NET Responding + Win32 IsHungAppWindow + SendMessageTimeoutW) so AE Not Responding triggers the TopMost recovery popup in 3 seconds\n- Added passive Rescue Snapshot auto-mirroring on every save plus modal-safe 5-minute Auto-Save (zero ExtendScript calls during Open Project)\n- External project path tracking from AE window title so Post-Crash Recovery always finds your latest Auto-Save and Rescue files on restart\n- Shortened Beta Testing Channel status badge to Active",
+    "features":  [
+
+                 ],
+    "fixes":  [
+
+              ],
+    "published_at":  "2027-01-01T12:25:42.577067",
+    "channel":  "beta"
+}
