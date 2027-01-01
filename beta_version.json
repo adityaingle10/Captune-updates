@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "428015206b9fc871e3ba706dd4d368b62c279d7f0d4dde6ac38dd9bde0d72998",
-    "size_bytes":  1376336,
-    "changelog":  "- Upgraded Crash-Shield Watchdog launcher to WMI Win32_Process.Create so the watchdog runs completely outside After Effects\u0027 process tree and survives Task Manager End Task \u0026 instant crashes\n- Unified crash_shield_session.json path under %LOCALAPPDATA%\\Captune_by_Aditya and added watchdog PID startup logging",
+    "sha256":  "4de4b13f0d24ade30d037efb5ec6c7c2bd909d22ce8a62379145c56c5c87e829",
+    "size_bytes":  1377421,
+    "changelog":  "- Watchdog V6 stays alive across consecutive crashes and auto-rearms on every new After Effects PID (100% reliable on End Task #1, #2, #3+)\n- Added Smart Idle-Pause Rescue Save (uses Win32 GetLastInputInfo to save unsaved * composition edits during natural 4-second pauses with zero Open Project crashes and zero Windows dings)\n- Added 1 min, 2 mins (Recommended), and 3 mins options to Crash-Shield Idle Save Interval plus 16GB-safe low-RAM Pre-Freeze Save",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T14:20:09.952169",
+    "published_at":  "2027-01-01T14:30:41.948660",
     "channel":  "beta"
 }
