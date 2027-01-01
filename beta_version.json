@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "af0ca067f24223d6232a084b3e8a5df362f6d4483383eac803a18aafb538ac41",
-    "size_bytes":  1375406,
-    "changelog":  "- Redesigned Crash-Shield desktop popup into frameless Captune B\u0026W Liquid Glass (WPF rounded card, specular glass rim, circular red close button, frosted snapshot card \u0026 pill buttons)\n- Fixed Test Popup button launch inside Captune (removed -NonInteractive flag, added full WindowsPowerShell path \u0026 APPDATA extension fallback)",
+    "sha256":  "6f0def9fde598062be1012a493675049ef79304cc3ade86a05a51e8c3e344830",
+    "size_bytes":  1375469,
+    "changelog":  "- Fixed oval badge outlines in Crash-Shield B\u0026W Liquid Glass popup (WPF CornerRadius=10 with Height=20 for crisp flat-edged pills)\n- Includes windowsHide:false fix so Test Popup and Freeze/Crash Recovery launch visibly from inside Captune",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:37:15.258101",
+    "published_at":  "2027-01-01T13:42:15.264222",
     "channel":  "beta"
 }
