@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "2d7696baa23dc8abf338702e7c9be1ac564b38b65c1076ea5fe5dab4c108ecba",
-    "size_bytes":  1374175,
-    "changelog":  "- Fixed same-version Beta updater saving installed_build.json inside downloadAndApplyPatch() so updates never repeat after reloading\n- Includes the Crash-Shield Watchdog PowerShell fix (instant Test Popup \u0026 TopMost freeze recovery) and 100% silent passive auto-mirroring",
+    "sha256":  "af0ca067f24223d6232a084b3e8a5df362f6d4483383eac803a18aafb538ac41",
+    "size_bytes":  1375406,
+    "changelog":  "- Redesigned Crash-Shield desktop popup into frameless Captune B\u0026W Liquid Glass (WPF rounded card, specular glass rim, circular red close button, frosted snapshot card \u0026 pill buttons)\n- Fixed Test Popup button launch inside Captune (removed -NonInteractive flag, added full WindowsPowerShell path \u0026 APPDATA extension fallback)",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:28:41.353865",
+    "published_at":  "2027-01-01T13:37:15.258101",
     "channel":  "beta"
 }
