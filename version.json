@@ -1,15 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.1.9",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.1.9/Captune_Patch_v4.1.9.zip",
-    "sha256":  "05bf653d36e8b75496a2d0aa392ecafa283e1cca185dea4b6ef82715270df00b",
-    "size_bytes":  1365092,
-    "changelog":  "- Refined Batch Import modal layout with Apple-grade parallel alignment: Apply Group to All and every file row now share an exact 1fr / 156px grid column, flush card borders, matched 32px height and 9px concentric corner radii across inputs, dropdowns, and footer buttons, and compact non-stretched category badges\n- Includes zero-flicker Workspace Sub-Tasks toggling, Crash-Shield independent Windows TopMost freeze watchdog, 16GB-RAM-safe quiet pre-freeze saves, and Post-Crash Reopen Recovery",
+    "latest_version":  "4.2.0",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.0/Captune_Patch_v4.2.0.zip",
+    "sha256":  "01fd7ddbff18ea939b3d7d5ef707015903f93c38b129a9005f21e6416469f749",
+    "size_bytes":  1369665,
+    "changelog":  "- CRITICAL HOTFIX: Fixed After Effects crashing immediately when opening any .aep project (removed background ExtendScript heartbeat polling; Crash-Shield freeze \u0026 crash detection now runs 100% externally via the independent Windows watchdog)\n- Added invite-code Beta Testing Channel in Settings \u003e Updates \u0026 UI Maintenance\n- Fixed Workspace Sub-Tasks flickering when toggling items\n- Fixed Batch Import modal spacing, sizing, and parallel grid alignment",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2026-12-31T05:42:36.572654"
+    "published_at":  "2027-01-01T11:21:36.363684",
+    "channel":  "stable"
 }
