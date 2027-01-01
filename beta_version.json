@@ -1,16 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.2.2",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.2-beta/Captune_Patch_v4.2.2.zip",
-    "sha256":  "3285a4e2ddfa739048f91217c1e7da19052a4428061be2b91da6d5937dbebfa1",
-    "size_bytes":  1373233,
-    "changelog":  "- Fixed repeating Windows alert sound caused by background watchdog shell spawn\n- Fixed Crash-Shield Test Popup so it launches immediately on top of After Effects\n- Added SHA-256 build hash detection in Beta Channel so same-version beta rebuilds update cleanly from Settings",
+    "latest_version":  "4.2.3",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.3-beta/Captune_Patch_v4.2.3.zip",
+    "sha256":  "8716025d00bb5fec0c08847c50620675f5e5cc41654f35cecf13f69fac4b8157",
+    "size_bytes":  1374148,
+    "changelog":  "- Fixed repeating Windows alert sound by removing background ExtendScript auto-save retries (Crash-Shield now silently mirrors Ctrl+S and AE Auto-Save files in pure Node.js)\n- Fixed Beta Channel re-update loop so the newly installed build shows Up to Date until a newer beta hash is pushed\n- Updated startup Ready banner version and added stderr diagnostics to Test Popup",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:08:03.299465",
+    "published_at":  "2027-01-01T13:15:07.093915",
     "channel":  "beta"
 }
