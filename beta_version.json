@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "d868117d9392a23213b8e857327ce27bfbe8df50bfd0df69d1323fc4ca1b6859",
-    "size_bytes":  1380035,
-    "changelog":  "- Fixed mouse wheel scrolling inside dropdown menus opened over modals (Crash-Shield, Settings, Presets)\n- Sped up Crash-Shield idle-save monitor from 10s to 2s so Instant Pause (5s after edit) saves right after you pause\n- Watchdog V10 silent startup (zero PowerShell tab) + 100% reliable End Task and active-project tracking",
+    "sha256":  "32f705502180321a16f7cf2d0f81cd68d2fd0d9e92dc99c333f09a7d12950f99",
+    "size_bytes":  1380256,
+    "changelog":  "- Fixed Instant Pause (5s) and scheduled auto-saves being blocked when WMI reported userIdleSec=0\n- Fixed mouse wheel scrolling inside dropdown menus (Idle Save Interval, Freeze Sensitivity, Settings)\n- Update modal now clearly shows v4.2.4 to new v4.2.4 for same-version Beta rebuilds",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T15:35:49.141379",
+    "published_at":  "2027-01-01T15:46:00.287895",
     "channel":  "beta"
 }
