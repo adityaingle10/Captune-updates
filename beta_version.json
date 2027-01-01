@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "6f0def9fde598062be1012a493675049ef79304cc3ade86a05a51e8c3e344830",
-    "size_bytes":  1375469,
-    "changelog":  "- Fixed oval badge outlines in Crash-Shield B\u0026W Liquid Glass popup (WPF CornerRadius=10 with Height=20 for crisp flat-edged pills)\n- Includes windowsHide:false fix so Test Popup and Freeze/Crash Recovery launch visibly from inside Captune",
+    "sha256":  "f936fa90d2c6ceda97b2849b8f3e1aa5800596cc7a376540365545c80e46992d",
+    "size_bytes":  1375828,
+    "changelog":  "- Switched Crash-Shield Watchdog \u0026 Test Popup launch to Base64 UTF-16LE -EncodedCommand (eliminates spaces/path-quoting/switch bugs in PowerShell -File)\n- Syncs Crash-Shield state to %LOCALAPPDATA%\\Captune_by_Aditya so the popup always displays your real latest snapshot\n- Includes crisp pill badges (Height=20 CornerRadius=10) in the B\u0026W Liquid Glass WPF popup",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:42:15.264222",
+    "published_at":  "2027-01-01T13:46:39.745072",
     "channel":  "beta"
 }
