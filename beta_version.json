@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.4",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "f936fa90d2c6ceda97b2849b8f3e1aa5800596cc7a376540365545c80e46992d",
-    "size_bytes":  1375828,
-    "changelog":  "- Switched Crash-Shield Watchdog \u0026 Test Popup launch to Base64 UTF-16LE -EncodedCommand (eliminates spaces/path-quoting/switch bugs in PowerShell -File)\n- Syncs Crash-Shield state to %LOCALAPPDATA%\\Captune_by_Aditya so the popup always displays your real latest snapshot\n- Includes crisp pill badges (Height=20 CornerRadius=10) in the B\u0026W Liquid Glass WPF popup",
+    "sha256":  "428015206b9fc871e3ba706dd4d368b62c279d7f0d4dde6ac38dd9bde0d72998",
+    "size_bytes":  1376336,
+    "changelog":  "- Upgraded Crash-Shield Watchdog launcher to WMI Win32_Process.Create so the watchdog runs completely outside After Effects\u0027 process tree and survives Task Manager End Task \u0026 instant crashes\n- Unified crash_shield_session.json path under %LOCALAPPDATA%\\Captune_by_Aditya and added watchdog PID startup logging",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T13:46:39.745072",
+    "published_at":  "2027-01-01T14:20:09.952169",
     "channel":  "beta"
 }
