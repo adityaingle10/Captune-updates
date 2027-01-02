@@ -1,16 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.2.0",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.0/Captune_Patch_v4.2.0.zip",
-    "sha256":  "01fd7ddbff18ea939b3d7d5ef707015903f93c38b129a9005f21e6416469f749",
-    "size_bytes":  1369665,
-    "changelog":  "- CRITICAL HOTFIX: Fixed After Effects crashing immediately when opening any .aep project (removed background ExtendScript heartbeat polling; Crash-Shield freeze \u0026 crash detection now runs 100% externally via the independent Windows watchdog)\n- Added invite-code Beta Testing Channel in Settings \u003e Updates \u0026 UI Maintenance\n- Fixed Workspace Sub-Tasks flickering when toggling items\n- Fixed Batch Import modal spacing, sizing, and parallel grid alignment",
+    "latest_version":  "4.2.4",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4/Captune_Patch_v4.2.4.zip",
+    "sha256":  "1545cb6be2b184f51d4194d92cf95c1f97f9d8c61c552730d54401c816ad37df",
+    "size_bytes":  1380446,
+    "changelog":  "- Watchdog V11 tracks real mouse movement and keyboard or click activity so Instant Pause (5s) only saves after 5 full untouched seconds and never interrupts active editing\n- Eliminated the v4.2.0 background watchdog spawn leak that could contribute to CEPHtmlEngine 0xc000012d virtual memory errors\n- Fixed dropdown wheel scrolling and same-version Beta update display",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-01T11:21:36.363684",
+    "published_at":  "2027-01-02T08:25:51.835327",
     "channel":  "stable"
 }
