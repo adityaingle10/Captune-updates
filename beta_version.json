@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "7be14a923578bc35afa996b95f5edc93e96ff47173cea8e2db31203adb174c02",
-    "size_bytes":  1383749,
-    "changelog":  "- Replaced WMI idle polling with a direct interactive-session 1s sensor so 5s Instant Pause saves reliably and pauses during video playback or rendering\n- Captune top-left logo outline now glows green while active, playing video, or rendering, and red when idle for 5s\n- Removed the Active pill beside email and the green FPS pill in Settings",
+    "sha256":  "a4bb263c90b089fdf12141072886ae52f63f9a519f8200efc37bc968a136465b",
+    "size_bytes":  1383832,
+    "changelog":  "- Watchdog V13 decodes UTF-16LE EncodedCommand to cleanly terminate all older watchdogs on startup so duplicate popups never appear\n- Starts the interactive 1s idle sensor immediately on boot so 5s Instant Pause saves right after your first edit\n- Refined Captune logo green and red outline glow to be smooth, clean, and minimal",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T12:26:43.439748",
+    "published_at":  "2027-01-02T12:59:14.149952",
     "channel":  "beta"
 }
