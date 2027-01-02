@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "6291dc38d4b986b834a9ec5cb28fc6b77a9dd43565d6f1c8c26a001165ffb6af",
-    "size_bytes":  1383940,
-    "changelog":  "- Instant Captune logo glow response (200ms global mouse and keyboard sampling plus 0.12s transition) with zero extra CPU load\n- Watchdog V13 single-popup cleanup, Render-Safe Auto-Pause, and true 5s idle saving",
+    "sha256":  "d83fb4ccdeea96db426da39d63f9a523d6be11d7ec466d0439182a0fd30f1ba2",
+    "size_bytes":  1384070,
+    "changelog":  "Captune v4.2.5 update",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T13:29:40.455836",
+    "published_at":  "2027-01-02T13:36:22.176175",
     "channel":  "beta"
 }
