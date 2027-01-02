@@ -2,15 +2,31 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "d83fb4ccdeea96db426da39d63f9a523d6be11d7ec466d0439182a0fd30f1ba2",
-    "size_bytes":  1384070,
-    "changelog":  "Captune v4.2.5 update",
+    "sha256":  "2f5163eef351afd95038caac71a020ddf6a7e79527a0e546c6c24c647eb376b0",
+    "size_bytes":  1384258,
+    "changelog":  "True 5s mouse and keyboard idle auto-save, instant green/red active and idle logo indicator (including Spacebar playback), render-safe pausing, and single-popup Watchdog V13.",
     "features":  [
-
+                     {
+                         "title":  "Kernel-Accurate 5s Mouse \u0026 Keyboard Idle Detection",
+                         "visual":  "feat_v425_true_idle_5s_save",
+                         "text":  "Watchdog V13 combines Windows GetLastInputInfo and live cursor tracking so Instant Pause (5s) saves only after 5 full untouched seconds and never interrupts active editing.",
+                         "bullets":  [
+                                         "Direct interactive-session sensor tracks mouse, keyboard, playback, and rendering with instant green/red logo outline switching (zero fade delay) while keeping 5s idle auto-save intact.",
+                                         "Automatically pauses all auto-saves and freeze alerts during After Effects Render Queue, aerender, or Adobe Media Encoder renders even while mouse and keyboard are idle."
+                                     ]
+                     }
                  ],
     "fixes":  [
-
+                  {
+                      "title":  "Eliminated Duplicate Crash Popups (Watchdog V13)",
+                      "visual":  "fix_v425_single_watchdog_popup",
+                      "text":  "Fixed an issue where older background watchdog processes could remain alive after an update and display two recovery popups at once.",
+                      "bullets":  [
+                                      "Watchdog V13 automatically terminates any older lingering watchdog instance on startup so only one watchdog runs.",
+                                      "Added a global single-popup mutex so at most one Liquid Glass recovery popup can ever appear on screen."
+                                  ]
+                  }
               ],
-    "published_at":  "2027-01-02T13:36:22.176175",
+    "published_at":  "2027-01-02T13:44:33.930753",
     "channel":  "beta"
 }
