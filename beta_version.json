@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "a4bb263c90b089fdf12141072886ae52f63f9a519f8200efc37bc968a136465b",
-    "size_bytes":  1383832,
-    "changelog":  "- Watchdog V13 decodes UTF-16LE EncodedCommand to cleanly terminate all older watchdogs on startup so duplicate popups never appear\n- Starts the interactive 1s idle sensor immediately on boot so 5s Instant Pause saves right after your first edit\n- Refined Captune logo green and red outline glow to be smooth, clean, and minimal",
+    "sha256":  "6291dc38d4b986b834a9ec5cb28fc6b77a9dd43565d6f1c8c26a001165ffb6af",
+    "size_bytes":  1383940,
+    "changelog":  "- Instant Captune logo glow response (200ms global mouse and keyboard sampling plus 0.12s transition) with zero extra CPU load\n- Watchdog V13 single-popup cleanup, Render-Safe Auto-Pause, and true 5s idle saving",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T12:59:14.149952",
+    "published_at":  "2027-01-02T13:29:40.455836",
     "channel":  "beta"
 }
