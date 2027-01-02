@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "927c5b4d75650b9a54a51b99e79d91b357099d799b71d6132dc2b0b617c44987",
-    "size_bytes":  1381906,
-    "changelog":  "- Added Render-Safe Auto-Pause: Crash-Shield detects AE Render Queue, aerender, and active Adobe Media Encoder renders and pauses all auto-saves and freeze alerts even when mouse and keyboard are idle\n- Fixed sharp green corner outline in What is New visual card to match Captune curved Liquid Glass styling\n- Watchdog V12 kernel 5s idle save plus single-popup guard",
+    "sha256":  "7be14a923578bc35afa996b95f5edc93e96ff47173cea8e2db31203adb174c02",
+    "size_bytes":  1383749,
+    "changelog":  "- Replaced WMI idle polling with a direct interactive-session 1s sensor so 5s Instant Pause saves reliably and pauses during video playback or rendering\n- Captune top-left logo outline now glows green while active, playing video, or rendering, and red when idle for 5s\n- Removed the Active pill beside email and the green FPS pill in Settings",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T12:01:26.279725",
+    "published_at":  "2027-01-02T12:26:43.439748",
     "channel":  "beta"
 }
