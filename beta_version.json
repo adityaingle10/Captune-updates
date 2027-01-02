@@ -1,16 +1,16 @@
 {
     "brand":  "Captune by Aditya",
-    "latest_version":  "4.2.4",
-    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.4-beta/Captune_Patch_v4.2.4.zip",
-    "sha256":  "1545cb6be2b184f51d4194d92cf95c1f97f9d8c61c552730d54401c816ad37df",
-    "size_bytes":  1380446,
-    "changelog":  "- Watchdog V11 tracks real mouse movement and keyboard or click activity so Instant Pause (5s) only saves after 5 full untouched seconds and never interrupts active editing\n- Eliminated the v4.2.0 background watchdog spawn leak that could contribute to CEPHtmlEngine 0xc000012d virtual memory errors\n- Fixed dropdown wheel scrolling and same-version Beta update display",
+    "latest_version":  "4.2.5",
+    "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
+    "sha256":  "2a56fc0564cd5994222a19e9f31d725639d38f479c23dae8124670a82a5b780c",
+    "size_bytes":  1381529,
+    "changelog":  "- Watchdog V12 uses Windows kernel GetLastInputInfo plus live cursor tracking so Instant Pause (5s) saves accurately after 5 untouched seconds with zero false resets\n- Added live Idle Xs readout inside Crash-Shield health pill so you can verify mouse and keyboard idle tracking in real time\n- Eliminated duplicate crash popups by auto-stopping older watchdog processes on startup and locking popup creation with a global mutex",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T08:25:51.835327",
+    "published_at":  "2027-01-02T11:02:43.081818",
     "channel":  "beta"
 }
