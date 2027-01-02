@@ -2,9 +2,9 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "59342c49d4d036157c59a7a4ee3481aea30702b4a79e80541097e03dcfb5244c",
-    "size_bytes":  1384353,
-    "changelog":  "True 5s mouse and keyboard idle auto-save, instant 50ms active/idle logo indicator with anti-flicker playback detection, render-safe pausing, and single-popup Watchdog V13.",
+    "sha256":  "c79f87d18545e217dab506f00226840973ec267e67a36250c74302b62d06acb6",
+    "size_bytes":  1384403,
+    "changelog":  "True 5s mouse and keyboard idle auto-save, instant 50ms active/idle logo indicator with anti-flicker playback detection, render-safe pausing, polished Target All/Lines/Words bar, and single-popup Watchdog V13.",
     "features":  [
                      {
                          "title":  "Kernel-Accurate 5s Mouse \u0026 Keyboard Idle Detection",
@@ -27,6 +27,6 @@
                                   ]
                   }
               ],
-    "published_at":  "2027-01-02T13:53:34.438802",
+    "published_at":  "2027-01-02T13:57:09.158154",
     "channel":  "beta"
 }
