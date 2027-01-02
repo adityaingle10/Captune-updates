@@ -2,15 +2,15 @@
     "brand":  "Captune by Aditya",
     "latest_version":  "4.2.5",
     "download_url":  "https://github.com/adityaingle10/Captune-updates/releases/download/Captune_v4.2.5-beta/Captune_Patch_v4.2.5.zip",
-    "sha256":  "2a56fc0564cd5994222a19e9f31d725639d38f479c23dae8124670a82a5b780c",
-    "size_bytes":  1381529,
-    "changelog":  "- Watchdog V12 uses Windows kernel GetLastInputInfo plus live cursor tracking so Instant Pause (5s) saves accurately after 5 untouched seconds with zero false resets\n- Added live Idle Xs readout inside Crash-Shield health pill so you can verify mouse and keyboard idle tracking in real time\n- Eliminated duplicate crash popups by auto-stopping older watchdog processes on startup and locking popup creation with a global mutex",
+    "sha256":  "927c5b4d75650b9a54a51b99e79d91b357099d799b71d6132dc2b0b617c44987",
+    "size_bytes":  1381906,
+    "changelog":  "- Added Render-Safe Auto-Pause: Crash-Shield detects AE Render Queue, aerender, and active Adobe Media Encoder renders and pauses all auto-saves and freeze alerts even when mouse and keyboard are idle\n- Fixed sharp green corner outline in What is New visual card to match Captune curved Liquid Glass styling\n- Watchdog V12 kernel 5s idle save plus single-popup guard",
     "features":  [
 
                  ],
     "fixes":  [
 
               ],
-    "published_at":  "2027-01-02T11:02:43.081818",
+    "published_at":  "2027-01-02T12:01:26.279725",
     "channel":  "beta"
 }
